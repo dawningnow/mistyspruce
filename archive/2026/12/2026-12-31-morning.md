@@ -1,1332 +1,1487 @@
 # Daily News(2026-12-31)
 
+**21世纪经济报道**
+ 1. [美股三大指数深夜跳水，SpaceX急跌3%，公司工程师利用Anthropic模型训练Grok遭封禁，相关员工被永久切断访问权限](http://weixin.sogou.com/weixin?type=2&query=21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93+%E7%BE%8E%E8%82%A1%E4%B8%89%E5%A4%A7%E6%8C%87%E6%95%B0%E6%B7%B1%E5%A4%9C%E8%B7%B3%E6%B0%B4%EF%BC%8CSpaceX%E6%80%A5%E8%B7%8C3%25%EF%BC%8C%E5%85%AC%E5%8F%B8%E5%B7%A5%E7%A8%8B%E5%B8%88%E5%88%A9%E7%94%A8Anthropic%E6%A8%A1%E5%9E%8B%E8%AE%AD%E7%BB%83Grok%E9%81%AD%E5%B0%81%E7%A6%81%EF%BC%8C%E7%9B%B8%E5%85%B3%E5%91%98%E5%B7%A5%E8%A2%AB%E6%B0%B8%E4%B9%85%E5%88%87%E6%96%AD%E8%AE%BF%E9%97%AE%E6%9D%83%E9%99%90)
+ 2. [量化基金，收益大幅回吐](http://weixin.sogou.com/weixin?type=2&query=21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93+%E9%87%8F%E5%8C%96%E5%9F%BA%E9%87%91%EF%BC%8C%E6%94%B6%E7%9B%8A%E5%A4%A7%E5%B9%85%E5%9B%9E%E5%90%90)
+ 3. [中国团队突破！83.8秒训练宇树13万段动作](http://weixin.sogou.com/weixin?type=2&query=21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93+%E4%B8%AD%E5%9B%BD%E5%9B%A2%E9%98%9F%E7%AA%81%E7%A0%B4%EF%BC%8183.8%E7%A7%92%E8%AE%AD%E7%BB%83%E5%AE%87%E6%A0%9113%E4%B8%87%E6%AE%B5%E5%8A%A8%E4%BD%9C)
+ 4. [国际油价下挫，布油失守85美元，现货黄金反弹拉升，国内金饰克价全线下调，月内降近100元](http://weixin.sogou.com/weixin?type=2&query=21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93+%E5%9B%BD%E9%99%85%E6%B2%B9%E4%BB%B7%E4%B8%8B%E6%8C%AB%EF%BC%8C%E5%B8%83%E6%B2%B9%E5%A4%B1%E5%AE%8885%E7%BE%8E%E5%85%83%EF%BC%8C%E7%8E%B0%E8%B4%A7%E9%BB%84%E9%87%91%E5%8F%8D%E5%BC%B9%E6%8B%89%E5%8D%87%EF%BC%8C%E5%9B%BD%E5%86%85%E9%87%91%E9%A5%B0%E5%85%8B%E4%BB%B7%E5%85%A8%E7%BA%BF%E4%B8%8B%E8%B0%83%EF%BC%8C%E6%9C%88%E5%86%85%E9%99%8D%E8%BF%91100%E5%85%83)
+ 5. [最高30亿元，今夜8家A股公司宣布增持](http://weixin.sogou.com/weixin?type=2&query=21%E4%B8%96%E7%BA%AA%E7%BB%8F%E6%B5%8E%E6%8A%A5%E9%81%93+%E6%9C%80%E9%AB%9830%E4%BA%BF%E5%85%83%EF%BC%8C%E4%BB%8A%E5%A4%9C8%E5%AE%B6A%E8%82%A1%E5%85%AC%E5%8F%B8%E5%AE%A3%E5%B8%83%E5%A2%9E%E6%8C%81)
+
+**《联合早报》-国际-即时**
+ 1. [伊朗官媒再发视频 模拟刺杀特朗普](https://www.zaobao.com.sg/news/world/story20261231-10227850)
+ 2. [俄罗斯与乌克兰新年停火已生效](https://www.zaobao.com.sg/news/world/story20261231-10227822)
+ 3. [马斯克：与Anthropic化解模型使用争议](https://www.zaobao.com.sg/news/world/story20261231-10227789)
+ 4. [联合国：2026年每周约90人死于海上偷渡](https://www.zaobao.com.sg/news/world/story20261231-10227773)
+ 5. [国民议会网站遭袭 法总理：AI网袭浪潮前所未见](https://www.zaobao.com.sg/news/world/story20261230-10227452)
+ 6. [特朗普称已与普京通话 讨论换俘与乌克兰战争](https://www.zaobao.com.sg/news/world/story20261230-10227271)
+ 7. [古巴总统：无人机从未对美国构成威胁](https://www.zaobao.com.sg/news/world/story20261230-10227169)
+ 8. [特朗普称美古谈判极顺利 古巴驻新大使断然否认：毫无沟通](https://www.zaobao.com.sg/news/world/story20261230-10225991)
+ 9. [突击搜查揭代孕婴儿案 吉尔吉斯斯坦将禁外国人使用代孕服务](https://www.zaobao.com.sg/news/world/story20261230-10226925)
+ 10. [美媒：空袭加剧美古谈判难度 鲁比奥外交阻力大](https://www.zaobao.com.sg/news/world/story20261230-10226280)
+ 11. [安理会多国谴责动武 美打击古巴陷外交孤立](https://www.zaobao.com.sg/news/world/story20261230-10225924)
+ 12. [乌军警告AI无人机失控风险 俄新年停火前大举空袭乌克兰](https://www.zaobao.com.sg/news/world/story20261230-10226587)
+ 13. [金正恩对美释放对话信号 扩大核武实战部署增强谈判筹码](https://www.zaobao.com.sg/news/world/story20261230-10224115)
+ 14. [盼脱困又恐美军空袭引发动荡 古巴人民深陷两难前路难测](https://www.zaobao.com.sg/news/world/story20261230-10225424)
+ 15. [阿联酋下令审讯涉恐袭迪拜航空阿曼籍副机师](https://www.zaobao.com.sg/news/world/story20261230-10226533)
+ 16. [俄袭致乌中部停电 数百名矿工受困井下](https://www.zaobao.com.sg/news/world/story20261230-10225861)
+ 17. [人工智能2026：助解百年难题却难掌控 涉网袭引忧](https://www.zaobao.com.sg/news/world/story20261230-10225590)
+ 18. [美法官裁定特朗普社媒贴文收费服务或违宪](https://www.zaobao.com.sg/news/world/story20261230-10225001)
+
 **NASA**
- 1. [NASA Awards Program Analysis, Support Services Contract](https://www.nasa.gov/news-release/nasa-awards-program-analysis-support-services-contract/)
- 2. [Dramatic, Colorful Scene in Orion A](https://www.nasa.gov/image-article/dramatic-colorful-scene-in-orion-a/)
- 3. [APOD: 2026 December 29 – The Rings and Moons of Uranus](https://science.nasa.gov/image-article/apod-2026-december-29-the-rings-and-moons-of-uranus/)
- 4. [Counting Down to 2027: Three](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-three/)
-
-**Android Police**
- 1. [This Lenovo 100W charger with 5 integrated USB-C cables is now $21](https://www.androidpolice.com/this-lenovo-100w-charger-with-5-intergrated-usb-c-cables-is-now-20/)
-
-**V2EX - 最热 - 2026-12-29**
- 1. [[生活] 我活着就是悲剧](https://www.v2ex.com/t/1268398#reply289)
- 2. [[职场话题] 又被裁了，烦死个熊人](https://www.v2ex.com/t/1268362#reply219)
- 3. [[生活] 夫妻异地，过年回哪里过年](https://www.v2ex.com/t/1268535#reply205)
- 4. [[情感问题] 女朋友多次与前任越界，为什么还愿意继续这段感情？](https://www.v2ex.com/t/1268408#reply200)
- 5. [[分享创造] 花了半年做了个浏览器本地编辑 PDF 的工具，送 20 个终身 License](https://www.v2ex.com/t/1268435#reply196)
- 6. [[职场话题] 40 岁的职场老狗，我的幸与不幸。](https://www.v2ex.com/t/1268499#reply113)
- 7. [[职场话题] 北京 35+ 前端被裁后的下篇](https://www.v2ex.com/t/1268403#reply112)
- 8. [[剧集] 大家有没有好看的电视剧推荐，最近或者以前，只要经典的都行](https://www.v2ex.com/t/1268382#reply102)
- 9. [[Claude] 虽然我也痛恨 anthropic，但悲观的觉得，A/的地位可能会越来越稳](https://www.v2ex.com/t/1268544#reply94)
- 10. [[香港] 只身一人的香港之旅，和阴差阳错的因果循环](https://www.v2ex.com/t/1268422#reply92)
- 11. [[生活] 媳妇想带其他家的孩子和自家的孩子,晚上在家辅导他们作业，没有费用的那种，这正常吗](https://www.v2ex.com/t/1268360#reply86)
- 12. [[程序员] 个人开源的宣发难题](https://www.v2ex.com/t/1268444#reply70)
- 13. [[OpenAI] 我承认我没敢赌，又重置了](https://www.v2ex.com/t/1268339#reply69)
- 14. [[生活] 大家元旦小长假，打算怎么过呀？](https://www.v2ex.com/t/1268349#reply66)
- 15. [[程序员] 我非常推荐各位程序员去 X 上运营一下个人的 X 账号,不管是开源还是商业推广都有不错的效果。](https://www.v2ex.com/t/1268543#reply63)
- 16. [[程序员] AI 时代工程质量问题？](https://www.v2ex.com/t/1268364#reply56)
- 17. [[程序员] 开源项目：分享文件很简单，选中文件，得到分享链接](https://www.v2ex.com/t/1268414#reply52)
- 18. [[问与答] 老板让咨询最新稳定商业模型推荐](https://www.v2ex.com/t/1268356#reply50)
- 19. [[MacBook Pro] MacBook Pro M6（32g+1t）和 MacBook Pro M5 Pro（24g+1t）选择那个好呢？](https://www.v2ex.com/t/1268367#reply49)
- 20. [[随想] [乱想] 是否世界整体是被设计的？](https://www.v2ex.com/t/1268353#reply46)
- 21. [[职场话题] 当下程序员出路在哪里？](https://www.v2ex.com/t/1268351#reply45)
- 22. [[问与答] VS Code 越来越重，现在有什么 超轻量级 的文档编辑查看软件吗？](https://www.v2ex.com/t/1268426#reply44)
- 23. [[宽带症候群] 家宽有公网 IP，但是路由被攻击求助。](https://www.v2ex.com/t/1268516#reply41)
- 24. [[AI Agent 智能体] 1000 亿了，不知不觉就到了](https://www.v2ex.com/t/1268358#reply41)
- 25. [[问与答] 微信真****，别升级 4.2.1](https://www.v2ex.com/t/1268436#reply38)
- 26. [[程序员] 纸质书在 AI 时代送都没人要了吧](https://www.v2ex.com/t/1268555#reply36)
- 27. [[分享创造] 做 ai 视频有啥便宜的方案](https://www.v2ex.com/t/1268491#reply33)
- 28. [[生活] 这两年刷 V2 有感](https://www.v2ex.com/t/1268501#reply28)
- 29. [[程序员] 最近 token 太多了，整点活](https://www.v2ex.com/t/1268560#reply27)
- 30. [[推广] 最近比较出圈的是抖音那个卖五常大米的刘大壮爆雷了，临近过年来开个贴](https://www.v2ex.com/t/1268529#reply27)
- 31. [[问与答] 想买个小米智能音箱](https://www.v2ex.com/t/1268402#reply27)
- 32. [[WORLD] 20261228 WORLD 0.126.15 — 苍火墓窟、Boss 战、招牌、帐篷与手柄支持](https://www.v2ex.com/t/1268381#reply27)
- 33. [[问与答] 成吉思汗有感](https://www.v2ex.com/t/1268554#reply25)
- 34. [[程序员] 大家用 AI 写代码的时候，是习惯一直用同一个对话，还是一个需求开一个新对话？](https://www.v2ex.com/t/1268457#reply25)
- 35. [[分享创造] [独立开发] 做了个 Windows 11 原生白噪音 + 动态氛围软件 Calmio（WinUI 3 / Win2D），来 V 站送 20 个兑换码](https://www.v2ex.com/t/1268585#reply24)
- 36. [[OpenAI] 快 2027 年了，大家现在都是怎么写代码的？](https://www.v2ex.com/t/1268502#reply24)
- 37. [[分享发现] 同样是增加熵，有人创造奇迹，有人制造大便](https://www.v2ex.com/t/1268458#reply24)
- 38. [[问与答] qq 音乐到期，求听歌 app 推荐，电脑，手机，要免费滴](https://www.v2ex.com/t/1268394#reply21)
- 39. [[分享创造] 给小朋友做了个 3D 石膏娃娃 App，我和朋友先玩上头了（送 5 个终身码，需求多再加 10 个）](https://www.v2ex.com/t/1268601#reply20)
- 40. [[iPhone] 17pm，26.7.3，一直不发新补丁，有必要升级 27 吗？](https://www.v2ex.com/t/1268459#reply19)
-
-**经济学人最新报道**
- 1. [电力投资激增正在改变全球南方的生活](https://www.economist.com/business/2026/12/29/surging-electricity-investment-is-transforming-life-in-the-global-south)
- 2. [美国打击古巴背后的棘手政治](https://www.economist.com/united-states/2026/12/29/the-thorny-politics-of-americas-strike-on-cuba)
- 3. [芯片战进入危险的新阶段](https://www.economist.com/business/2026/12/29/the-chip-war-has-entered-a-dangerous-new-phase)
- 4. [股市终于会在2027年崩盘吗？](https://www.economist.com/finance-and-economics/2026/12/29/will-the-stock-market-crash-at-last-in-2027)
- 5. [南苏丹的领导人把国家搞得一团糟](https://www.economist.com/middle-east-and-africa/2026/12/29/south-sudans-leaders-have-run-the-country-into-the-ground)
-
-**Vista看天下**
- 1. [耐克裁掉19年“老员工”杜兰特，曾经的神鞋也卖不动了](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E8%80%90%E5%85%8B%E8%A3%81%E6%8E%8919%E5%B9%B4%E2%80%9C%E8%80%81%E5%91%98%E5%B7%A5%E2%80%9D%E6%9D%9C%E5%85%B0%E7%89%B9%EF%BC%8C%E6%9B%BE%E7%BB%8F%E7%9A%84%E7%A5%9E%E9%9E%8B%E4%B9%9F%E5%8D%96%E4%B8%8D%E5%8A%A8%E4%BA%86)
- 2. [没颜值无实力却被死忠捧成顶流，2026年男团女团已经进化到“非人”了？](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E6%B2%A1%E9%A2%9C%E5%80%BC%E6%97%A0%E5%AE%9E%E5%8A%9B%E5%8D%B4%E8%A2%AB%E6%AD%BB%E5%BF%A0%E6%8D%A7%E6%88%90%E9%A1%B6%E6%B5%81%EF%BC%8C2026%E5%B9%B4%E7%94%B7%E5%9B%A2%E5%A5%B3%E5%9B%A2%E5%B7%B2%E7%BB%8F%E8%BF%9B%E5%8C%96%E5%88%B0%E2%80%9C%E9%9D%9E%E4%BA%BA%E2%80%9D%E4%BA%86%EF%BC%9F)
- 3. [唯一能同化“散装江苏”的东西出现了，一出门快被它包围了](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E5%94%AF%E4%B8%80%E8%83%BD%E5%90%8C%E5%8C%96%E2%80%9C%E6%95%A3%E8%A3%85%E6%B1%9F%E8%8B%8F%E2%80%9D%E7%9A%84%E4%B8%9C%E8%A5%BF%E5%87%BA%E7%8E%B0%E4%BA%86%EF%BC%8C%E4%B8%80%E5%87%BA%E9%97%A8%E5%BF%AB%E8%A2%AB%E5%AE%83%E5%8C%85%E5%9B%B4%E4%BA%86)
-
-**十点读书**
- 1. [净化自己的磁场，好运就来了](http://weixin.sogou.com/weixin?type=2&query=%E5%8D%81%E7%82%B9%E8%AF%BB%E4%B9%A6+%E5%87%80%E5%8C%96%E8%87%AA%E5%B7%B1%E7%9A%84%E7%A3%81%E5%9C%BA%EF%BC%8C%E5%A5%BD%E8%BF%90%E5%B0%B1%E6%9D%A5%E4%BA%86)
+ 1. [2026 NASA Engineering & Safety Center Honor Awards](https://www.nasa.gov/centers-and-facilities/nesc/2026-nasa-engineering-safety-center-honor-awards/)
+ 2. [NASA’s Artemis III Short Stack Tanking Test Countdown Explained](https://www.nasa.gov/missions/artemis/nasas-artemis-iii-short-stack-tanking-test-countdown-explained/)
+ 3. [TB 26-11: Woven Fabric for Use in a High Oxygen Environment](https://www.nasa.gov/centers-and-facilities/nesc/tb-26-11-woven-fabric-for-use-in-a-high-oxygen-environment/)
+ 4. [Snowy Chicago](https://www.nasa.gov/image-article/snowy-chicago/)
+ 5. [APOD: 2026 December 30 – Geminids Above the Road to a New Year](https://science.nasa.gov/image-article/apod-2026-december-30-geminids-above-the-road-to-a-new-year/)
+ 6. [Counting Down to 2027: Two](https://science.nasa.gov/earth/earth-observatory/counting-down-to-2027-two/)
 
 **虫部落**
- 1. [建筑公司合作](https://www.chongbuluo.com/thread-25665-1-1.html)
- 2. [最火AI短剧【持械入宋】 (2026) 【1-12季全】真人版超清合集【16GB】](https://www.chongbuluo.com/thread-25664-1-1.html)
- 3. [这个中转站，大家觉得价格怎么样？](https://www.chongbuluo.com/thread-25663-1-1.html)
- 4. [精选绘本600本合集](https://www.chongbuluo.com/thread-25662-1-1.html)
- 5. [[国产剧] 新白娘子传奇 (1992) 1080P 国语中字 (全50集) [48.5G]](https://www.chongbuluo.com/thread-25661-1-1.html)
- 6. [可视化回顾网络浏览器大战 26 年](https://www.chongbuluo.com/thread-25660-1-1.html)
- 7. [有没有自媒体工作者？](https://www.chongbuluo.com/thread-25659-1-1.html)
-
-**青年文摘**
- 1. [张弛有度的生活](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E5%BC%A0%E5%BC%9B%E6%9C%89%E5%BA%A6%E7%9A%84%E7%94%9F%E6%B4%BB)
- 2. [羊年还没到，它已悄悄走红！](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E7%BE%8A%E5%B9%B4%E8%BF%98%E6%B2%A1%E5%88%B0%EF%BC%8C%E5%AE%83%E5%B7%B2%E6%82%84%E6%82%84%E8%B5%B0%E7%BA%A2%EF%BC%81)
- 3. [汉字被他“玩坏了”，做成“游戏”，百万网友在线催更：当代仓颉](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E6%B1%89%E5%AD%97%E8%A2%AB%E4%BB%96%E2%80%9C%E7%8E%A9%E5%9D%8F%E4%BA%86%E2%80%9D%EF%BC%8C%E5%81%9A%E6%88%90%E2%80%9C%E6%B8%B8%E6%88%8F%E2%80%9D%EF%BC%8C%E7%99%BE%E4%B8%87%E7%BD%91%E5%8F%8B%E5%9C%A8%E7%BA%BF%E5%82%AC%E6%9B%B4%EF%BC%9A%E5%BD%93%E4%BB%A3%E4%BB%93%E9%A2%89)
-
-**少数派**
- 1. [派早报：摩尔线程发布 MTT S180 显卡等多款新品、2027 年两新政策公布等](https://sspai.com/post/121914)
- 2. [社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单](https://sspai.com/post/121846)
- 3. [对话 INFTYLAB：一个「设计师团队」的产品哲学](https://sspai.com/post/121807)
- 4. [App+1｜LightLog：把信息和日志放进手机，给热爱胶片摄影的你](https://sspai.com/post/120982)
- 5. [派早报：Anthropic 被发现在 Claude 客户端中内置设备扫描模组等](https://sspai.com/post/121835)
-
-**InfoQ 推荐**
- 1. [让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓](https://www.infoq.cn/article/XjxtEp1VcL8ZPosMduTD)
- 2. [从问数到自建 Agent，出海企业正在把主动权还给业务一线](https://www.infoq.cn/article/JxP3MAsGwU3ZaOvSpvGg)
- 3. [速度与失真：如何控制语义漂移 ｜ 技术实践](https://www.infoq.cn/article/yIiMslWt5Y9XUolt2NpW)
- 4. [SQL 写对了，业务答案就一定正确吗？解读 Snowflake 业务本体 ｜ 技术实践](https://www.infoq.cn/article/DVf6s4DPKmewjz8S6sDN)
- 5. [Pinterest 重构了 Guardian 滥用检测平台，将索引数据的规模从 2 万列缩减至 1 千列](https://www.infoq.cn/article/xi0ST7L0wsdXR6Nw20Ll)
- 6. [全球金融系统遭遇 AI 攻击潮：有企业被盗划数百万元，财务人员连夜拔网线](https://www.infoq.cn/article/UdNAhSydKP6rOIIKSIFW)
- 7. [亚马逊云科技通过托管 S3 表功能简化了从 Hive 到 Iceberg 的迁移](https://www.infoq.cn/article/ZHHT8sViXcZ2W3DAJKJ7)
- 8. [AI 攻击速度超过补丁部署速度，Cisco 和 OpenAI 决定让防御也交给 AI](https://www.infoq.cn/article/IdxClF3xiKjj5Qm6YfvV)
- 9. [从“谁的模型强”到“谁的记忆留得住”｜专访 Clipto 首席科学家 韩玫](https://www.infoq.cn/article/2Hp9k8ZxRppUpwutcOIz)
- 10. [从一人卖家到全球品牌：Amazon Quick 如何让跨境电商用 AI 做到十倍效率](https://www.infoq.cn/article/m4LTSRxlQkg5HqjQzMv3)
- 11. [谷歌 ML Kit Decisions API：为 Android 带来基于文本与图像的快速决策能力](https://www.infoq.cn/article/b6XVwu0y7Lv1WlTaaz7d)
- 12. [3位工程师如何驾驭Agent军团？](https://www.infoq.cn/article/WDduD8NBBlpuBmmbf7EF)
- 13. [Prettier 迁移实验：迁到 Rust 后，最大的提速竟来自省掉 Node.js 启动](https://www.infoq.cn/article/2J6aqdlKGzGYBi9C2kmf)
-
-**WIRED**
- 1. [Dell XPS 13 vs. Surface Laptop: Two Excellent Laptops, Compared](https://www.wired.com/story/dell-xps-13-vs-surface-laptop/)
- 2. [iFixit’s Workbench Is a Repair Shop on Your Phone](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/)
- 3. [Chromebook vs. PC Laptop: Chrome OS, Windows, and Googlebooks](https://www.wired.com/story/chromebooks-vs-windows-laptops/)
- 4. [I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned](https://www.wired.com/story/arcteryx-sperro-sv-system-0/)
- 5. [Get Ready for AI in Your Brain](https://www.wired.com/story/expired-tired-wired-brain-computer-interfaces-ai/)
- 6. [Getting Government Contracts Is the New Government Efficiency](https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/)
- 7. [AT&T Review: Reliable Service, No Frills](https://www.wired.com/review/att-wireless/)
- 8. [The Worst Hacks of 2026](https://www.wired.com/story/the-worst-hacks-of-2026/)
-
-**奇客Solidot–传递最新科技情报**
- 1. [世界最大光学望远镜完成首次圆顶半圈转动](https://www.solidot.org/story?sid=86292)
- 2. [Google 称其 Gemini 4 Hydrogen 和 Carbon 代码被盗](https://www.solidot.org/story?sid=86291)
- 3. [中国在 2026 年完成 99 次发射](https://www.solidot.org/story?sid=86290)
- 4. [主流媒体的评论版面出现越来越多的 AI 生成内容](https://www.solidot.org/story?sid=86289)
- 5. [拒绝退休的 NetBSD](https://www.solidot.org/story?sid=86288)
- 6. [LinkedIn 变成约会平台](https://www.solidot.org/story?sid=86287)
- 7. [《城市之光》将进入公有领域](https://www.solidot.org/story?sid=86285)
- 8. [时差反应对睡眠时长的干扰持续较短，但对 REM 睡眠持续较长](https://www.solidot.org/story?sid=86284)
- 9. [MIT 工程师将塑料垃圾变成食品原料](https://www.solidot.org/story?sid=86283)
- 10. [Linux Man pages 再次因缺乏资金停止维护](https://www.solidot.org/story?sid=86282)
- 11. [Anthropic 声称将删除从用户机器上收集的“欺诈检测”信息](https://www.solidot.org/story?sid=86281)
-
-**奶昔论坛**
- 1. [mesh组网](https://forum.naixi.net/thread-17239-1-1.html)
- 2. [现在哪些eSIM便宜](https://forum.naixi.net/thread-17238-1-1.html)
- 3. [最近Ctexcel已经测到100Mbps的网速了。](https://forum.naixi.net/thread-17237-1-1.html)
- 4. [无广告，白嫖美国号码！！！实测成功！！](https://forum.naixi.net/thread-17236-1-1.html)
- 5. [调研一下，上次4.1的cte你们会办套餐吗?](https://forum.naixi.net/thread-17235-1-1.html)
- 6. [有没有常用的windows服务器，做测试用](https://forum.naixi.net/thread-17234-1-1.html)
-
-**中国国家地理**
- 1. [赛里木湖的“馕”来了！](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86+%E8%B5%9B%E9%87%8C%E6%9C%A8%E6%B9%96%E7%9A%84%E2%80%9C%E9%A6%95%E2%80%9D%E6%9D%A5%E4%BA%86%EF%BC%81)
- 2. [中国的“极端气象”，你还记得多少？](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86+%E4%B8%AD%E5%9B%BD%E7%9A%84%E2%80%9C%E6%9E%81%E7%AB%AF%E6%B0%94%E8%B1%A1%E2%80%9D%EF%BC%8C%E4%BD%A0%E8%BF%98%E8%AE%B0%E5%BE%97%E5%A4%9A%E5%B0%91%EF%BC%9F)
-
-**国家人文历史**
- 1. [一个罪臣之女，凭什么两次站到朝堂最高处？](http://weixin.sogou.com/weixin?type=2&query=%E5%9B%BD%E5%AE%B6%E4%BA%BA%E6%96%87%E5%8E%86%E5%8F%B2+%E4%B8%80%E4%B8%AA%E7%BD%AA%E8%87%A3%E4%B9%8B%E5%A5%B3%EF%BC%8C%E5%87%AD%E4%BB%80%E4%B9%88%E4%B8%A4%E6%AC%A1%E7%AB%99%E5%88%B0%E6%9C%9D%E5%A0%82%E6%9C%80%E9%AB%98%E5%A4%84%EF%BC%9F)
-
-**The GitHub Blog**
- 1. [Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong](https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/)
-
-**安全客-有思想的安全新媒体**
- 1. [银企直联结算账户遭AI驱动攻击，企业如何守住资金安全？](https://www.anquanke.com/post/id/316734)
- 2. [科技云报到：中国AI的另一场竞争，正在市县展开](https://www.anquanke.com/post/id/316736)
-
-**量子位**
- 1. [周鸿祎：智能体将成未来网络攻防主体，360推出AI全自动防御体系](https://www.qbitai.com/2026/12/520070.html)
- 2. [A社无底线！白嫖完开源工具转头就封作者，AlphaFold2作者还质疑Claude会泄密](https://www.qbitai.com/2026/12/520049.html)
- 3. [OpenAI 初代机器人负责人“倒戈”：端到端学习十年，不如让大模型替人写代码](https://www.qbitai.com/2026/12/520043.html)
-
-**愛旅誌**
- 1. [美麗海水族館交通｜117高速巴士搭乘、購票、時刻表全圖解](https://itravelblog.net/okinawa-churaumi-aquarium-117-highway-bus/)
-
-**InfoQ**
- 1. [QCon AI New York 2026: The Future of the Engineering Org](https://www.infoq.com/news/2026/12/future-engineering-org/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
- 2. [Article: Feeding Enterprise Knowledge Into RAG Systems: From Confluence to Markdown to AI Search](https://www.infoq.com/articles/feeding-enterprise-knowledge-rag-systems/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
- 3. [Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation](https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
-
-**Artificial Intelligence**
- 1. [Reuse Layer: What compounds when AI engineers leave the room](https://aws.amazon.com/blogs/machine-learning/reuse-layer-what-compounds-when-ai-engineers-leave-the-room/)
- 2. [No human, no browser, no problem: governed model access with Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/no-human-no-browser-no-problem-governed-model-access-with-amazon-bedrock-agentcore/)
-
-**机器之心**
- 1. [机器人需要每一步都「想象」未来吗？KIWI让世界模型带来的额外延迟减半](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083806&idx=3&sn=04be08062e6706ad0b8cb8d6b3e60942)
- 2. [告别Xcode？OpenAI在iPhone上接管你的App开发！](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083806&idx=2&sn=be6bfae148469abcfbe0281297f2284f)
- 3. [600个模拟市场，11个大模型全员负分！SimMarketBench揭开AI商业决策的能力短板](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651083806&idx=1&sn=47e4c3fd284214543e7122708906817c)
-
-**Databricks**
- 1. [Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available](https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally)
- 2. [How a global trading firm runs real-time dashboards on 100x more data](https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data)
-
-**Stack Overflow Blog**
- 1. [The results of the 2026 Developer Survey are here!](https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/)
- 2. [What about Bob? The coding agent with governance baked in](https://stackoverflow.blog/2026/12/29/what-about-bob-the-coding-agent-with-governance-baked-in/)
-
-**槽边往事**
- 1. [怎样成为一名二手 CD 垃圾佬](https://www.hecaitou.com/2026/12/a-guide-to-used-cd-bin-diving.html)
-
-**人民日报**
- 1. [01版 -  中办印发《国家哲学社会科学发展“十五五”规划》](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200470.html)
- 2. [01版 -  部署军队出席党的二十一大代表选举工作](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200471.html)
- 3. [01版 -  加快动能转换，推动经济转型发展（稳中求进，做好2027年经济工作）](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200472.html)
- 4. [01版 -  李强出席澜沧江—湄公河合作第五次领导人会议](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200473.html)
- 5. [01版 -  十四届全国人大常委会第二十六次会议在京举行](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200474.html)
- 6. [01版 -  “问不倒”的讲解员“小林”](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200475.html)
- 7. [01版 -  2025年国内生产总值最终核实为1400573亿元](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200476.html)
- 8. [01版 -  导读](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200477.html)
- 9. [02版 -  李强主持中柬泰三方领导人会晤](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200478.html)
- 10. [02版 -  澜沧江—湄公河合作第五次领导人会议桂林宣言](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200479.html)
- 11. [02版 -  李强分别会见泰国总理阿努廷、越南总理黎明兴、老挝总理沙伦赛](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200480.html)
- 12. [02版 -  中柬泰三方领导人会晤发表桂林共识](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200481.html)
- 13. [02版 -  胸怀天下，为完善全球治理汇智聚力（和音）](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200482.html)
- 14. [03版 -  持续推进深化扫黑除恶专项斗争 切实维护人民群众合法权益](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200483.html)
- 15. [03版 -  《全民科学素质行动规划纲要实施方案》](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200484.html)
- 16. [03版 - 强化精确防范精细管控精准打击 纵深推进新时代禁毒人民战争](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200485.html)
- 17. [03版 -  中办印发《国家哲学社会科学发展“十五五”规划》](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200486.html)
- 18. [03版 -  11月全国查处违反中央八项规定精神问题43332起](http://paper.people.com.cn/rmrb/pc/content/202612/29/content_30200487.html)
-
-**字节跳动技术团队**
- 1. [ArkCLI 一站式 GenMedia：“把梦开出去”](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=2&sn=2925f40f267faa16e9946a206b96452e)
- 2. [从本地存储到弹性存储：火山引擎消息队列 Kafka 版的存储演进](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525950&idx=1&sn=05b1501fd568da0c7e8f0dfa20e8fd05)
-
-**极客公园**
- 1. [法律 AI：面壁智法为自己挑选的一场极限考试](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120040&idx=1&sn=bd5f3e176e28a2c68e2cb5368cc7983a)
- 2. [企业级 Agent 为什么正在批量死亡？](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120027&idx=1&sn=f7f2ecacd75a6119003bd13895ccfba4)
- 3. [DeepSeek 研究员：现在不能「大睡」；《王者荣耀》适配折叠屏 iPhone；Kimi K3.2 Flash 模型 API 已上线，百万输入 2 元 | 极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120021&idx=1&sn=6c25f6c38ed26cdb06d382519d0be992)
-
-**稀土掘金技术社区**
- 1. [2026JueJinXlab年度大会 一个人能做出产品](https://mp.weixin.qq.com/s?__biz=MzU2NjU3Nzg2Mg==&mid=2247548865&idx=1&sn=2381ab9e3adb7e9ee81c1cb43f7d2a0d)
-
-**News from Google**
- 1. [60 of our biggest announcements in 2026](https://blog.google/innovation-and-ai/technology/ai/google-announcements-recap-2026/)
- 2. [The latest AI news we announced in December 2026](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-december-2026/)
- 3. [Unauthorized exfiltration from a testing environment](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/)
-
-**新智元**
- 1. [会答题、能预测，机器人还是做不成？18家高校联合发布RoboQuiz1.0](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=3&sn=6adb45a9510129d60bdefacc88fbf863)
- 2. [OpenAI要开始卖芯片了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=2&sn=25605406272f45c1380488ed72a77230)
- 3. [全盘托出！昇腾破百万后，openPangu把「国芯训国模」秘籍全开源了](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753138&idx=1&sn=8edaab7a3777eeca10f5ccf0e70f0cda)
-
-**Articles on Smashing Magazine — For Web Designers And Developers**
- 1. [Manual Vs. Automated Accessibility Testing: Where Each One Failed Me](https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/)
-
-**51CTO技术栈**
- 1. [“AI教父”辛顿年末预警：2027年或迎来AI的“切尔诺贝利时刻”！我唯一的遗憾，是太晚意识到危险](https://mp.weixin.qq.com/s?__biz=MjM5ODI5Njc2MA==&mid=2655944275&idx=1&sn=2d8566023eff4df7dd4dbe44f17451e9)
-
-**Founder Park**
- 1. [当操作电脑成为基础能力，下一个 Super Agent 靠什么胜出？](https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518534&idx=1&sn=f1dc22ef9ee8fca74a2607ee8a479c19)
-
-**超人的电话亭**
- 1. [学会AI最快的方法：给自己的需求做个产品](https://mp.weixin.qq.com/s?__biz=MzI0Njc5NzM5OQ==&mid=2247508319&idx=1&sn=b31035b195b6c508fa4b53a5aafa7e20)
-
-**AI前线**
- 1. [苦等三个月，DeepSeek Harness官方Linux桌面端终于来了！免配环境，支持多模型分工](https://mp.weixin.qq.com/s?__biz=MzU1NDA4NjU2MA==&mid=2247670594&idx=1&sn=dd1c9a015b455a6299938b7268e55e73)
-
-**腾讯科技**
- 1. [腾讯新闻负责人何毅进：沸腾之下，AI向善](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575185&idx=2&sn=41ec21b1efa68e5b95e4dd29c9c3322b)
- 2. [2026腾讯科技Hi TechDay：沸腾之下，AI向善，人类如何跟上AI的速度？](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575185&idx=1&sn=eb43516b00b9fb6d362810ccd3bd9c7e)
- 3. [在AGI的门前，我们将如何选择？｜企鹅智库《2026年度AI趋势报告》](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575171&idx=1&sn=5098c7e72953bdd88293826db8f7c61f)
- 4. [GPT-Ada之后，具身智能的胜负手只有落地](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575162&idx=1&sn=5d519f2cb963c4877ec3c1f95d591838)
-
-**爱范儿**
- 1. [2027 国补最全解读：买手机的抓紧，买车的再等等！](https://www.ifanr.com/1705229?utm_source=rss&utm_medium=rss&utm_campaign)
- 2. [100.99 万元的腾势 Z，不想学保时捷 718，更想做纯电时代的 GT-R](https://www.ifanr.com/1705197?utm_source=rss&utm_medium=rss&utm_campaign)
- 3. [刚刚，Codex 要颠覆 iPhone 应用开发，实测发现苹果还留了一手](https://www.ifanr.com/1705161?utm_source=rss&utm_medium=rss&utm_campaign)
- 4. [极飞发布新一代农业无人机，推出 RaaS 计划，农户不用买机器人也能用上机器人](https://www.ifanr.com/1705128?utm_source=rss&utm_medium=rss&utm_campaign)
- 5. [96GB 显存！摩尔线程发布新游戏显卡，但瞄准的还是 AI](https://www.ifanr.com/1705261?utm_source=rss&utm_medium=rss&utm_campaign)
- 6. [当 AI 成为密码学「破壁人」，手机安全的底牌是什么？](https://www.ifanr.com/1704864?utm_source=rss&utm_medium=rss&utm_campaign)
- 7. [建议连夜卸载 Claude，这才叫 AI 安全](https://www.ifanr.com/1705064?utm_source=rss&utm_medium=rss&utm_campaign)
- 8. [早报｜影石拟自研卡口做微单相机/《王者荣耀》适配iPhone Duo/AI版《鬼灭之刃》电影遭下架](https://www.ifanr.com/1705017?utm_source=rss&utm_medium=rss&utm_campaign)
-
-**Clip设计夹**
- 1. [【最后5天】昭华奖全国非遗与工艺设计大赛，免费报名！](https://mp.weixin.qq.com/s?__biz=MzI5Nzc3MzkyNw==&mid=2247497976&idx=1&sn=9e149df252e0e600524b088fd0f62062)
-
-**腾讯技术工程**
- 1. [UltraCache：高性能 KV Cache 架构实践](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812481&idx=1&sn=35a790428648a30ce26a1753589f6406)
-
-**深思圈**
- 1. [Anthropic 出 1 亿美金做湿实验验证，AI 制药到底卡在哪](https://mp.weixin.qq.com/s?__biz=Mzg3NDc2MjQxMg==&mid=2247496231&idx=1&sn=b3cd28dc2aa75704936796cc529ecc1f)
-
-**创业邦**
- 1. [Booking们，为何输掉中国？](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901430&idx=4&sn=1e27f86702e45cc8ffbc9f4fae3598de)
- 2. [华为全新大型SUV外观设计专利获公布，或为尊界首款旗舰SUV；理想汽车建议向李想授出购股权，市值达1万亿港元方可全部归属丨汽车交通日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901430&idx=3&sn=8c7b26c0e11a14173f90325d860aee48)
- 3. [一个95后工程师的失眠夜：AI越强，我越慌](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901430&idx=2&sn=df67fb27eba53b1685790c94f248fa1a)
- 4. [2026向光奖丨影响力投资奖荣耀揭晓！](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901430&idx=1&sn=5dc1b71ccf2a92d5013158abb0cafa8f)
- 5. [AI短剧出海，巴西人先“上头了”](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901377&idx=4&sn=f73067382bf352d8a4dfb5b6d1e83d01)
- 6. [Meta × Kickstarter × Global OneClick《众筹指南：智能硬件从产品验证到全球增长》白皮书发布](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901377&idx=3&sn=964ef4183b2d0ba4dd2222692d803c10)
- 7. [何小鹏：2027年起小鹏会积极进入到面向全球合作的新商业模式；新国标充电宝追踪：普遍贵30-100元丨智能制造日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901377&idx=2&sn=9588807f79c079e10ba053e07167052d)
- 8. [湖南理工男，捧红半个抖音网红，冲刺IPO](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901377&idx=1&sn=d5db825d1701a801dcac792e46eaf119)
- 9. [2027年，泡泡玛特们出海的第四道坎](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901354&idx=3&sn=14ee723c72085926846607d319b1aef4)
- 10. [知情人称有企业被AI盗划几千万，金蝶用友紧急发出风险提示；“人工智能之父”辛顿：可以仿照FDA监管药品的模式监管AI丨AIGC日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901354&idx=2&sn=b1b28564390c6d53fe98f00f0bd350cf)
-
-**智东西**
- 1. [全球视频生成开源生态，终于等来一款王牌基模](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817756&idx=1&sn=34f702be4aa454c0ba0ec67e7345d8c2)
- 2. [上海重磅新政！AI产业目标8500亿](https://mp.weixin.qq.com/s?__biz=MzA4MTQ4NjQzMw==&mid=2652817742&idx=1&sn=10be50422bb8f168590572807cd59774)
-
-**HackerNews每日摘要 on SuperTechFans**
- 1. [2026-12-30 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-30-HackerNews/)
-
-**InfoQ**
- 1. [LinkedIn 使用 Database Pin 在不停机数据库迁移过程中保障数据一致性](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300406&idx=3&sn=b42e1ab9f9fa91efa656e7d267d1cb42)
- 2. [让好内容发生，让真经验流动｜AICon 北京 2026 优秀出品人与明星讲师揭晓](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300406&idx=2&sn=52574526d26983f474de5394ef8b74b2)
- 3. [从问数到自建 Agent，出海企业正在把主动权还给业务一线](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300406&idx=1&sn=9b5f01d6aae60b97275b4ed06825743f)
-
-**小红书技术REDtech**
- 1. [搜广推数据引擎｜小红书 Zebra 索引数据架构流批解耦实战](https://mp.weixin.qq.com/s?__biz=Mzg4OTc2MzczNg==&mid=2247497608&idx=1&sn=0d2467bf7de69854fc58fc9d2f239b55)
-
-**谷歌开发者**
- 1. [一文全面了解 Flutter 3.50 新特性](https://mp.weixin.qq.com/s?__biz=MzAwODY4OTk2Mg==&mid=2652163787&idx=1&sn=f3d4796a59aa31e462b3d0304b5c5309)
-
-**腾讯研究院**
- 1. [当医学还没有答案，人类和AI能做什么？](https://mp.weixin.qq.com/s?__biz=MjM5OTE0ODA2MQ==&mid=2651000227&idx=2&sn=895e3e652affda31ed9b6df8500e5722)
- 2. [2027了，AI购物的风吹到了哪里？](https://mp.weixin.qq.com/s?__biz=MjM5OTE0ODA2MQ==&mid=2651000227&idx=1&sn=1a491f6520b86309db429d9778971ada)
-
-**笔记侠**
- 1. [何帆：狂热和恐慌之外，我对AI的另一种思路](https://mp.weixin.qq.com/s?__biz=MzIxNTAzNzU0Ng==&mid=2654911266&idx=2&sn=fc74648ea5e1cd2a630e7795dff1840b)
- 2. [赫拉利最新访谈：人类，只剩2件事可干](https://mp.weixin.qq.com/s?__biz=MzIxNTAzNzU0Ng==&mid=2654911266&idx=1&sn=8208e5ac000bb980eee2890ac1dc5b12)
- 3. [《金刚经》的4个字，乔布斯马斯克用了一生](https://mp.weixin.qq.com/s?__biz=MzIxNTAzNzU0Ng==&mid=2654911244&idx=1&sn=e1cc90eca1891b39c2978712e7f3bcf9)
-
-**字节跳动Seed**
- 1. [SeedWorld世界模型发布](https://mp.weixin.qq.com/s?__biz=MzkzMDY5MzYxNg==&mid=2247495572&idx=1&sn=fa9cfbd42971b23d13e827de5b84f643)
-
-**腾讯混元**
- 1. [Hypa 发布： 拓展物理世界智能体](https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ==&mid=2247499511&idx=1&sn=6d6d9acaf82e2e10d4908691c23a7910)
-
-**白鲸出海**
- 1. [年销6亿，国产潮玩被老外疯抢](https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&mid=2247580234&idx=3&sn=fcd7081998111eaa577f1b3b2fb40808)
- 2. [腾讯游戏2026年成绩单：自研游戏爆了5款，持续加注海外休闲](https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&mid=2247580234&idx=2&sn=b078d6e6a11194cf94a3107ab8388756)
- 3. [今天，Tipsy成了独角兽，AI陪伴也放出了年末成绩单](https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&mid=2247580234&idx=1&sn=a3eddf4a671d5d027a6b2ad127dc7e0c)
- 4. [23家出海厂商，「刷新」美国总榜](https://mp.weixin.qq.com/s?__biz=MzYzNTkyMTI2Ng==&mid=2247580153&idx=1&sn=243c29509d5d16f853e2fdf667f94a00)
-
-**深网腾讯新闻**
- 1. [AI短剧不再是一门好生意 | 深网](https://mp.weixin.qq.com/s?__biz=MzIwMTY1NDg4Nw==&mid=2247526260&idx=1&sn=936fbdb75ab1fc76a1b4e46c839537f4)
-
-**经纬创投**
- 1. [凌晨4点起床，年入10亿元：找到一件赚够了钱也不想停下来的事 |【经纬低调分享】](https://mp.weixin.qq.com/s?__biz=MzA3ODk5OTEzOA==&mid=2962189473&idx=1&sn=43b8b7f244d0adff98eb51183af752e5)
-
-**少数派**
- 1. [LuxMeter：专业级的老相机测光伴侣工具](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643324&idx=1&sn=d74d63d1d5b4eda51300b56ffe17d050)
- 2. [2026 最后一天 🦦「认领」一只水獭](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643319&idx=1&sn=d05186f7b3c53bb4893066b2fa34c9d2)
- 3. [Anthropic 被发现在 Claude 客户端中内置设备扫描模组 / 腾讯发布 Hypa 物理世界智能体 / Nothing 发布 Nothing Phone (4c) 手机](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643305&idx=2&sn=6c279702b2ae0eddad9dcd46da80f563)
- 4. [iOS、Android、macOS 近期值得关注的 6 个 App](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643305&idx=1&sn=e0d106539b018efebf94dfbe9e0316ec)
- 5. [腾讯发布 Hypa 物理世界智能体](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643279&idx=1&sn=5c2984ad6269c69a59c2d958517a5d01)
-
-**硅星人Pro**
- 1. [我的二次元同好不可能是AI科学家](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637259&idx=3&sn=3412019a58939fc37ccab2a001cd5b44)
- 2. [没必要朝Skydive缴械投降](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637259&idx=2&sn=b22b97dc1d9db6ad1769c98482938a22)
- 3. [一个小团队的RSI评测实践：只给分数的bench都是耍流氓](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637259&idx=1&sn=79b504c4598020fec4857b8c9746957a)
-
-**夕小瑶科技说**
- 1. [Claude 被曝安装间谍程序，你的电脑被扒光了](https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624638&idx=1&sn=8f6d877b9121a103ebe0d95b3c090d19)
-
-**Dwarkesh Patel**
- 1. [AI Labs Should Be Forced to Release Their Secret Models](https://www.youtube.com/shorts/e6GHlIMnPZ4)
- 2. [Why would we want robots to take our jobs? - Sergey Levine](https://www.youtube.com/shorts/RG5qK3J2fzs)
-
-**AINLP**
- 1. [Unsloth 发布了最强的 Qwen4 GGUF 版本！](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460417&idx=1&sn=748aea07beb163c262a3d155cd6d5b2b)
- 2. [110个开源大模型年终盘点，架构趋势全在这](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460370&idx=1&sn=d8fd66894ac148902e01acfdead8f8ea)
- 3. [Claude桌面端被指植入木马，Anthropic承认后连夜删除](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460353&idx=1&sn=5029c2c4bbe3c011ce9f1471ff2b2169)
- 4. [Tibo：我们明天继续重置！！](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460348&idx=1&sn=de0b621e868090dbbcd968f2687ce981)
- 5. [DeepSeek-V4.1-Flash-20261214 以 1154 分、每项任务中位成本 0.16 美元的成绩，在 2026 年结束时位居 Agent Arena Index 开放权重模型榜](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460329&idx=1&sn=28cba4ba7049d8f1258b598b67908fd6)
-
-**Matt Wolfe**
- 1. [Why I have mixed feelings about Anthropic...](https://www.youtube.com/shorts/JvNhxEwfWo4)
- 2. [A Little AI News, a Lot of Vibe Coding](https://www.youtube.com/watch?v=bEwEaXOyqTw)
-
-**AI科技评论**
- 1. [墨奇智能黄青虬：从理解世界到行动于世界，还差一次「合并」 | GAIR 2026](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247753044&idx=2&sn=ee18c7cff3e8cca8b5a5fe7cdf9ae27b)
- 2. [做了十年工业仿真，凌迪如何站上全球物理 AI 基础设施牌桌？](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247753044&idx=1&sn=fec58e853fff265314f85e54a10aea1a)
-
-**数据发布**
- 1. [2025年全国农业及相关产业增加值占GDP比重为14.98%](https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966200.html)
- 2. [2025年全国旅游及相关产业增加值占GDP比重为4.48%](https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966199.html)
- 3. [2025年全国文化及相关产业增加值占GDP比重为4.75%](https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966198.html)
- 4. [2025年全国数字经济核心产业增加值占GDP比重为11.0%](https://www.stats.gov.cn/sj/zxfb/202612/t20261229_1966197.html)
-
-**AI Engineer**
- 1. [How to Stop an Agent From Taking Migration Shortcuts](https://www.youtube.com/shorts/2xO9EckDzKE)
- 2. [The Agent Made Up an Email. The Judge Approved It.](https://www.youtube.com/shorts/CT_DhVgO4Y4)
-
-**ByteByteGo**
- 1. [ByteByteGo Live Stream](https://www.youtube.com/watch?v=PTllXbHx4zA)
-
-**机器之心SOTA**
- 1. [SOTA 日报｜Sand.ai 开放 MAGI-2 权重，月之暗面上线 Kimi K3.2 Flash API](https://mp.weixin.qq.com/s?__biz=MzkyMzcwMDIyMQ==&mid=2247504363&idx=1&sn=2380398c80310cb024a9427bc6d66702)
-
-**Simon Willison's Weblog**
- 1. [Datasette video advent calendar retrospective](https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/)
-
-**刘润**
- 1. [12月29日（勤商日历卡片）：如何成为一个有商业头脑的人](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792142&idx=4&sn=397c16d4acd38919d5337ff0b9385c13)
- 2. [景东无量山的木质香，甜得恰到好处](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792142&idx=3&sn=c3a8218626439079c70d7626993b48a8)
- 3. [吴晓波：AI闪耀中国2026（年度演讲全文）](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792142&idx=2&sn=ceed629874a6fd95c047c55f97bbfbf6)
- 4. [红星美凯龙，正在穿过那条隧道](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792142&idx=1&sn=fe88643834a7343f4f6fdd99743158f3)
-
-**Lenny's Podcast**
- 1. [The Problem With 996 Hustle Culture](https://www.youtube.com/shorts/MDm1dJibiTQ)
-
-**Y Combinator**
- 1. [3 Founder Journeys From Taipei To Silicon Valley](https://www.youtube.com/watch?v=I0FtrWmzwQg)
-
-**AICodeKing**
- 1. [Anthropic is collecting CONFIDENTIAL DATA from your phone & computer!?](https://www.youtube.com/watch?v=r4O-QQjQoI4)
-
-**All-In Podcast**
- 1. [Hugging Face CEO: AI Companies Are Not Being Honest About Cyberattacks](https://www.youtube.com/shorts/9YXjJXn0hYs)
-
-**Matthew Berman**
- 1. [Why Was Claude Counting Keystrokes?](https://www.youtube.com/shorts/Oz-04OhYsw0)
- 2. [What Anthropic Hid Inside Claude Desktop](https://www.youtube.com/watch?v=X0w_iz7OM_o)
-
-**科学边缘｜文明起源**
- 1. [【探秘】464穿梭时间.气泡人](https://www.ximalaya.com/sound/1036008216)
- 2. [【探秘】463为宇宙是模拟世界找证据](https://www.ximalaya.com/sound/1036008053)
-
-**十字路口Crossing**
- 1. [2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事](https://www.xiaoyuzhoufm.com/episode/6b3379cc9f0fd4d038064f4d)
-
-**晚点LatePost**
- 1. [胜宏投入的产线设备，要赚几代芯片的钱？](https://mp.weixin.qq.com/s?__biz=MzU3Mjk1OTQ0Ng==&mid=2247541047&idx=2&sn=45b7f8a7ea85e54c97e461d3ffdc74f1)
- 2. [每度电少赚 25%，宁德时代的利润去哪儿了](https://mp.weixin.qq.com/s?__biz=MzU3Mjk1OTQ0Ng==&mid=2247541047&idx=1&sn=8ec0db1cf2ee11637dfa0144795f9414)
-
-**逛逛GitHub**
- 1. [发现一个收录了 1400 多个音频模型的网站。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539343&idx=1&sn=311c64c70eb5327759d4359afc225d74)
-
-**开始连接 LinkStart**
- 1. [Vol.146｜人人都想做的 Personal Agent，是一门好生意吗？](https://www.xiaoyuzhoufm.com/episode/6b337ffe43f8cfef378a8c17)
-
-**Greg Isenberg**
- 1. [Marketing Engineering is the most in demand marketing job](https://www.youtube.com/shorts/9bsJENyY1uk)
- 2. [Start this agency in 2027](https://www.youtube.com/shorts/WT8ZdDHtS_8)
-
-**网易科技**
- 1. [最狂飙的一年，最“算账”的一年：2026大模型与Agent复盘与前瞻｜《请回答2027》·大模型与Agent篇](https://mp.weixin.qq.com/s?__biz=MjM5OTgyNTA0MQ==&mid=2650544266&idx=1&sn=fc759ff240d867c34faef34feab60622)
+ 1. [【自荐】最近折腾了个 ChatGPT 充值小站，来虫部落混个脸熟～](https://www.chongbuluo.com/thread-25690-1-1.html)
+ 2. [【自荐】开发了一款免费免注册的代理IP](https://www.chongbuluo.com/thread-25678-1-1.html)
+ 3. [【自荐】5 Letter Word Finder — 按位置查词，支持字母重组](https://www.chongbuluo.com/thread-25677-1-1.html)
+ 4. [2026 年个人总结给个建议吗](https://www.chongbuluo.com/thread-25676-1-1.html)
+ 5. [网络记忆留存一下，谭秦东](https://www.chongbuluo.com/thread-25668-1-1.html)
+ 6. [muse，10亿token](https://www.chongbuluo.com/thread-25667-1-1.html)
+
+**Android Police**
+ 1. [JBL Charge 5 drops to $99.95](https://www.androidpolice.com/jbl-charge-5-teal-100-promotion/)
+ 2. [Maglev downloads almost anything from the internet, plus it's open source](https://www.androidpolice.com/maglev-downloader-open-source/)
+ 3. [Samsung is fixing a bug that breaks HRV tracking on your Galaxy Watch](https://www.androidpolice.com/samsung-galaxy-watch-hrv-bug-fix/)
+ 4. [Moto G Play 2026 plus a full year of Mint Mobile for just $260](https://www.androidpolice.com/grab-a-moto-g-play-2026-year-of-mint-mobile-260/)
+ 5. [I don't sign, but Gboard's sign-to-text is the Pixel feature I'm happiest to see spread](https://www.androidpolice.com/gboard-sign-to-text/)
+ 6. [Withings will reverse change that blocks GrapheneOS users](https://www.androidpolice.com/withings-reverses-grapheneos-block/)
+ 7. [Gemini, ChatGPT, and Claude made my 2027 goals; one AI knows me best](https://www.androidpolice.com/gemini-chatgpt-claude-new-year-resolutions-2027-goals/)
+ 8. [This app tells you when friends are actually free for phone calls](https://www.androidpolice.com/this-app-lets-you-know-when-friends-are-actually-free-for-phone-calls/)
+
+**让小产品的独立变现更简单 - ezindie.com**
+ 1. [独立开发变现周刊（第172期） : 一款关键词工具，收入接近3万美元](https://www.ezindie.com/weekly/issue-172)
 
 **吴晓波频道**
- 1. [人工智能法草案提请审议，多位百亿基金经理离职丨财经日日评](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176046&idx=3&sn=a02079bddb35b57e38f8146db2340936)
- 2. [崔璀：优势2027，换一种增长（年度演讲全文）](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176046&idx=2&sn=fa9a73ad3de987a76d888fb291002723)
- 3. [2027年怎么活？吴晓波劝我们“不要被AI吓倒”](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176046&idx=1&sn=fec5414cb09ee7a3287d88676339c6bb)
-
-**花叔**
- 1. [是时候，用Vibe Coding改造物理世界了！](https://mp.weixin.qq.com/s?__biz=Mzg2OTA1OTAxNA==&mid=2247493284&idx=1&sn=400c7d1451dbc9cbd86ec270c5c3a9fa)
-
-**奇点折射**
- 1. [只专精一门技术的时代结束了，AI比你学得更快！Wolfram劝年轻人：照需求写代码的程序员正被替代](https://mp.weixin.qq.com/s?__biz=Mzg4NDQwNTI0OQ==&mid=2247591463&idx=1&sn=0d4c3327f45cbbe094e90613c19b85bb)
-
-**刘小排r**
- 1. [强烈推荐豆包输入法！](https://mp.weixin.qq.com/s?__biz=MzI1MTUxNzgxMA==&mid=2247504272&idx=1&sn=457db3186ac8ee2cebf78f5f44dac203)
-
-**Big Take**
- 1. [The US Prosecuted Two Chinese Nationals For Their Work in the Fentanyl Supply Chain](https://omny.fm/shows/the-big-take/the-us-prosecuted-two-chinese-nationals-for-their-work-in-the-fentanyl-supply-chain)
-
-**My First Million**
- 1. [Visa paperwork takes an immigration lawyer 50 hours. AI cuts it to 10.](https://www.youtube.com/shorts/lfJLONcok04)
-
-**硅谷101**
- 1. [AI十倍速的一周：聊聊Skydive、Astra6.3和被吃掉的垂直模型](https://mp.weixin.qq.com/s?__biz=MzA4NjUwNTI0OA==&mid=2247501402&idx=1&sn=837f180760e0095e1e3bb8f8a7bf9065)
-
-**The Diary Of A CEO Clips**
- 1. [If YOU Think AI Isn't A Bubble, You NEED To See This](https://www.youtube.com/watch?v=0WtybDs5FHk)
-
-**AI Master**
- 1. [How to Use Claude Code With a Database (Claude MCP Tutorial)](https://www.youtube.com/watch?v=yqcHhbgYRlE)
- 2. [ULTIMATE Claude Tutorial: How to Use Claude AI for Beginners in 2027](https://www.youtube.com/watch?v=XAhF6Ahrdlk)
-
-**屠龙之术**
- 1. [当所有的判断都在过期，我们为什么还要记录？---串台Next Token](https://www.xiaoyuzhoufm.com/episode/6b3320869f0fd4d03805956e)
-
-**有新Newin**
- 1. [Hulu北京：中国大模型一股意想不到的力量](https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247504820&idx=2&sn=2d4d9556eda3f8da98a3531fc0950213)
- 2. [从剪映到 Flova，郭列盯上了视频后期的生意](https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247504820&idx=1&sn=e756ef9d50b6c090f3cb5ecb4643568f)
-
-**古典古少侠**
- 1. [我差点忙到没力气做最重要的事](https://mp.weixin.qq.com/s?__biz=MzA4NTM2MTQzOA==&mid=2650673934&idx=1&sn=192d2dd805ad928da200cb2f04b201bd)
-
-**晚点再听LaterCast**
- 1. [前Siri负责人讲清2027 Personal Agents：Instinct、Grok Bot、Duet有何不同 | Josh Elman](https://mp.weixin.qq.com/s?__biz=MzcxMDA5NTI0OA==&mid=2247489992&idx=1&sn=40a43aa158781c47c8585557610e53d0)
-
-**卫诗婕｜漫谈Light the Star**
- 1. [100.离开小米 466 天，王腾新创业的访谈：大睡之年，比以往清醒](https://www.xiaoyuzhoufm.com/episode/6b3355829f0fd4d03805fa95)
-
-**Siraj Raval**
- 1. [I Built a Studio Booking Site in One AI Chat (Covey, Framia + Enter Pro)](https://www.youtube.com/watch?v=s5gKQhj6pWA)
-
-**十字路口Crossing**
- 1. [太佩服了！一手实测 Kling 4.5：连拍 4 支短片，居然全是一次直出](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649114070&idx=1&sn=fb9f42dc7280897918b9a6efd1251bbd)
-
-**Wes Roth**
- 1. [Anthropic just got CAUGHT red handed...](https://www.youtube.com/watch?v=yOYZ9heWHWs)
-
-**Latent Space**
- 1. [The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram](https://latent.space/p/dailygram/)
- 2. [[AINews] #DeClaude — Developer sentiment toward Anthropic hits a new low... as $ANT passes $2 Trillion](https://latent.space/p/ainews-declaude/)
-
-**PaperAgent**
- 1. [南大开源MiniSkydive，还用上了DeepSeek新模型](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247514783&idx=2&sn=d7e9bd3321441d7f0f54b7e34b5270bb)
- 2. [绝！这个新Agent给我用爽了！](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247514783&idx=1&sn=583dfbb25f9d94b35c745f95c90ce88d)
-
-**Jason West**
- 1. [AI Video Sound Effects Used to Be Rubbish. Not Anymore.](https://www.youtube.com/shorts/tGGjgerVhc0)
-
-**TED**
- 1. [If hearing your voice in a video makes you cringe, this might be the reason #TEDTalks](https://www.youtube.com/shorts/lH4EOcF4ygI)
- 2. [What Countries with Young Democracies Can Teach the World | Janelle A.N. Persaud | TED](https://www.youtube.com/watch?v=cHFcKnrlDh8)
-
-**硅基观察Pro**
- 1. [AI蓝领火了！36家公司干出5家独角兽，老师傅的饭碗也不稳了](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495054&idx=1&sn=618e930f89a6bfc7ce377c6d50b3324c)
- 2. [AI行业的第一批明星公司，正在退场](https://mp.weixin.qq.com/s?__biz=MzkyNTY1MjE2OA==&mid=2247495046&idx=1&sn=94b311a388dde22b59fb89ec1f0a8336)
-
-**财新**
- 1. [特别呈现 | 华为携手温氏，共建智慧养殖新模式，启航农牧科研新征程](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=7&sn=46d54ecb6e7dbfbda32affe44b8dce0c)
- 2. [土地出让，这些情形不计入契税](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=6&sn=deb59efe6261612c97ad36d26726cdc1)
- 3. [黄河边不到千米 兰州石化新项目遭质疑](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=5&sn=38e5ffcebaa0b68271134517eaa090c0)
- 4. [从女教师被霸凌看师生冲突](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=4&sn=e9440920d8fc6f23abae60402b34e460)
- 5. [骑手事故频发造成死伤 配送站负责人构不构成犯罪？](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=3&sn=ad41fc3c69cc51e406de8a1177f62353)
- 6. [深度丨养老保险挂靠代缴案发以后](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=2&sn=01701aae5263ad916348dc60ab2269f6)
- 7. [受贿数额特别巨大，国家发改委伍浩将受审](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336075&idx=1&sn=9d368a382198ee1dd14d1b42c9f6978f)
- 8. [独家｜法院终审认定《当你老了》歌词抄袭](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336050&idx=1&sn=a4d1217d2be5ce06f0a29da818263652)
- 9. [上榜近两年，长鑫存储被美移出“中国军事企业”名单](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336045&idx=6&sn=3d128031715b53ea66b283889ea9fd87)
- 10. [新央企中国特化集团领导班子公布 朱鹏任董事长](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336045&idx=5&sn=92b8b6fb95015bd52fbef6b7687e7a59)
-
-**阿真Irene**
- 1. [多模型组建AI团队如此丝滑，Mira零基础使用教程来了。](https://mp.weixin.qq.com/s?__biz=MzkxNzYzODgwNw==&mid=2247499512&idx=1&sn=fcfb4650dc8cd2404cf7e053fbb98153)
-
-**阑夕**
- 1. [视频模型不存在价格战，那拍一分钟到底要花多少钱？](https://mp.weixin.qq.com/s?__biz=MjM5NzY2OTE2MQ==&mid=2652257040&idx=1&sn=684702ca1b8c1f4c801f601a7cc10d1a)
-
-**Z Potentials**
- 1. [深度｜将全球第一梯队的视频模型开源，Sand.ai在下一盘什么棋？](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247520127&idx=1&sn=227231996a71aaa64500813f238cd74e)
-
-**财联社**
- 1. [以色列，设立“机器人”军种](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894465&idx=1&sn=211c141f8816ad732ed3f7c544a7cbf2)
- 2. [印尼矿业新政，震动市场](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894464&idx=1&sn=77cdb5b09304362326c0a93cb7bf125a)
- 3. [M Stand易主](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894458&idx=1&sn=f40c43a41cb13facbdff9a8b2dd05aba)
- 4. [【公告全知道】AI安全+华为鲲鹏+网络安全+低空经济！公司围绕AI赋能安全与AI应用安全构建产品矩阵](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894457&idx=1&sn=802759c9798d04cd11bd95530e706a29)
- 5. [官方：对个人消费者购置扫地、擦窗机器人补助产品售价的15%，最高补助500元](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894449&idx=1&sn=3069384f362e5ea372d17aec61fa0cd0)
- 6. [英伟达、亚马逊、Meta、特斯拉、英特尔、闪迪、应用材料、AMD、高通、ARM，集体低开](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894438&idx=1&sn=b5d8933107f44f81d83e6e8622e8650c)
- 7. [美国空袭古巴后，全球金融市场为何反应平淡？](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894424&idx=1&sn=182de0ea6c1aef41ccdff5627db7387e)
- 8. [刘强东启动“涅槃计划”：在AI、机器人浪潮中，尽力保住员工岗位，培训机器人维修等新技能，“京东不希望任何一名员工在新时代中掉队”](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894414&idx=1&sn=a597cc5dc14377dda9fe3ce166bcbe3b)
- 9. [两部门：支持个人消费者新购新能源乘用车、新能源皮卡车，最高补助1.3万元](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894401&idx=1&sn=d6c71d2576a3fbfc3432a717f52bb056)
- 10. [国资委首度定调：长钱稳市可做考核加分，也可容错免责](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894387&idx=1&sn=cae95166801a6da9244b8afe4577f65f)
-
-**PM圈子**
- 1. [不用辞职，不用考试！预算5万就能读到美国AI硕士？](https://mp.weixin.qq.com/s?__biz=MzI2NTE3NTgyNA==&mid=2650959996&idx=2&sn=78afec9799d88037bce19eba380baa75)
- 2. [满足这3点的人，天生就适合做项目经理](https://mp.weixin.qq.com/s?__biz=MzI2NTE3NTgyNA==&mid=2650959996&idx=1&sn=7dc30cc0bde08c6aafa44d4bc9ec47ff)
-
-**哈佛商业评论**
- 1. [下沉市场的下一轮竞争，拼的是精细化运营](https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&mid=2650154742&idx=2&sn=56820fc6965a42312b26ac7a13f49536)
- 2. [人人都在效仿顶尖员工，为什么团队反而越来越平庸？](https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&mid=2650154742&idx=1&sn=b9ce6d7e91da9dc77816db6cbff7fc3f)
-
-**斯坦福社会创新评论**
- 1. [只统计捐款的我们，错过了多少真实的慷慨？](https://mp.weixin.qq.com/s?__biz=MzU2NTExMjQ4Nw==&mid=2247543801&idx=1&sn=f01a5f738e0d6880b768624bef58f3ca)
-
-**蚂蚁技术AntTech**
- 1. [CCF ChinaData 2026 主题演讲分享：大模型如何把通用知识变成表格决策能力？](https://mp.weixin.qq.com/s?__biz=MzI0Nzc3MTQyMw==&mid=2247539093&idx=2&sn=5da610544f71e7a12ef5f21c38b20b0b)
- 2. [蚂蚁开源全双工语音模型 LLaDA3.0-Live](https://mp.weixin.qq.com/s?__biz=MzI0Nzc3MTQyMw==&mid=2247539093&idx=1&sn=d4fda6808aed3df52be12fc1c686817d)
-
-**青稞AI**
- 1. [OOD 泛化并没有死，只是大模型终于开始重视数据了](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522457&idx=1&sn=66099ccb6dec49cf6c691ddbc977d5dc)
-
-**猫笔刀**
- 1. [悬念留到了最后](https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&mid=2247499289&idx=1&sn=50c3cea945580e6e699fa45bf3349cf6)
-
-**华尔街见闻**
- 1. [全球网络安全产业链全景图：AI重构攻防格局，谁将率先受益？](https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247651758&idx=4&sn=b5064fbdd4bcfa495aebc72226bc334a)
- 2. [全球央行仍在买黄金，但开始挑价格了！](https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247651758&idx=3&sn=27828f4aeaafcaf12c7ebe3ea1d40e27)
- 3. [DeepSeek大神：我还不能“大睡”，明年AI将强到无法想象](https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247651758&idx=2&sn=76d5a5172e1d384a1a355315015df003)
- 4. [“大空头”Burry：AI泡沫已破，但现在还不是做空英伟达的时候](https://mp.weixin.qq.com/s?__biz=MjM5NzAwMzU0MA==&mid=2247651758&idx=1&sn=0ff3fcfa36559e486c7ec6f64d080743)
-
-**投资界**
- 1. [硅谷六十年：迷幻药、灵媒与AI](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751268&idx=4&sn=28889e6cd1641b567c68ea26a3037c50)
- 2. [漫威，没救了](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751268&idx=3&sn=040c0150a0f09cabb6c276224549f13c)
- 3. [中国脑机接口爆发前夜](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751268&idx=2&sn=871bdd7a2582710dcf94243e68f3b54e)
- 4. [独家|蒋珊珊&杨天真：我们这样做VC](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751268&idx=1&sn=01e662cb4981d7e0b75e3af9a08dab23)
- 5. [“大睡理论”火了，DeepSeek研究员：别睡](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751212&idx=1&sn=1fda88df0790f09655ec03cdcf2ce7de)
-
-**CSDN**
- 1. [136项设备信息被扒，Claude被曝偷偷扫描用户电脑，Anthropic员工回应：已紧急关闭！](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247840480&idx=2&sn=434a8a3e1455813ed67bc69d38a128b3)
- 2. [从 “适配” 到 “经营”：鸿蒙生态陪伴开发者做好“长期生意”](https://mp.weixin.qq.com/s?__biz=MzkzMDY1NDgyOQ==&mid=2247840480&idx=1&sn=c802a7034c418fce557f6ddf38ad6e6f)
-
-**三联生活周刊**
- 1. [薛记炒货红薯条，再不吃就被韩国人抢没了？？？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622229&idx=2&sn=e445a7f3e17c6753e7caa64c9fdd6a4f)
- 2. [特朗普为何突然下令袭击古巴？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622229&idx=1&sn=69e8758819acf25579f56bf1337b0737)
- 3. [“一年只读九本书，是我今年最反效率的决定”](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622211&idx=2&sn=712b4d427c3a26008f7eded122d8ab83)
- 4. [曾经的减脂王者“塌房”，它才是最被低估的“膳食纤维的神”？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622211&idx=1&sn=841d3c78fa82f2d77dc2f6d3f1071ba6)
- 5. [为什么越来越多的人愿意走进大自然去运动？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622199&idx=2&sn=e52eab236b7688dace1fc1d45d8afb1f)
- 6. [2026，在时光中找到时光](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622199&idx=1&sn=bc1507f4e5b159b1422738405e7e598b)
-
-**槽边往事**
- 1. [怎样成为一名二手 CD 垃圾佬](https://mp.weixin.qq.com/s?__biz=MjM5MjAzODU2MA==&mid=2652813139&idx=1&sn=3fe47ac7271dedfce8c40f26e6ee2b17)
-
-**武志红**
- 1. [武志红：一个人从自卑到自信，只隔了这4个字](https://mp.weixin.qq.com/s?__biz=MzU2ODI5ODMzNg==&mid=2248023252&idx=2&sn=e6bd85ac18d86f2a2dbe60f0f1c38f37)
- 2. [父母少吃这1种苦，对孩子是件大好事](https://mp.weixin.qq.com/s?__biz=MzU2ODI5ODMzNg==&mid=2248023252&idx=1&sn=85d70cbfc0120ea1bfdbad7302dd8b90)
-
-**周国平**
- 1. [生活是伟大的失眠](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370651&idx=2&sn=88a5aeae892b4cd03d105cef5f4bf495)
- 2. [保护好人生这两项价值的人，过的不会差](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370651&idx=1&sn=9cc14e844378b653262547310b259440)
- 3. [周国平亲写羊年吉祥春联来啦~~~](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370669&idx=1&sn=2adb1efc3f7d98ef39247f1a1a00d845)
- 4. [马斯克最新预警：未来20年AI威胁最大的是…](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370530&idx=1&sn=ceb76e5f65b9bb08e5b0576a7bae2a1d)
-
-**丁香医生**
- 1. [长了口腔溃疡，你最该做的事只有一件！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101753&idx=1&sn=15a6b31c53c3e2287d300d81f1935150)
- 2. [丝状疣需要治疗吗？不治疗有什么后果？](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101679&idx=4&sn=af2cf28680bb05fac80783fe7510f469)
- 3. [体检查出结节、增生、指标异常，要紧吗？](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101679&idx=3&sn=88f8d19b3318d50a42f0cf4c201bc2d7)
- 4. [DHA 真能让孩子变聪明？答案和你想的不一样](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101679&idx=2&sn=119af5eca179a6eb3c69ababaec8e8ce)
- 5. [网评最夯「催屎」食物出现了！几块钱一把，真的可以天天吃](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101679&idx=1&sn=b37a7fc5e3dfad706a5f58f531668480)
- 6. [鱼油和鱼肝油，能互相替代吗？](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101674&idx=4&sn=dfef1060a5ede21284a4851ee82e90d6)
- 7. [一套玩具，能把娃的数学玩开窍？2 岁后一定要试试！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101674&idx=3&sn=f091496b1683d7e792fd6702034b2ba8)
- 8. [脸上反反复复红一片、掉皮屑，小心是这种菌在作怪！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101674&idx=2&sn=fa5dd9c99fda5a29b9b6180bdc02bb9b)
- 9. [一种被严重低估的肉肉，好处真的太多啦！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101674&idx=1&sn=7f5cd29e16e08da1d5c06c162ec7c1d9)
-
-**钉钉**
- 1. [钉钉9.0.20：把工作里的小麻烦，一个个变顺手](https://mp.weixin.qq.com/s?__biz=MzA5Mzg0NDIxMg==&mid=2247514139&idx=1&sn=49151d7d63a0f96868ff99d4f3a7b09d)
-
-**老俞闲话**
- 1. [转载丨夸一夸霞客号上的一群年轻人！](https://mp.weixin.qq.com/s?__biz=MzA4MjI5OTMxNQ==&mid=2650585808&idx=1&sn=a37bbcda369e5942074aeedcde38e60b)
-
-**36氪**
- 1. [水瓶座才是AI的未来？OpenAI上会吵了20分钟](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915642&idx=4&sn=cb07b36766e4c9d4cdbe4f12f61eaeb0)
- 2. [从游戏出发，AI时代的下一门生意在哪？](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915642&idx=3&sn=c3a205815512f0fcde7c5273fe1e1ffe)
- 3. [谁来管管港交所](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915642&idx=2&sn=3a73b9782bfcfaac4729d8ea70590f10)
- 4. [从一篇论文到一门生意，中间还差什么？](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915642&idx=1&sn=95790fbe1eb6ee59e8842c1175718c26)
- 5. [为了防AI，美国人把柯达和施乐买爆了](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915628&idx=4&sn=8963ce61de01345cbdae8d08579e0d1a)
- 6. [玩家不按剧本走，AI游戏怎么接招？](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915628&idx=3&sn=3fb4c058bde28831c84e4fb43e11d1a8)
- 7. [跳槽开价超9万美元，但美国人等不到大环境变好了](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915628&idx=2&sn=1d2a4c55e1e48a27ad7882db8d987ee9)
- 8. [专访美团大模型负责人蔡勋梁：和国产芯片「死磕」的三年，跑通超大规模训练](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915628&idx=1&sn=edab3582de4cd1528cdb4c90f67f6d4b)
- 9. [2027年科技圈的「第一场大戏」](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915449&idx=4&sn=0febc2e957be6d832f430de1e88ab995)
- 10. [红杉押注，MirroS累计完成超亿美元融资：用代码重写物理世界丨36氪首发](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915449&idx=3&sn=99870e7f4633a11f8753c2d910b7ba87)
-
-**张佳玮写字的地方**
- 1. [就算有害，谁许你说来！](https://mp.weixin.qq.com/s?__biz=MzA5NjY2NTcxOA==&mid=2650428821&idx=1&sn=12ce91c59bf01f5154e53660870d31a2)
-
-**香帅的金融江湖**
- 1. [怎么从日度价格波动中，跳出自己的投资“窄框架”？](https://mp.weixin.qq.com/s?__biz=MzU5MzA3ODIyMw==&mid=2247544873&idx=1&sn=15b5fd3816ad38138006f4332f3faece)
-
-**新周刊**
- 1. [意大利螃蟹成灾被焚烧，为什么不能吃掉它们？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923413&idx=3&sn=721cc652cb79ae3576f6b97a3d400ae6)
- 2. [电动汽车碰撞后安全要求拟提升，“60分钟不起火、不爆炸”](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923413&idx=2&sn=6c075149a547f2bbac91cbdcf3c9aba7)
- 3. [被刷屏叙事包围之后，我们还能找到好故事吗？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923413&idx=1&sn=8eed6f478f5b830b826cf1983e584f9e)
- 4. [DeepSeek向普通用户收费，梁文锋也扛不住免费对话了](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923402&idx=3&sn=27283e52b1838691df4bd245dda0fb66)
- 5. [这届中女“绝交”，只需要8分钟？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923402&idx=2&sn=879753e2269e2b735b8127d968aba988)
- 6. [今年学了太多“大理论”的年轻人，其实只想好好大笑一场](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923402&idx=1&sn=a46488446334f4b3d98346919aa02bfa)
- 7. [沉迷AI的老板们，生意更好做了吗？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923286&idx=3&sn=21ad0f931ef7b0a4105cc2d32bc7a804)
- 8. [河南麦当劳产品缺货外卖停摆，加盟方十余年净开店不到100家](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923286&idx=2&sn=3b75ea37f607a33e9f0efe40e2333940)
- 9. [80岁的奶奶离婚了：一场迟到的“娜拉式出走”](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923286&idx=1&sn=b44774873e4186f88ece08ac699a3f8d)
-
-**央视财经**
- 1. [40分钟→4分钟！省下200多万元！AI这笔账，远不止于此→](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310071&idx=2&sn=d999b50de9ba4a8369cd4ef1a04caeea)
- 2. [农业银行、中国银行、建设银行、交通银行，集体发声！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310071&idx=1&sn=06fa3b4ea7fd9fea60e7b239f423ec5a)
- 3. [向微观，向深空！AI，成科研“新力量”](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310051&idx=2&sn=0eb2a73823802b30502e994a6503f18a)
- 4. [公安部刑侦局提示：请企事业单位立即排查！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310051&idx=1&sn=30d879b0feea49c030bc198717e1963c)
- 5. [城市何以“智”变？这场盛典给出年度答卷→](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310041&idx=2&sn=12106d6049d03517b21be0813ded9f40)
- 6. [恐袭至少34人死亡！我使馆紧急提醒→](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310041&idx=1&sn=086f03afee4324448c3ca19d2c311c81)
- 7. [2027年“国补”，来了！补贴额度→](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310030&idx=1&sn=ec110b42834b786b28cede11433e4f7e)
- 8. [官方通报！41款App被“点名”，速自查→](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310004&idx=2&sn=5f42c58e0ae39b624dba1da2613221f8)
- 9. [利好来了！上海，重大发布](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310004&idx=1&sn=22f36e371062fb5424198c24698e0636)
- 10. [5.4亿年、埋深超4500米，中国发现全球最古老的高产页岩气层](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658309995&idx=1&sn=e39526f0655486e2f6df362dc9426d42)
-
-**南方周末**
- 1. [2027南方周末 x 三联中读：巨变时代，普通人更需要真知识](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709006&idx=3&sn=a44d0bfccaa191968a5e9d119390ba6f)
- 2. [走出孕期疫苗接种的困境：近四千例接种能否打破安全性疑虑](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709006&idx=2&sn=567395a3b90583058d920e115ef58e25)
- 3. [鸿蒙破亿：这一年，更多人开始创造未来](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709006&idx=1&sn=b8ec758fcf1ab1b94c0007612776c901)
- 4. [受贿1.96亿余元，倪强一审被判死缓](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708999&idx=2&sn=32d586f329292baf8a39abdf2532881f)
- 5. [竞业还是禁业？离职员工的权利边界难定](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708999&idx=1&sn=ee685b2ec83b3dc1fcb805b3ba7a496b)
- 6. [嘴壮又无禁忌的年轻人，盯上了飞机上的“隐藏菜单”](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708971&idx=2&sn=f5d0f775d7b7a3091f2366c4b1aadb60)
- 7. [在最熟悉的地方慢慢享老](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708971&idx=1&sn=06fe20394d00b263b0053c606e3ad636)
- 8. [2027南方周末双订阅 | 每个家庭都需要的一份阅读计划](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708957&idx=3&sn=08881f55b8c854a19b069eef999e8c57)
- 9. [美国突袭古巴，特朗普试图用战争留存政治遗产](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708957&idx=2&sn=1c4a43a5d017c3db3b2586ede9e71dcf)
- 10. [学会写人物，你也可以为身边人立传](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652708957&idx=1&sn=d70d6e5a13f665124b8ef79f9dc11b98)
-
-**果壳**
- 1. [肛门的密封性怎么这么好？身体里装着屎，外面居然闻不到！](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387261&idx=1&sn=5621db20016418eec97d31ea80eae622)
- 2. [为什么做完饭就没食欲了？是天生不爱吃，还是冷饭冷菜太难吃？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387243&idx=3&sn=f670942ff51ca3719cc4fc14f25cb77a)
- 3. [这种难以描述的臭味，自己闻不到，别人却被熏得受不了......](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387243&idx=2&sn=2ebe378449ae108314ce1c5a5957f847)
- 4. [大水大睡之后，终于轮到大蛋白拯救人生了](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387243&idx=1&sn=75bf2bd08cba54ac8938fa9d7603c4cc)
- 5. [“碳水脸”这锅，碳水背得冤不冤？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387158&idx=3&sn=39c29fbcbd08c8950a56da6d1ea257f9)
- 6. [我的嘴只能张开两指了，吃寿司都要在盘子里分开才能往嘴里递](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387158&idx=2&sn=fd26f230d81078b38b33961630a2b985)
- 7. [为什么现在冬天大街上穿牛仔裤的越来越少了？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387158&idx=1&sn=0964d8cc8b99e8dfa10b526b7f93bbc0)
-
-**高瓴创投**
- 1. [GLV号外｜质禾科技连续完成两轮融资，让光在芯片上快速“换道”](https://mp.weixin.qq.com/s?__biz=Mzg4ODAwNDczMw==&mid=2247506631&idx=1&sn=2fc9a54427c6ef1e5b8e1c6ae8d508a9)
-
-**小林coding**
- 1. [Harness 卷到下一步了，直接把模型后训练做进了工作台](https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ==&mid=2247567720&idx=1&sn=e974fdbeb3bea59ab18173eeb2688105)
-
-**雪球**
- 1. [一文读懂那些字母基金](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396201&idx=3&sn=78121fa1ee3557622c8060552a9996e4)
- 2. [资本开支增速回落之后，AI如何换挡?](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396201&idx=2&sn=1bd1823ab417dd5a6db77cc284388ad5)
- 3. [1500亿GPU龙头冲高回落！一度涨超12%，收盘微涨0.2%...地缘冲突重燃，油价为何持续走弱？](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396201&idx=1&sn=f600efb69b19775bbcf6737dbadc740b)
-
-**砺石商业评论**
- 1. [华为如何一次次抓住时代级的大机会？ | 每日视频](https://mp.weixin.qq.com/s?__biz=MzIyMDMyNTMwMw==&mid=2247639444&idx=2&sn=fa0c6491df8efab716e42bf862177be0)
- 2. [零跑组织变革背后：以终为始的“造钟者”朱江明](https://mp.weixin.qq.com/s?__biz=MzIyMDMyNTMwMw==&mid=2247639444&idx=1&sn=486b70c2a5a0752c3cc6b827ee8abf05)
-
-**见实**
- 1. [下周！开年第一场重磅大会来了！](https://mp.weixin.qq.com/s?__biz=MzU3NTU5NDc0NA==&mid=2247611934&idx=1&sn=fd8d7a15a19a4b2d7d383c8887bdbbf2)
- 2. [下周见实开年大会的嘉宾、议题和与会者都超猛](https://mp.weixin.qq.com/s?__biz=MzU3NTU5NDc0NA==&mid=2247611923&idx=1&sn=caed4a07c1366c3f6724da224c8793b9)
-
-**脑极体**
- 1. [这一年，那些人：活在AI阴影下的加沙青年](https://mp.weixin.qq.com/s?__biz=MzUxNTUyMjE4Mw==&mid=2247540205&idx=1&sn=fde0a20c82d0fce209e9bc986aef7b41)
-
-**虎嗅APP**
- 1. [44岁香港AI创业者坠楼：穿行风口之间，与一本模糊的账](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231073&idx=4&sn=bc6f47a81fd44adcafacca2f7c2a48e5)
- 2. [比亚迪给“智驾收费”上眼药](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231073&idx=3&sn=c19734a40daae49ed6a84eee15ff56b9)
- 3. [Booking们，为何输掉中国？](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231073&idx=2&sn=b43e6fd24a542e72cc7c7888935538ba)
- 4. [微博裁员：安稳日子是如何慢慢消失的](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231073&idx=1&sn=1c79113e133e38ea250c06f843ef1fba)
- 5. [休学创业的中学生和“睡大觉理论”下的中年人](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230994&idx=4&sn=4f3184e73c9645225eef6fb9562f06f6)
- 6. [讲究起来的我们，已经很难再将就](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230994&idx=3&sn=f7be50f39bbfdd1b5868dd637a1104ae)
- 7. [OpenAI，陷入一场昂贵的时间赛跑](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230994&idx=2&sn=cd3768b2653276b5ce2b6614bf8b4745)
- 8. [2027：AI十倍加速](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230994&idx=1&sn=39202f879b5b947535c14e10dc4fb349)
- 9. [今年“最大”破产案诞生了](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230914&idx=3&sn=7416b6ee2add36dee6cbdf77c9b08e93)
- 10. [早报｜古巴宣布与美国断交；字节86人被辞退、11人涉嫌犯罪；王传福给高管立规矩：要说就夸同行；大疆3名前员工被裁定违反竞业限制](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656230914&idx=2&sn=4e38589c2ffcf36c87858232d46fd31e)
-
-**钛媒体**
- 1. [马斯克回应英伟达芯片打折传闻；四类贷款贴息政策延至2027年底 | 科股快报](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081871&idx=4&sn=cbc7782c64059425bf1bbc53c30d4704)
- 2. [重构增长价值链，雅迪给出了穿越周期的方法论](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081871&idx=3&sn=178841230fb5adb283c4f84b2c023a92)
- 3. [年销百万后，零跑让造车的人去卖车](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081871&idx=2&sn=55d1d2ead282e808be3e43dd4bfb88fb)
- 4. [智元姚卯青：没有人比我们更懂部署，规模化已成护城河](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081871&idx=1&sn=1f284223773de331f68a5061da7e358b)
-
-**东方财富网**
- 1. [龙虎榜复盘：中国长城净买额居首](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696906&idx=5&sn=7fc21a7836d093b693c010c8ba7ada0d)
- 2. [AI攻击全球金融系统！“信”字辈股票火了](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696906&idx=4&sn=d9a3d71cf9aa44f4d6baa69f17175564)
- 3. [韩国散户接盘！年内亏损1400亿](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696906&idx=3&sn=a5a283fecebe748622af6b09ea26c35f)
- 4. [限时跨年福利来了！最高8.8元红包一键领取](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696906&idx=2&sn=e477bdd1cdb5d8ee5883dfa97f6a8446)
- 5. [战争、加息与AI：2026全球资产大洗牌](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696906&idx=1&sn=bb41402953c9b4aee72607be1f088d7f)
- 6. [元旦前最后几天，这几个方向别忽略👀](https://mp.weixin.qq.com/s?__biz=MzA5NDMxMzQxMA==&mid=2651696829&idx=1&sn=69212b8229b85b50631756485cd48bc8)
-
-**南京发布**
- 1. [识别车速上限提高至180km/h！新规实施时间明确](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002978&idx=1&sn=7edf9ba267a514564e4ec87a85676d8a)
- 2. [厂里来了新手](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002969&idx=1&sn=0f2a5320ca37bd610bb560449108feac)
- 3. [元旦春节期间，全天候免费开放](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002965&idx=1&sn=33e9306dc3fbb1dd17c82faf2832ca8e)
- 4. [拥 堵 预 警](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002958&idx=1&sn=dd0eed58b2a4798de5edfeccd5a30693)
- 5. [又一全球总部要来了](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002952&idx=1&sn=4ed1cf93c7f969eb5c301b16abf77b4e)
- 6. [南京⇌盐城，2027年1月1日正式开通](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002908&idx=1&sn=4b787fb408328d2b8aa85b74604eb980)
- 7. [辟 谣 公 告](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002895&idx=1&sn=0381bc84aaa7194a0bf75dd59f93f77f)
- 8. [南京一企业宣布：正式向全社会开放“训练场”](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002873&idx=1&sn=f56c737d64f0e684a977fb2e2419be65)
-
-**网信中国**
- 1. [此行间·2026“向东看”，世界看到了什么？](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547720&idx=2&sn=6717057fdfa95776d4275c103e75241e)
- 2. [经纬线·与中国同行，就是与未来同行](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547720&idx=1&sn=120d4c288371c7570e73abdd6f8ddfb8)
- 3. [看图学习丨“产业出题、科技答题” 开局之年总书记指引这条融合之路](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547691&idx=1&sn=6bc7541772619660679680f985c1a20e)
-
-**刘言飞语**
- 1. [2026 年的推荐 ｜ there is no country for old men](https://mp.weixin.qq.com/s?__biz=MjM5NDkyNTUzOA==&mid=2657930314&idx=1&sn=00a2d896da2e6a7b68d50d09e8bd9312)
-
-**凤凰网**
- 1. [谭秦东的最后几年：疾病、谋生与一个家庭的重担](https://mp.weixin.qq.com/s?__biz=MzU4NDQwMDk5OQ==&mid=2248150010&idx=2&sn=877fb40916e01ac90aa8132231bb8de5)
- 2. [一声 “嗯” 之后，AI 怎么替你付钱](https://mp.weixin.qq.com/s?__biz=MzU4NDQwMDk5OQ==&mid=2248150010&idx=1&sn=fdee4368baecf7400760e3eb170b8b28)
-
-**毛有话说**
- 1. [美古战争，一触即发？](https://mp.weixin.qq.com/s?__biz=MzI5ODMzMDU3OA==&mid=2247525225&idx=1&sn=2bc83f9107ab14a0a7187c24e74dd8a5)
-
-**王吉伟**
- 1. [年终盘点：从MCP、A2A 到 ANP、Pilot ，Agent 协议的十个里程碑](https://mp.weixin.qq.com/s?__biz=MzA5NjMzODEwNQ==&mid=2650598060&idx=1&sn=ad679d428391f47b6075b05bc3bbedcb)
-
-**小互AI**
- 1. [明年天天用的 可能就是「中杯」...](https://mp.weixin.qq.com/s?__biz=MzYzMjk0NTU5Mw==&mid=2247510554&idx=1&sn=98e9fa7f71c24c3671af87bcfb183bf0)
-
-**篮球先锋报**
- 1. [杨瀚森再次官宣离队...](https://mp.weixin.qq.com/s?__biz=MzAxNjc1MjE2NA==&mid=2650846200&idx=2&sn=9ec7841f857072b64488a19b3c0825d1)
- 2. [官宣裁掉，最好的去处或许是退役...](https://mp.weixin.qq.com/s?__biz=MzAxNjc1MjE2NA==&mid=2650846200&idx=1&sn=b025ebe0e2ac891ec5c3b064666c8570)
-
-**NOV心理**
- 1. [逢吵必赢的12字公式，为什么赢了反而更糟](https://mp.weixin.qq.com/s?__biz=MzYzMzA3NDg5Nw==&mid=2247486068&idx=1&sn=79e3c763bad82424b390a265e41e949b)
-
-**智能涌现**
- 1. [专访美团大模型负责人蔡勋梁：用5万张国产卡搞训练，换来了什么](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519464&idx=1&sn=fe46a48b0fe3f5c75c4f4680f23386fd)
-
-**雷峰网**
- 1. [行业巨变下，AI如何改变了中国制造的利益分配？](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761346&idx=2&sn=400e13f06f73d40021933f8649040e42)
- 2. [MiniMax 接入 DeepSeek 后，我们让 M4 和 DeepSeek 1214 各造了一辆特斯拉](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761346&idx=1&sn=3bcb8a814b99d6102cf47048a81633f5)
- 3. [蚂蚁灵波完成60亿元A轮融资，将加速推进机器人「通用大脑」商业化](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761277&idx=2&sn=f0adb0c1d5e4fdd0a5321ed93a7afa70)
- 4. [AI Native企业图鉴：下一代公司长什么样？](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761277&idx=1&sn=1056244b6ebb2320a18a87cde95a2da8)
- 5. [太疯狂了！Anthropic员工发言：特定情况应允许Claude杀人；长鑫存储被美国移出涉军名单；亲手教AI取代自己！DeepSeek研究员自曝或将失业](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761264&idx=1&sn=249a92336d6558dee14bffffdfffd156)
-
-**经济观察报**
- 1. [AI进入组织之后，组织架构图最先过时](https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670407353&idx=4&sn=1f4b8ce81a3aa1bae9e89def0c7d33ff)
- 2. [告别单纯比拼收益率，超6万亿元现金理财迈入精耕期](https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670407353&idx=3&sn=9c90ad88e743c171e43e2d1627c270e6)
- 3. [清香破圈：一场抖音挑战赛如何让年轻人自发“汾享热爱”](https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670407353&idx=2&sn=6ad8f2e725d10fab6cf323a9dc9bfe80)
- 4. [老巷陌，新烟火，京行长伴](https://mp.weixin.qq.com/s?__biz=MjM5OTExMjYwMA==&mid=2670407353&idx=1&sn=e7d483c8e2d00b07e2d35f3f1c0e88f3)
-
-**央视网体育**
- 1. [郑钦文新赛季首战即将打响](https://mp.weixin.qq.com/s?__biz=MjM5NjM4ODQwMQ==&mid=2651030668&idx=1&sn=6dd38a963acd29762315ea07b9ebd5f6)
-
-**麦肯锡**
- 1. [从本土领军到全球竞逐：中国时尚品牌正在崛起](https://mp.weixin.qq.com/s?__biz=MzA4MDUzOTIxNA==&mid=2653869874&idx=1&sn=37022e75f9ff86ced16507d85869a5f9)
-
-**zartbot**
- 1. [或许也是苦涩的教训:  关于模型架构的一些反思](https://mp.weixin.qq.com/s?__biz=MzUxNzQ5MTExNw==&mid=2247500033&idx=1&sn=12d97ff3065d97aa1caa822c5d68c264)
-
-**环球时报**
- 1. [开足马力造武器，没让欧洲更安全](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654179783&idx=3&sn=88a22dbb9d959e4e4ef6e247daf06b56)
- 2. [高市早苗要迎来“特拉斯时刻”？](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654179783&idx=2&sn=af11b385a5c40f8edb78122ade90ffac)
- 3. [安理会举行紧急会议，古特雷斯发声](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654179783&idx=1&sn=54553352b297192403eb3cf13819fe40)
- 4. [“有人问我：巴基斯坦人真的有机会进入太空吗？今天，我可以回答：当然可以！”巴基斯坦航天员齐尚·阿里走进北京校园](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654179757&idx=5&sn=10d9a45903c388372387123d6ca838fc)
-
-**科普中国**
- 1. [科学家把年轻小鼠和老年小鼠养在一起，一个月后，奇怪的事情发生了……](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156720&idx=1&sn=2e8a92a2a1127ea0c3b928abbcf2a844)
-
-**人民日报**
- 1. [你以为是营养精华？别想多了](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053242&idx=1&sn=f027abc29e02741bd7597a8898d8afed)
- 2. [【夜读】完成4件小事，好好跟2026说再见](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053236&idx=1&sn=520cee3742c2bbbb5e8d1b9dc7e65030)
- 3. [2027年“两新”政策“上新”！（附消费品以旧换新补助标准）](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053234&idx=1&sn=5fa988b26ca6c15231f64c55ee599f5d)
- 4. [网购衣服发现不合适，退货后惊觉“不好”！2万元金手镯还在衣服口袋里……](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053226&idx=1&sn=98cfac3c251279b2918e128b802e1657)
- 5. [人民日报社2027年度公开招聘工作人员公告](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053218&idx=1&sn=385b7aa397361e3044baa10cd8b7db6f)
- 6. [四项贷款贴息政策，延续至明年底](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053186&idx=1&sn=692bb3b887d2cb00bbd4d4126063694b)
- 7. [受贿1.96亿余元，倪强一审被判死缓！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053180&idx=1&sn=f91ef50d56b2306e12303a41b0e3f51a)
- 8. [中央纪委国家监委通报](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053157&idx=1&sn=1ffa75f11e4007143583b5a4e206eeb8)
- 9. [大额存单，密集上新！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053156&idx=1&sn=2f48027d91d7810e0b8de3fd2accdb4b)
- 10. [小理发店因叫“东尼”，被英国公司起诉，终审判了](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053128&idx=1&sn=46ac0f5440167739fabbb29c723a6f05)
-
-**央广网**
- 1. [联合国安理会就古巴局势举行紧急会议](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952608&idx=1&sn=3dbe60e0aa77132649b9e5e22fe4c961)
- 2. [2027年“两新”政策“上新”](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952580&idx=1&sn=49b3bcc6561da7a05d10f05c22713c71)
- 3. [中央军委表彰全军军事训练先进单位和先进个人](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952578&idx=1&sn=82bf4d8dbe1ba516d8de84f3fdb6c532)
- 4. [官方回应“南大碎尸案疑告破，91岁男子被捕”→](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952576&idx=1&sn=e89a5937fed31dc79a9247ceda19ba5d)
- 5. [清香破圈！“大家都爱汾酒”抖音挑战赛，如何让年轻圈层自发“汾享热爱”？](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952574&idx=2&sn=5d5603059f386e554fa55c865f779bb7)
- 6. [歌手陈楚生身份证号被公开、手机屡遭来电骚扰，被“开盒”案细节公布→](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952574&idx=1&sn=ded9174b1b14f72a57149c930a53e654)
- 7. [受贿1.96亿余元，海南省委原常委、秘书长倪强一审被判死缓](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952560&idx=1&sn=f8187053dd07be877c52269ddd217292)
- 8. [中央广播电视总台羊年春晚分会场发布](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952517&idx=1&sn=bfcd07c97d9e0ca2ffec578a9fe05631)
- 9. [99次！2026年中国航天发射次数创历史新高](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952497&idx=1&sn=cecb923d0e303db9340170dced5aca3f)
- 10. [坚信“官方直播间不骗老年人”，40万治病钱却打了水漂；商家跑路，保证金清零，这事怎么办？](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952487&idx=1&sn=be927c3196ed6788c5d5db3536748e2c)
-
-**南风窗**
- 1. [汾阳市阳城镇回应了，“已妥善安置”](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540712&idx=1&sn=452f8c86037ca0b922ce5bb37f392805)
-
-**公安部网安局**
- 1. [第三届“数证杯”电子数据取证分析大赛决赛在浙江宁波举办](https://mp.weixin.qq.com/s?__biz=MzU0MTA3OTU5Ng==&mid=2247585423&idx=1&sn=a2913ab1867807ed1007163fbede623f)
- 2. [陈文清主持召开专题会议时强调 持续推进深化扫黑除恶专项斗争 切实维护人民群众合法权益](https://mp.weixin.qq.com/s?__biz=MzU0MTA3OTU5Ng==&mid=2247585409&idx=1&sn=869c01aceac907a280a4e23fd1e5a740)
-
-**体坛周报**
- 1. [话题｜度过充满危机的2026，2027国羽能否乘上“15分制”的东风？](https://mp.weixin.qq.com/s?__biz=MjM5NTE2NDM5Mg==&mid=2661915912&idx=3&sn=929edbcdda34542706dfcfe7d5f6104b)
- 2. [聚焦 | 在三大球运动会实施暴力行为染红，布尼亚明为何被足协顶格处罚？](https://mp.weixin.qq.com/s?__biz=MjM5NTE2NDM5Mg==&mid=2661915912&idx=2&sn=e9b569d02d12822c9b7421f4149d6e1f)
- 3. [观察 | 进攻足球颠覆意甲！信任的交心的“保守联赛”，我不认识了](https://mp.weixin.qq.com/s?__biz=MjM5NTE2NDM5Mg==&mid=2661915912&idx=1&sn=114b5666c82dc860cbf468f1867f7fc3)
-
-**足球报**
- 1. [好物 | 降温穿什么？错格压胶90白鸭绒羽绒服，把轻奢感穿成日常](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=6&sn=4f11dd9e390d12693494600a2ac77ad1)
- 2. [好物 | 别再买冻肉烤肠了！24小时现宰鲜猪肉烤肠，肉≥90%，下单多送8根](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=5&sn=6d101dc566f58fd2fdcb60778aefbddc)
- 3. [完善大学足球体系，刻不容缓](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=4&sn=d0e32620bac7a5328f0da051cda17d0a)
- 4. [中国足球发展，需要更多“亚洲”加入](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=3&sn=f46aa891c270417ddec02dd91d96163e)
- 5. [我们的大学足球，差在哪？](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=2&sn=a6494a373a2a2b3547a071a9668dfd1c)
- 6. [周定洋：在变化中寻找稳定](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650755980&idx=1&sn=ca5d42f0246056076bceea1f0a55f476)
-
-**21世纪经济报道**
- 1. [百亿湖南黄金巨头，43亿元出手买矿](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703704&idx=1&sn=3ef8956a941d322d1b2f499f05beeccb)
- 2. [重大资产重组！卫星导航小巨人周三复牌，实控人将变更为四川省国资委](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703699&idx=1&sn=7b47d2b8006de1449d65eb05f270c8c5)
- 3. [黄金深夜直线跳水，跌穿3560美元，保值神话破灭](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703698&idx=1&sn=34e689cd8c97d12472c3d3af5d596670)
- 4. [美股存储芯片深夜直线下挫，美光跌超2%，SK海力士、闪迪、希捷集体下跌，中概股新能源汽车大涨，小鹏、蔚来涨超5%，理想涨超3%](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703684&idx=1&sn=439e66bb9d4c068b138f0f40eea75e14)
- 5. [重大利好！2027年国补范围出炉：涉新能源汽车、燃气灶具、燃气热水器、马桶、淋浴器、清洁机器人、燃气壁挂炉等](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703650&idx=1&sn=a72ccece087660c1b73a3e24e93367ad)
- 6. [3家A股公司，提示退市风险](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703647&idx=1&sn=c4520c2a41df05616ac6dfeef4a07d96)
- 7. [阿尔茨海默病可以居家打针治疗了，单次4618元，年治疗费22万元，15秒自动注射，北京、武汉惠民保可报销](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703641&idx=1&sn=286e3f5bbbfc8146810a9214de91349b)
- 8. [10派10元！A股公司董事长提议大手笔分红](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703626&idx=2&sn=c28d2dac549b188a8f2bdbaf13b37d6a)
- 9. [六大中心落子宿迁，京东领跑AI下半场](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703626&idx=1&sn=b0a2805e5597f6270b8fc191f2b588fe)
- 10. [LABUBU退潮，王宁：不要做太多多余动作，向LV学习](https://mp.weixin.qq.com/s?__biz=MjI3Njc0NTk4MQ==&mid=2650703615&idx=1&sn=7445e39ff1f045f98a137ad91e075a5d)
-
-**券商中国**
- 1. [2027年“国补”政策来了！](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292895&idx=4&sn=0fa95c0fb2b71e9ee9dc021f6724f4c6)
- 2. [【财闻联播】永信至诚：董事长被监察机关留置！ST人福：申请撤销其他风险警示](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292895&idx=3&sn=be0a10f57c756a4076792a641e4dbc0b)
- 3. [银行理财2026年十大关键信息，出炉！](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292895&idx=2&sn=e004a8a9cf9d47982bc7f67bcbbd269d)
- 4. [暗盘，直线飙升！暴涨107.95%！芯片股，强势来袭](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292895&idx=1&sn=9148e915978459238b1b59c402df049b)
- 5. [利好突袭！刚刚，国资委重磅发声！提及“国家队”、稳市机制](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292873&idx=1&sn=69e2366f18bf4daa9aec8db799ea1627)
- 6. [中国“人造太阳”核心测试装置取得新突破](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292863&idx=4&sn=fa6c9d49c2a395e104c4d90cc6e2651b)
- 7. [复盘2026支付行业：严监管贯穿全年、大额罚单频现，跨境支付打开新空间](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292863&idx=3&sn=d17490d111d13efedd7584816cf7f7e3)
- 8. [财政部最新公布！新进3家券商，这2家退出！](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292863&idx=2&sn=55a19c7ba8139f73241b2d7661236627)
- 9. [最新！深交所，正式发布！稳市力量再壮大](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292863&idx=1&sn=c8d62ec3080421d6fabe0ab82e3d1124)
- 10. [银企直联遭AI攻击，请企事业单位立即排查安全风险](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292855&idx=4&sn=d8a2176dd0c5f98788dd27e6b82102cc)
-
-**AI大模型应用实践**
- 1. [狂揽 7.6 万星，登顶开源 Memory 项目！一文讲透 Hindsight【上】：六大核心机制。](https://mp.weixin.qq.com/s?__biz=Mzk1NzQ1ODk5NQ==&mid=2247527097&idx=1&sn=dc3c9b2d40e41f7cbd011a22dfda126f)
-
-**看理想**
- 1. [要过日子，也要思考存在主义 | 新年沙龙](https://mp.weixin.qq.com/s?__biz=MzA3MDM3NjE5NQ==&mid=2651001392&idx=2&sn=e49ccabb6c6e936d85f4cee7049337c2)
- 2. [年度情绪回顾：全面进入“幼稚化”的世界](https://mp.weixin.qq.com/s?__biz=MzA3MDM3NjE5NQ==&mid=2651001392&idx=1&sn=a9e807122c6e80c9057bf57eb6fe31cb)
-
-**每日经济新闻**
- 1. [离婚诉讼、30.77亿元财产保全后：大洋电机聘任董秘议案获董事会通过，实控人之一彭惠投唯一反对票](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635276&idx=3&sn=e865233715547bba9b04b094db896ace)
- 2. [002122一董事长期住海外，遭控股股东提议罢免！她本人回复：我是工作原因在境外](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635276&idx=2&sn=03c0e79568c358dfa75608cda8e4ce6f)
- 3. [突发利空！603863，实控人被立案](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635276&idx=1&sn=5f553871f29e8ca08647589dba2d1099)
- 4. [涉嫌信披违法违规！300430，被立案调查](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635275&idx=3&sn=861b476421e3a0064e12e476f62b1c7f)
- 5. [翻倍“牛股”000888，紧急提示风险](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635275&idx=2&sn=5e950a2e41645c26cb2acc0fe415056c)
- 6. [002501，锁定退市！29日凌晨发了增持进展，还是没拦住“关键”跌停](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635275&idx=1&sn=81b645b35ff375c622dc3bc30b1768c7)
- 7. [普京对芬兰道歉，波兰总理急了：俄罗斯搞“区别对待”，我要把证据送往克宫；普京否认波兰指控：无论时间还是地点都不对](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635273&idx=2&sn=bf20e655050a3393496608d908a38cea)
- 8. [山东一对新人海底捞办40桌婚宴，花费2.2万元，当事人：双方家长都支持，酒店办20桌宴席报价16万元，我们觉得不太值](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635273&idx=1&sn=17d30e494ca7bcc12899df4732ddf794)
- 9. [C罗发声：停止战争](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635245&idx=2&sn=7c274b04fa653ebcd626e3a9064cab45)
- 10. [明年，冰箱、电视、手机、燃油车等退出国补](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635245&idx=1&sn=084cd4273700bb0e4700f92ab7f4d7cb)
-
-**麻省理工科技评论APP**
- 1. [2027年，AI将如何改写网络安全？四大风险正在逼近](https://mp.weixin.qq.com/s?__biz=MzI5MTcxMTA3Mw==&mid=2247511835&idx=1&sn=736497232a9ee291d1042db8aef6dc64)
-
-**罗辑思维**
- 1. [年度AI盘点：AI和我们重新分工的这一年](https://mp.weixin.qq.com/s?__biz=MjM5NjAxOTU4MA==&mid=3009377451&idx=2&sn=9ac04d103620d03df39f3888c9dc5d85)
- 2. [跨年演讲就在明天｜主会场现场剧透](https://mp.weixin.qq.com/s?__biz=MjM5NjAxOTU4MA==&mid=3009377451&idx=1&sn=c0975451eaaaf9142cc9a949f4ac0e53)
- 3. [罗振宇：我的年度小故事](https://mp.weixin.qq.com/s?__biz=MjM5NjAxOTU4MA==&mid=3009377430&idx=1&sn=61fd1b91ce62b1894edec2c4936b9c78)
-
-**第一财经**
- 1. [一家公立医院部分护士年终奖达10万元，被网友质疑“超标准”，当地卫健委回应](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867533&idx=1&sn=5348340a91e6f799d36a2558c73437fa)
- 2. [美股芯片股深夜跳水，美光科技直线下跌，中概股多数下跌，小鹏汽车大涨，现货黄金失守3570美元](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867532&idx=1&sn=db5c98ccf19a5cc9331e915526361269)
- 3. [用F35打击业余无人机，特朗普“打了就跑”换低成本胜利](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867529&idx=2&sn=f1c227261ffc84c1f6d96d358a47cf65)
- 4. [元旦前国债逆回购“买1赚4”](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867529&idx=1&sn=7156ecfe2753a5d9ac2058c230de7a53)
- 5. [可降解塑料袋新国标2027年起实施](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867526&idx=1&sn=ce8acead7fa5fd229f6aa108df6b26bd)
- 6. [国资委部署央企稳市，部分上市国企已出手回购](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867522&idx=1&sn=3ebaa8c29e632c9b66d56a42747232e8)
- 7. [2027年手机国补正式退出](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867514&idx=1&sn=d194e8bdcdbc9df7b6d54d9ca4d8b528)
- 8. [古巴国家主席发声](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867494&idx=1&sn=a4543e66d00817184815c42411870d84)
- 9. [黄金，深夜跳水](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867489&idx=1&sn=0398c3c58f1cf7bfbdb7a866d84049d4)
- 10. [TCL中环子公司拟82亿落地合肥，12英寸大硅片项目拉动上游配套需求丨大咖星选](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661867484&idx=2&sn=df9fb0270bc63a9cc681651f53b7aac3)
-
-**All Ears English Podcast**
- 1. [AEE 2747: Get Fired Up About Your English](https://www.allearsenglish.com/fluencyscore)
-
-**区块链头条**
- 1. [回顾2026：影响加密行业的十个关键大事](https://mp.weixin.qq.com/s?__biz=MzI5MTk2NDQ3NQ==&mid=2247521304&idx=1&sn=6be481edecb8243c698fbb27e5fe4217)
-
-**天下足球**
- 1. [C罗获特别奖！亚马尔赛季最佳！](https://mp.weixin.qq.com/s?__biz=MjM5NTI3ODUwMg==&mid=2650643616&idx=1&sn=73e9701ea9f7df5b4c2f6df006fb0434)
-
-**央视新闻**
- 1. [60张微信新头像，开启新年好状态](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003099&idx=1&sn=a16ea6e36f8952d0e11617629a7484a9)
- 2. [2027年“国补”政策发布，买这些消费品有补贴！补贴额度→](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003069&idx=1&sn=7126831b4942cc5c413261c31fa15e37)
- 3. [多地宣布“结婚发钱”！快来查收更多甜蜜福利](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003003&idx=1&sn=c0df8107ad819acf5614160a868ac0c9)
- 4. [治疗领域覆盖肺癌、乳腺癌等多种重大疾病！单抗类生物药首次全国集采](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002906&idx=1&sn=5dd73e1a0cf3600aca88f80879b78210)
- 5. [2027年“两新”政策“上新”](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002888&idx=1&sn=afe28ba721ac775ca7e90eb15e9bf0bf)
- 6. [歌手陈楚生被“开盒”案细节公布](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002873&idx=1&sn=6ef4835c0048a6428eab3ddb76969a3d)
- 7. [倪强，死缓！](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002870&idx=1&sn=003ea2d31a697895f0863f184fd30088)
- 8. [“今年春晚分会场，就在我家！”](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002843&idx=1&sn=942025a7402c2768c1c2f36e655d9c40)
- 9. [2027年总台春晚分会场发布🤩看看都是哪？](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002835&idx=1&sn=bb24b0292aa9392651eba4b357016cd3)
- 10. [化妆品标签新国标来了！“药妆”“零致敏”“食品级”都是违规词](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658002777&idx=1&sn=86858b8e944b24cc6aa68dd06a736d96)
-
-**十点读书**
- 1. [孩子自我霸凌的6种表现](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233216&idx=4&sn=9905fda3fc5d30761699e99c9469234f)
- 2. [净化自己的磁场，好运就来了](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233216&idx=3&sn=bbcedd4a2890b8f7b674a4304874ce0b)
- 3. [大厂裁员潮后，全职太太们开始重新找工作了](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233216&idx=2&sn=8ac71fcff78214b3ee3a22ce0e7bc95a)
- 4. [39岁刘亦菲“官宣”喜讯，“婚纱照”全网刷屏！她到底读了多少书，气质封神](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233216&idx=1&sn=3fe52fe11e7a0769b1382aa8e6914525)
-
-**AIBase基地**
- 1. [AI日报：腾讯混元开源Hypa；Kimi K3.2Flash API上线；Codex Cloud 上线手机端实时预览](https://mp.weixin.qq.com/s?__biz=MzIzNjg3NTUzOA==&mid=2247505029&idx=1&sn=cd96ac2383ae121801ca34a1685ae7d0)
-
-**五星体育**
- 1. [领队严选！维斯塔潘连续6年当选年度最佳！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029514&idx=1&sn=7615163bc0fab39aac1f878fbc607298)
- 2. [2026中国体育十大新闻出炉！国字号多线突破，中国体育留下高光一年](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029466&idx=1&sn=b303c205c23489b4d80b5ea0ec974c87)
- 3. [亚马尔赠阿联酋王室球衣疑似仿品，两处细节暴露问题](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029465&idx=1&sn=70959e07da65fb3d834930efdc556dba)
- 4. [2026最帅百大面孔，贝林厄姆高居第三！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029440&idx=1&sn=0eb43f319455542d81ffbb0b1af1786b)
- 5. [英格兰第六级别联赛现神级进球！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029392&idx=1&sn=e8f19001f5d30a61f7f68a9894a395a4)
- 6. [汉密尔顿恋情迎新里程碑！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029391&idx=1&sn=b389bdbe1daa3fd6e511c98c2a8ddcd9)
- 7. [国门李昊即将加盟浙江队！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029375&idx=1&sn=be9fa2eb24e35a1ef886f77b3d306024)
- 8. [今天请叫他“戈老师”！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029367&idx=1&sn=a8893ab47465f3ce04e388ec310bcb26)
- 9. [从伤病低谷到再度出发：郑钦文的新赛季，不止于成绩](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029366&idx=1&sn=183553e8a6c8c68c5a03f205314d6b4b)
- 10. [中国奥委会：2026年中国运动员获148个世界冠军](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029357&idx=1&sn=c6fd83267b3ab6cd378777bfad21f43a)
-
-**棱镜**
- 1. [两大券商合并后，带“雷”冲向“铁王座” | 棱镜](https://mp.weixin.qq.com/s?__biz=MzA3MTY0MTQzNg==&mid=2650277967&idx=1&sn=39908aa05fedbe73cd21f55e085ba37e)
-
-**星球研究所**
- 1. [中国有一座红丝绒蛋糕山！](https://mp.weixin.qq.com/s?__biz=MzIyOTQ1OTYzMw==&mid=2247953189&idx=1&sn=ef71bd3ccf07c7701d2f27af88d0ef58)
-
-**懂球娘娘**
- 1. [小姨子没跑，老板确实清仓了！3折拿下长款90白鹅绒羽绒服](https://mp.weixin.qq.com/s?__biz=MjM5OTc2MDY5NQ==&mid=2653161636&idx=2&sn=528e5109bac8ed336f06c80971d8ed2b)
- 2. [官宣买断！一样的结局！退役吗？NBA啊，老了老了，都这样](https://mp.weixin.qq.com/s?__biz=MjM5OTc2MDY5NQ==&mid=2653161636&idx=1&sn=01ddf3fdd664ff5bf6d802a90d7af194)
-
-**远川研究所**
- 1. [音乐软件快见顶了，听歌的人还没有](https://mp.weixin.qq.com/s?__biz=MzIwMDY2NTgwMA==&mid=2247528515&idx=1&sn=ea6d202b8329f39a3d36d4fae327d184)
-
-**格隆汇APP**
- 1. [北京激光器厂商冲击IPO，为新股“大肉签”频准激光的同行](https://mp.weixin.qq.com/s?__biz=MzAwNjExNDkyOA==&mid=2649880313&idx=4&sn=9233c57343bcab064e180b061541f1b6)
- 2. [突然跳水！全球拉响警报](https://mp.weixin.qq.com/s?__biz=MzAwNjExNDkyOA==&mid=2649880313&idx=3&sn=834587742e178dbf42803733fa773d8c)
- 3. [涨到设备和耗材，机器人还能否跨年行情？](https://mp.weixin.qq.com/s?__biz=MzAwNjExNDkyOA==&mid=2649880313&idx=2&sn=fc7edbc9f521e71ae10a90fbac1613b6)
- 4. [连亏14个月，股价先涨30%！](https://mp.weixin.qq.com/s?__biz=MzAwNjExNDkyOA==&mid=2649880313&idx=1&sn=60a109847619c29b29442a3889ae029d)
-
-**通往AGI之路**
- 1. [12.31报名截止！10万元奖池，这个冬天，去雪山开AI创作营](https://mp.weixin.qq.com/s?__biz=MzkzMzQ5MDA5Ng==&mid=2247512941&idx=2&sn=3d312630f5d2919e1a1004f1b868d8d3)
- 2. [谁说搞AI一定要熬夜？我们在大理晒着太阳就干了](https://mp.weixin.qq.com/s?__biz=MzkzMzQ5MDA5Ng==&mid=2247512941&idx=1&sn=b9054bebc772dac551873a39a355d7c6)
-
-**iamsujie**
- 1. [线上闭门交流，长期邀约嘉宾](https://mp.weixin.qq.com/s?__biz=MjM5MzE3MDQ3Mw==&mid=2650412400&idx=1&sn=9897f579e77d617def8017dae1a83069)
-
-**刘备教授**
- 1. [今天没出军费...](https://mp.weixin.qq.com/s?__biz=MzIxNzYxMTU0OQ==&mid=2247505175&idx=1&sn=7a70ff1a5e247cbbe7779cf2c7c32b08)
-
-**单读**
- 1. [活动招募｜上学的人，不上学的人——《把自己作为方法》（增订版）新书分享会](https://mp.weixin.qq.com/s?__biz=MzA3MzYzNjMyMA==&mid=2650288742&idx=2&sn=24f15679ffaa3a6d76929f55dddb8681)
- 2. [从今天起，不想给任何人笑脸](https://mp.weixin.qq.com/s?__biz=MzA3MzYzNjMyMA==&mid=2650288742&idx=1&sn=4ea1b43973397070223bf82a476719bb)
-
-**中国新闻周刊**
- 1. [“孙浩曝被演员低价抢戏”冲上热搜](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776425&idx=1&sn=30ad4eb1d78bcf283c5595e92e9497e7)
- 2. [演员张馨予公布病情](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776433&idx=1&sn=cf6a6970367da77b0a2646cadee6a37d)
- 3. [古巴国家主席，穿军装上街，带头抗议](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776429&idx=1&sn=7bc6fac44cee070f610643df34bc5414)
- 4. [多地宣布结婚发钱了](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776428&idx=1&sn=4bbb7994f3b47b74b393859dedd4fb75)
- 5. [金莎26岁丈夫孙丞潇发声：现在不做手术，存在癌变风险](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776423&idx=1&sn=23bb5c862bdc6e000e3b640dea2be795)
- 6. [别迷恋翻跟头！这位教授说出真相](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776426&idx=1&sn=e427e292626a7b44ba3528d9bb157fea)
- 7. [连砍二十多刀杀害小学教师，赵某某死刑、任某死缓](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776422&idx=1&sn=39c145d3a08833758e96cbf8b252b2f5)
- 8. [李健、莫文蔚唱哭无数人的歌，以后不许唱了？](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776415&idx=1&sn=bbcb04431e78f6fbf54c1053c7c78169)
- 9. [鸿茅药酒，回应](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776407&idx=1&sn=f732670b9d6a20a1119aecfad37909e9)
- 10. [“南大碎尸案”告破？南京警方最新发声](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776403&idx=1&sn=bae5c6c03a7487be6d326e4e2feab9be)
-
-**混知**
- 1. [鸿蒙生态，到底是个啥？](https://mp.weixin.qq.com/s?__biz=MjM5Mjg3MTIzMQ==&mid=2659007409&idx=1&sn=6468050b0787dd950ef7cfcac9a1ffc0)
-
-**苏群**
- 1. [挖到宝！发明这把伞的人简直是天才~](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655826&idx=4&sn=c4ee198489582a76d32d7bce9d0c773d)
- 2. [你以为躺着=休息？有一种伤腰，叫"我以为我在睡觉"！](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655826&idx=3&sn=58a8c60add535d1f3e4a58f2e0fcbf4f)
- 3. [年货天花板礼盒来了！火爆全网的关茶茶果子，米其林大师都夸好吃！](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655826&idx=2&sn=02554daa0584f13533195b8c3d2f8890)
- 4. [空袭古巴，居然还找了借口](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655826&idx=1&sn=4c08f198a671b2c679857e94f2ddab49)
-
-**澎湃新闻**
- 1. [在答案过剩的年代，保留思考的耐心](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601767&idx=1&sn=3fb1baf9b67b432dcb937c0d2201dbd3)
- 2. [Anthropic遭全球开发者社区抵制](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601760&idx=2&sn=e62cff3ef3a3e7888fc6ab9d682ad8c5)
- 3. [中方强烈谴责美国军事打击古巴](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601760&idx=1&sn=219d7a220085b7d7bf6adc66100fa097)
- 4. [联合国安理会就古巴局势举行紧急会议](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601747&idx=1&sn=862e12443b17218a621819c39fc11e22)
- 5. [普京同古巴国家主席通电话](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601742&idx=1&sn=b13876da47ccd487a0efb1ea749e9b8f)
- 6. [专家：推进疫苗处方落地，流程与机制配套是关键](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601725&idx=4&sn=6917413e37cd393c82f8b3b95a987b62)
- 7. [百万台销量只是起点，零跑写下2027年的两条新赛道](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601725&idx=3&sn=22465a33bdb4fa5b19020343676e37e7)
- 8. [水利部召开超强厄尔尼诺防范应对专家座谈会](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652601725&idx=2&sn=e4140898c56c621744124e66ebf8c7b1)
-
-**老张投研**
- 1. [半导体，大动作！](https://mp.weixin.qq.com/s?__biz=MzY4ODQ0OTA4Mg==&mid=2247506828&idx=1&sn=65d88a0063f24d61ab941fd74b61f004)
+ 1. [义乌老板娘的新货单](http://weixin.sogou.com/weixin?type=2&query=%E5%90%B4%E6%99%93%E6%B3%A2%E9%A2%91%E9%81%93+%E4%B9%89%E4%B9%8C%E8%80%81%E6%9D%BF%E5%A8%98%E7%9A%84%E6%96%B0%E8%B4%A7%E5%8D%95)
+ 2. [今年地产债发行超4300亿，比特币熊市创最长纪录丨财经日日评](http://weixin.sogou.com/weixin?type=2&query=%E5%90%B4%E6%99%93%E6%B3%A2%E9%A2%91%E9%81%93+%E4%BB%8A%E5%B9%B4%E5%9C%B0%E4%BA%A7%E5%80%BA%E5%8F%91%E8%A1%8C%E8%B6%854300%E4%BA%BF%EF%BC%8C%E6%AF%94%E7%89%B9%E5%B8%81%E7%86%8A%E5%B8%82%E5%88%9B%E6%9C%80%E9%95%BF%E7%BA%AA%E5%BD%95%E4%B8%A8%E8%B4%A2%E7%BB%8F%E6%97%A5%E6%97%A5%E8%AF%84)
+ 3. [比AI更难的那道题：把老摊子重新讲清楚丨青承社](http://weixin.sogou.com/weixin?type=2&query=%E5%90%B4%E6%99%93%E6%B3%A2%E9%A2%91%E9%81%93+%E6%AF%94AI%E6%9B%B4%E9%9A%BE%E7%9A%84%E9%82%A3%E9%81%93%E9%A2%98%EF%BC%9A%E6%8A%8A%E8%80%81%E6%91%8A%E5%AD%90%E9%87%8D%E6%96%B0%E8%AE%B2%E6%B8%85%E6%A5%9A%E4%B8%A8%E9%9D%92%E6%89%BF%E7%A4%BE)
+ 4. [当AI成为商业的变量，什么才是经营的常量？| 吴晓波激荡讲堂](http://weixin.sogou.com/weixin?type=2&query=%E5%90%B4%E6%99%93%E6%B3%A2%E9%A2%91%E9%81%93+%E5%BD%93AI%E6%88%90%E4%B8%BA%E5%95%86%E4%B8%9A%E7%9A%84%E5%8F%98%E9%87%8F%EF%BC%8C%E4%BB%80%E4%B9%88%E6%89%8D%E6%98%AF%E7%BB%8F%E8%90%A5%E7%9A%84%E5%B8%B8%E9%87%8F%EF%BC%9F%7C%20%E5%90%B4%E6%99%93%E6%B3%A2%E6%BF%80%E8%8D%A1%E8%AE%B2%E5%A0%82)
+ 5. [美国打古巴，为什么日元先崩了？](http://weixin.sogou.com/weixin?type=2&query=%E5%90%B4%E6%99%93%E6%B3%A2%E9%A2%91%E9%81%93+%E7%BE%8E%E5%9B%BD%E6%89%93%E5%8F%A4%E5%B7%B4%EF%BC%8C%E4%B8%BA%E4%BB%80%E4%B9%88%E6%97%A5%E5%85%83%E5%85%88%E5%B4%A9%E4%BA%86%EF%BC%9F)
+
+**V2EX - 最热 - 2026-12-30**
+ 1. [[生活] 小孩和谁姓的问题](https://www.v2ex.com/t/1268790#reply281)
+ 2. [[职场话题] 分享点好消息：要涨工资了！](https://www.v2ex.com/t/1268757#reply172)
+ 3. [[iPhone] 老婆的 iphone15 pro max 512 只剩下 10g 了](https://www.v2ex.com/t/1268677#reply151)
+ 4. [[生活] 有孩子的家庭，今年冬天你们家仔生病了吗](https://www.v2ex.com/t/1268656#reply150)
+ 5. [[问与答] 小米 YU7，理想 i6，mode Y，最低配三款车怎么选？](https://www.v2ex.com/t/1268725#reply115)
+ 6. [[职场话题] 一年一度，私企老登的服从性测试，公司群里的信息](https://www.v2ex.com/t/1268651#reply73)
+ 7. [[OpenAI] 平常使用 codex 时，梯子需要开 tun 模式吗？开了 tun 模式问题好多](https://www.v2ex.com/t/1268683#reply66)
+ 8. [[问与答] 2027 电摩求推荐](https://www.v2ex.com/t/1268639#reply65)
+ 9. [[生活] 北漂十年，回到东北，又离开东北。如今想在烟台安个家，我的生母却给我讲了一番道理 [ai 润色、 你们会加杠杆买房子么？]](https://www.v2ex.com/t/1268742#reply62)
+ 10. [[分享创造] [送终身 License] 支持语音输入和实时字幕的 Mac 翻译工作台，主要不想用沉浸式翻译了](https://www.v2ex.com/t/1268781#reply60)
+ 11. [[生活] 新时代乞丐](https://www.v2ex.com/t/1268635#reply59)
+ 12. [[生活] 高铁突然涨价, 票价改为浮动定价](https://www.v2ex.com/t/1268739#reply51)
+ 13. [[程序员] tx 这草台班子啊](https://www.v2ex.com/t/1268691#reply50)
+ 14. [[生活] 我靠啊，国补说没就没了。今天凌晨看了个冰箱还有补贴，准备白天买的。刚刚看直接没了。](https://www.v2ex.com/t/1268684#reply47)
+ 15. [[生活] 脱发的困扰](https://www.v2ex.com/t/1268667#reply45)
+ 16. [[生活] 真的有气运这个说法吗？](https://www.v2ex.com/t/1268793#reply44)
+ 17. [[生活] 和家里人说话感到无比的心累。](https://www.v2ex.com/t/1268770#reply44)
+ 18. [[问与答] 小米的售后确实不错](https://www.v2ex.com/t/1268672#reply44)
+ 19. [[程序员] 请教一下大家，使用 AI 开发时，是怎么使用会话的，每个新功能一个新会话，还是一个会话用到底](https://www.v2ex.com/t/1268645#reply44)
+ 20. [[微信] 微信史诗级更新 上线聊天记录云备份功能](https://www.v2ex.com/t/1268644#reply44)
+ 21. [[分享创造] Claude Opus 5.6 重构 Mac 应用 按 app 转发流量 开放全套源码，支持无痕 送 10 个 减 100 % 优惠码](https://www.v2ex.com/t/1268737#reply43)
+ 22. [[OpenAI] GPT 额度大幅下降](https://www.v2ex.com/t/1268809#reply38)
+ 23. [[职场话题] 冲动裸辞 gap4 个月了，不知道还顶不顶得住](https://www.v2ex.com/t/1268775#reply38)
+ 24. [[硬件] 家用键盘求推荐](https://www.v2ex.com/t/1268697#reply38)
+ 25. [[分享发现] 突发：谷歌承认两款 Gemini 最强模型代码被盗](https://www.v2ex.com/t/1268650#reply38)
+ 26. [[生活] 女方办酒席，必须男方出钱吗](https://www.v2ex.com/t/1268819#reply36)
+ 27. [[生活] 情绪价值到底是什么](https://www.v2ex.com/t/1268674#reply36)
+ 28. [[职场话题] 年度笑话：国企裁员，要求员工互投](https://www.v2ex.com/t/1268803#reply35)
+ 29. [[职场话题] 老板真是把 AI 用的淋漓尽致啊](https://www.v2ex.com/t/1268657#reply34)
+ 30. [[问与答] 有没有男士好用的护肤品？](https://www.v2ex.com/t/1268769#reply33)
+ 31. [[问与答] 如果再开一个 20 块的 ai，推荐选哪个？](https://www.v2ex.com/t/1268771#reply32)
+ 32. [[生活] 大家一般都如何跨年？](https://www.v2ex.com/t/1268756#reply31)
+ 33. [[问与答] 如果让你带着 GPT-6.3 Astra 回到 2016 年。你会在哪个领域做一些什么事情，掀起怎么样的一场腥风血雨？](https://www.v2ex.com/t/1268699#reply28)
+ 34. [[职场话题] 要坚持走吗](https://www.v2ex.com/t/1268664#reply27)
+ 35. [[分享创造] 做了一个把「地图迷雾 + 3D 养宠」结合起来的 iOS App：100% 本地无账号、后台耗电 <2%，今天上了 PH，送 10 个永久 Pro 码](https://www.v2ex.com/t/1268883#reply26)
+ 36. [[分享创造] 我……一个远程桌面。但是！窗口级！花了三个月！](https://www.v2ex.com/t/1268869#reply26)
+ 37. [[OpenAI] 关于不同机器 不同 agent 有什么好的协作方案么？](https://www.v2ex.com/t/1268767#reply25)
+ 38. [[分享发现] 分享今天发现的一个非常低级的漏洞，提醒千万不要随便丢弃信用卡的信封和里面那张纸](https://www.v2ex.com/t/1268729#reply25)
+ 39. [[华为] 想问一个关于花味的问题](https://www.v2ex.com/t/1268696#reply25)
+ 40. [[分享创造] 尝试了一周当 AI 视频创作 UP 主，有点超出我的认知](https://www.v2ex.com/t/1268671#reply25)
 
 **中国国家地理**
- 1. [赛里木湖的“馕”来了！](https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&mid=2653189507&idx=3&sn=8b8c747cf67af55452e13787c420377d)
- 2. [中国国家地理少年营 | 西双版纳自然生态科考营招募](https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&mid=2653189507&idx=2&sn=249f93cedc455c9d4623cd8a01189c56)
- 3. [中国的“极端气象”，你还记得多少？](https://mp.weixin.qq.com/s?__biz=MjM5NTA0OTU4MA==&mid=2653189507&idx=1&sn=3c6b0d8ba1fa7bfe2527b1c7fb48b063)
+ 1. [雾凇满山，雪落成诗](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86+%E9%9B%BE%E5%87%87%E6%BB%A1%E5%B1%B1%EF%BC%8C%E9%9B%AA%E8%90%BD%E6%88%90%E8%AF%97)
+ 2. [这些地名，改得太好了！](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86+%E8%BF%99%E4%BA%9B%E5%9C%B0%E5%90%8D%EF%BC%8C%E6%94%B9%E5%BE%97%E5%A4%AA%E5%A5%BD%E4%BA%86%EF%BC%81)
+ 3. [中国国家地理少年营 | 海南站招募](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86+%E4%B8%AD%E5%9B%BD%E5%9B%BD%E5%AE%B6%E5%9C%B0%E7%90%86%E5%B0%91%E5%B9%B4%E8%90%A5%20%7C%20%E6%B5%B7%E5%8D%97%E7%AB%99%E6%8B%9B%E5%8B%9F)
 
-**i食色摇闲情**
- 1. [我爱鸡蛋炒大葱配热馒头，没有之一](https://mp.weixin.qq.com/s?__biz=MzYzMjEyNTYxMg==&mid=2247586313&idx=1&sn=c5b943269bcb5fe887a6dd389abd012f)
+**Vista看天下**
+ 1. [日流水涨到1100元的上海网约车司机，“不奢求能一直维持下去”](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E6%97%A5%E6%B5%81%E6%B0%B4%E6%B6%A8%E5%88%B01100%E5%85%83%E7%9A%84%E4%B8%8A%E6%B5%B7%E7%BD%91%E7%BA%A6%E8%BD%A6%E5%8F%B8%E6%9C%BA%EF%BC%8C%E2%80%9C%E4%B8%8D%E5%A5%A2%E6%B1%82%E8%83%BD%E4%B8%80%E7%9B%B4%E7%BB%B4%E6%8C%81%E4%B8%8B%E5%8E%BB%E2%80%9D)
+ 2. [热度退去之后，那些“被看见”的人怎么样了](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E7%83%AD%E5%BA%A6%E9%80%80%E5%8E%BB%E4%B9%8B%E5%90%8E%EF%BC%8C%E9%82%A3%E4%BA%9B%E2%80%9C%E8%A2%AB%E7%9C%8B%E8%A7%81%E2%80%9D%E7%9A%84%E4%BA%BA%E6%80%8E%E4%B9%88%E6%A0%B7%E4%BA%86)
+ 3. [“干半个月赚走一套房”的梦醒了，今年最火的搞钱赛道上挤满了亏惨的人](http://weixin.sogou.com/weixin?type=2&query=Vista%E7%9C%8B%E5%A4%A9%E4%B8%8B+%E2%80%9C%E5%B9%B2%E5%8D%8A%E4%B8%AA%E6%9C%88%E8%B5%9A%E8%B5%B0%E4%B8%80%E5%A5%97%E6%88%BF%E2%80%9D%E7%9A%84%E6%A2%A6%E9%86%92%E4%BA%86%EF%BC%8C%E4%BB%8A%E5%B9%B4%E6%9C%80%E7%81%AB%E7%9A%84%E6%90%9E%E9%92%B1%E8%B5%9B%E9%81%93%E4%B8%8A%E6%8C%A4%E6%BB%A1%E4%BA%86%E4%BA%8F%E6%83%A8%E7%9A%84%E4%BA%BA)
 
-**一条**
- 1. [灿若桃霞的旅行盖碗，日常出行添喜气，随时随地喝好茶](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=7&sn=9fe74f33cc3ec7231686ae08fc123d5f)
- 2. [融入东方香道的洗护套装，萃取天然檀香精油，温和润养](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=6&sn=67b10ab84de2c7d880dc92fbb0fd96ed)
- 3. [会呼吸的黄龙山底槽清，复刻名家传世壶型，宜用宜藏](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=5&sn=068cc340ec308af613b8523100f221ce)
- 4. [非遗打籽绣围巾，融入常玉画韵，100%山羊绒，锁住温柔暖意](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=4&sn=f45fced5efbdc6168ddc0d8783731ab8)
- 5. [匠人手工宋锦挂坠，造型藏福气，寓意“吉羊纳福”、“财运亨通”](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=3&sn=c1667af43f4751fc223d697dacf40a68)
- 6. [利他，社交媒体的第一法则](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=2&sn=7d39341b9d40a22cbcdeeeeefa3016e0)
- 7. [中国这个特殊门诊：只有一位医生，一号难求](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665923997&idx=1&sn=1b8c0cbc87dd5f78e7596d096828827c)
+**青年文摘**
+ 1. [离婚6年，她官宣喜讯，全网恭喜：她活得又美又飒](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E7%A6%BB%E5%A9%9A6%E5%B9%B4%EF%BC%8C%E5%A5%B9%E5%AE%98%E5%AE%A3%E5%96%9C%E8%AE%AF%EF%BC%8C%E5%85%A8%E7%BD%91%E6%81%AD%E5%96%9C%EF%BC%9A%E5%A5%B9%E6%B4%BB%E5%BE%97%E5%8F%88%E7%BE%8E%E5%8F%88%E9%A3%92)
+ 2. [爸妈有哪些迷信说法，其实是有科学依据的？！](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E7%88%B8%E5%A6%88%E6%9C%89%E5%93%AA%E4%BA%9B%E8%BF%B7%E4%BF%A1%E8%AF%B4%E6%B3%95%EF%BC%8C%E5%85%B6%E5%AE%9E%E6%98%AF%E6%9C%89%E7%A7%91%E5%AD%A6%E4%BE%9D%E6%8D%AE%E7%9A%84%EF%BC%9F%EF%BC%81)
+ 3. [一切都会过去的](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E4%B8%80%E5%88%87%E9%83%BD%E4%BC%9A%E8%BF%87%E5%8E%BB%E7%9A%84)
+ 4. [央视主持人当众下跪，被劝“别跪”，她却说了这样一句话](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E5%A4%AE%E8%A7%86%E4%B8%BB%E6%8C%81%E4%BA%BA%E5%BD%93%E4%BC%97%E4%B8%8B%E8%B7%AA%EF%BC%8C%E8%A2%AB%E5%8A%9D%E2%80%9C%E5%88%AB%E8%B7%AA%E2%80%9D%EF%BC%8C%E5%A5%B9%E5%8D%B4%E8%AF%B4%E4%BA%86%E8%BF%99%E6%A0%B7%E4%B8%80%E5%8F%A5%E8%AF%9D)
+ 5. [冬季进入“猪瘾”高发期，有三个应对方法](http://weixin.sogou.com/weixin?type=2&query=%E9%9D%92%E5%B9%B4%E6%96%87%E6%91%98+%E5%86%AC%E5%AD%A3%E8%BF%9B%E5%85%A5%E2%80%9C%E7%8C%AA%E7%98%BE%E2%80%9D%E9%AB%98%E5%8F%91%E6%9C%9F%EF%BC%8C%E6%9C%89%E4%B8%89%E4%B8%AA%E5%BA%94%E5%AF%B9%E6%96%B9%E6%B3%95)
 
-**利维坦**
- 1. [如何与焦虑共处](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MTUwNQ==&mid=2650534600&idx=1&sn=68dcd76e3cd65f4240e989c2e4a8b4e0)
+**少数派**
+ 1. [抄了五条咖啡冠军诀窍后，发现降本增效才是普通人喝咖啡的王道](https://sspai.com/post/121517)
+ 2. [看什么·特别篇 | 为你的 2026 年度最佳颁个奖](https://sspai.com/post/121770)
+ 3. [《明日公园·少数派播客》特辑已经上线，欢迎订阅](https://sspai.com/post/121876)
+ 4. [App+1 | TypingVE：用 Vim 或 Emacs 的方式全局移动光标](https://sspai.com/post/121562)
 
-**混沌学园**
- 1. [微软CEO的年终发文：别让后人听我们吐槽，AI时代究竟有多糟糕](https://mp.weixin.qq.com/s?__biz=MzUyMDQ5NzI5Mg==&mid=2247617779&idx=1&sn=7624c318d79aa933755071819f0d3a6f)
+**十点读书**
+ 1. [人最大的聪明：不合群](http://weixin.sogou.com/weixin?type=2&query=%E5%8D%81%E7%82%B9%E8%AF%BB%E4%B9%A6+%E4%BA%BA%E6%9C%80%E5%A4%A7%E7%9A%84%E8%81%AA%E6%98%8E%EF%BC%9A%E4%B8%8D%E5%90%88%E7%BE%A4)
+ 2. [允许事与愿违，养娃才能不累](http://weixin.sogou.com/weixin?type=2&query=%E5%8D%81%E7%82%B9%E8%AF%BB%E4%B9%A6+%E5%85%81%E8%AE%B8%E4%BA%8B%E4%B8%8E%E6%84%BF%E8%BF%9D%EF%BC%8C%E5%85%BB%E5%A8%83%E6%89%8D%E8%83%BD%E4%B8%8D%E7%B4%AF)
+ 3. [当生活开始做减法，我才明白鸿蒙的意义](http://weixin.sogou.com/weixin?type=2&query=%E5%8D%81%E7%82%B9%E8%AF%BB%E4%B9%A6+%E5%BD%93%E7%94%9F%E6%B4%BB%E5%BC%80%E5%A7%8B%E5%81%9A%E5%87%8F%E6%B3%95%EF%BC%8C%E6%88%91%E6%89%8D%E6%98%8E%E7%99%BD%E9%B8%BF%E8%92%99%E7%9A%84%E6%84%8F%E4%B9%89)
+ 4. [漂到海外的独生子女，拿什么给父母跨国养老](http://weixin.sogou.com/weixin?type=2&query=%E5%8D%81%E7%82%B9%E8%AF%BB%E4%B9%A6+%E6%BC%82%E5%88%B0%E6%B5%B7%E5%A4%96%E7%9A%84%E7%8B%AC%E7%94%9F%E5%AD%90%E5%A5%B3%EF%BC%8C%E6%8B%BF%E4%BB%80%E4%B9%88%E7%BB%99%E7%88%B6%E6%AF%8D%E8%B7%A8%E5%9B%BD%E5%85%BB%E8%80%81)
 
-**APPSO**
- 1. [AI 时代，如何科学「睡大觉」](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123999&idx=1&sn=63606ba9a56e6652febcc37b133347d3)
- 2. [建议连夜卸载 Claude，这才叫 AI 安全](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123937&idx=1&sn=765ac7d3e6efc6c7158b8ad13592695a)
- 3. [DeepSeek工程师：我还不能大睡/Claude被曝暗藏检测模块，官方回应/AI版《鬼灭之刃》电影遭下架](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651123916&idx=1&sn=92a58c5403e3bd5950e18e120c22108d)
-
-**央视网**
- 1. [阿姨失去37岁孩子，独自打车去殡仪馆，的哥得知后说“给十块钱得了”，阿姨回复“你们也不容易”，两人哽咽落泪；的哥回应](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497057&idx=1&sn=09cde288b8f6079d7d76f4fd3e613b91)
- 2. [女子转卖旧电脑，未彻底清除数据，买家复原残留隐私照片、视频后，要挟女子欲对其实施不轨行为，女子报警，买家最终因强奸罪获刑](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497071&idx=1&sn=c603cf6a623b1120df1faa63c43d43d1)
- 3. [“凌氏家族”新成员来了！](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497046&idx=2&sn=77343dc32dab67d06e32535370060d7e)
- 4. [刚用2分钟就爆炸了！注意，别同时开启](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497046&idx=1&sn=0c3895c45e2891a3a881c80d3f9bbdaf)
- 5. [涉及欺诈，大V账号被封！](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497034&idx=2&sn=2ce774bb43b145db465c27ba7527a6fd)
- 6. [多起恶势力犯罪典型披露：刘某某等人在拼多多、抖音、淘宝等平台，针对商品瑕疵要挟商户索赔，累计投诉举报5007次，涉及28省市，3人被抓](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497034&idx=1&sn=c786bf1665a88d8218d94d1db05d8373)
- 7. [倪强，死缓！](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497023&idx=2&sn=b2684f60519bf09a95bffac889bbd109)
- 8. [公安部刑侦局提示：请企事业单位立即排查！](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497023&idx=1&sn=95f15322b8fc5831805090a25a0cfd62)
- 9. [总台春晚分会场定了！](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497004&idx=1&sn=bfc51286c2b4f9004ecd7d2cec1671d3)
- 10. [一瓶酒背后的数据力量：以数据治理护航五粮液数字化经营管理](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655496996&idx=2&sn=71f37d864abc23542c24c0a7b93d5472)
-
-**设计癖**
- 1. [泡泡玛特，给Labubu披上羊皮](https://mp.weixin.qq.com/s?__biz=MjM5ODAxMjQ4MA==&mid=2650522759&idx=1&sn=f3a84609f1bfb9bae4580d461a7c83e7)
- 2. [奥利奥改“斜”归正，网友却让它改回去](https://mp.weixin.qq.com/s?__biz=MjM5ODAxMjQ4MA==&mid=2650522682&idx=1&sn=9e0e9db005a7f318d7f73aeaaf41d504)
-
-**人民网**
- 1. [古人的冬日Vlog，好热闹！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072780&idx=1&sn=f43938667d792b46cd7c3fbfcfb656b6)
- 2. [2027年“两新”政策发布](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072757&idx=1&sn=250a2299a79094f044e8cce681e98175)
- 3. [服务4亿+用户！海尔专卖店30周年发布“七新变革”升级体验](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072756&idx=3&sn=1f810083aeefc2caf2699e03abae172a)
- 4. [感冒后除了多喝水，还可以怎么办？](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072756&idx=2&sn=4311bbda4e3fb59bd63dcb5c991fccae)
- 5. [大额存单，密集上新！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072756&idx=1&sn=26d5a770308c6fc5b0ed2226f54fc49b)
- 6. [红花郎春晚季背后，一款超级大单品的时间价值](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072750&idx=2&sn=a4a929b3ea633e0ba8fe221d1b553dce)
- 7. [“凌氏家族”新成员来了！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072750&idx=1&sn=9a5810566bf0e79f88c974b7eca95381)
- 8. [倪强，一审被判死缓](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072749&idx=1&sn=3b5895aa4e14b20ba5bfa9bd4992bc1c)
- 9. [天天领福利，岁末抽大奖！中国移动APP花式宠你有心意](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072699&idx=2&sn=0a99cc88839a5778226f5b51d60275db)
- 10. [识别车速上限提高至180km/h！新规实施时间明确→](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072699&idx=1&sn=1eab04602d521dbf91405cfd2c455701)
-
-**知乎日报**
- 1. [鸿茅药酒事件当事人谭秦东因病去世](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662013&idx=1&sn=0b41cdb5e83710976dccc7028e624e15)
- 2. [三大赛道金奖各 5 万元，Join AI 短剧大赛面向全球招募创作者！](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662005&idx=3&sn=6b2de392319fa38c77ac95f0acf0f422)
- 3. [科普丨为什么做豆腐用黄豆，不用其他豆类？](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662005&idx=2&sn=c5eaafed8a9ed67c6238c70cf528acd1)
- 4. [知乎日报年度回顾丨正经事没少研究，闲事也没少打听](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662005&idx=1&sn=3b43118b36cc73123a02cab1d8854675)
- 5. [AI 的价值，最终还是要落到生活里](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662004&idx=1&sn=c34205434d0034ef36004fb05f3af366)
- 6. [测测你是哪种热榜人格？](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832661995&idx=1&sn=95473aa5f530dff9f9f155ef492c7107)
-
-**聪明投资者**
- 1. [投资60多年才真正弄懂复利和时间！《长线制胜》作者埃利斯最新长谈，如何通向理性的投资决策……](https://mp.weixin.qq.com/s?__biz=MzA4NTQ1MzEyNQ==&mid=2663505356&idx=1&sn=b7ed517162421867e547d90a9b82c2ba)
-
-**新华社**
- 1. [每天只睡5到6小时，25岁小伙确诊尿毒症！医生：熬夜的损伤从神经到心血管再到肾脏，层层渗透](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258277&idx=1&sn=b60585446ddcd800927b34672f349aa5)
- 2. [夜读丨越来越厉害的人，拥有这些心态](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258275&idx=1&sn=cb48b7b94642f5d5994d9fb221655d62)
- 3. [男子户籍显示“已死亡”，人却坐在派出所，民警查证后发现：家人也以为他早就不在了](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258268&idx=1&sn=49a17297c4bfbab00c1d12c32475c1d9)
- 4. [2027年“两新”政策发布](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258264&idx=1&sn=7fbe71b42c091cf343af87f0aa6f4c2c)
- 5. [女子去换证，民警发现她与另一人面容近乎一致，户籍却毫无关联，一查竟是双胞胎姐妹](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258255&idx=1&sn=e90f1463e8a678699d981e1505e478b4)
- 6. [男子突然听见隔壁传来敲击声，但声音越来越弱，马上报警，救援人员破门发现八旬老人倒在家门口，所幸救助及时](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258238&idx=1&sn=9e6a5520bf5e29c049af4dd4d1a21fb5)
- 7. [名单揭晓：总有一抹红，是你心中的模样](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258230&idx=1&sn=6d32b8cee53947aff990b28812d21d1e)
- 8. [新华社体育部评出2026年国际体育十大新闻](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258228&idx=1&sn=714c37ae60b4c92a79ad39aff9d2e388)
- 9. [新华社体育部评出2026年中国体育十大新闻](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258207&idx=1&sn=4ce96110c2a77d9bc84bde5f4ac53b9c)
- 10. [外交部就古巴局势发声](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258131&idx=1&sn=395ac03990fe91574a434aba1aa38c8f)
-
-**集思录**
- 1. [12月30日投资提示：晶科转债，欧22转债，炬申转债不下修](https://mp.weixin.qq.com/s?__biz=MzAwNzA0MTkxOQ==&mid=2664925865&idx=2&sn=db4c277f34dd82343182309a91842b58)
- 2. [2027年会跌到哪里？](https://mp.weixin.qq.com/s?__biz=MzAwNzA0MTkxOQ==&mid=2664925865&idx=1&sn=1f4af7ee247821a45e25ed840a2407f7)
-
-**半月谈**
- 1. [是时候掌握一些申论“抄材料”技术了](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056361&idx=2&sn=2bd6405dd6ee612d8e3e81b32c9b9513)
- 2. [健康 | 一人感染全家都可能中招！这4个习惯赶快改](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056361&idx=1&sn=e3749f48dd92bce47941c3267aae5cd0)
- 3. [中国科研团队提炼出抗癌核药关键原料镭-226](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056360&idx=2&sn=53a3c5d80a173dba77bee4fe8d0a2af2)
- 4. [从这五个关键词，读懂教育新方向新趋势](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056360&idx=1&sn=2378e8c9e0ee68528c5895eedb52776d)
- 5. [新华社体育部评出2026年国际体育十大新闻](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056351&idx=1&sn=1ebb8c7c1d2a64402a9598096b36017f)
- 6. [新华社体育部评出2026年中国体育十大新闻](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056344&idx=1&sn=2e4359c29d6a3732af991da385db45dc)
- 7. [治疗IgA肾病，不能只盯着尿蛋白这一个指标](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056326&idx=2&sn=55bc6de55a058a48381fe5550f73e3aa)
- 8. [中国足协对青少年三大球运动会两起违规违纪事件开出罚单](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056326&idx=1&sn=5514fca2d7b713afacabc2b161e5a7cd)
- 9. [打卡 | 提升全民科学素质，“十五五”时期新目标是什么？](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056298&idx=2&sn=71c5578b504bb919be6bfe445d8409be)
- 10. [美国对古巴，下一步是什么？](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056298&idx=1&sn=7e17aa1af8b0e5f536e87eec787b5c5d)
-
-**读者**
- 1. [晚安一句话](https://mp.weixin.qq.com/s?__biz=MjM5NDA2NjY4MA==&mid=2653145124&idx=4&sn=3745702b779e8eefb8088463ab627731)
- 2. [“希望跨年那天，打开微信收到的是一连串的转账，而不是群发的‘元旦快乐’！”哈哈哈哈谁把我的心里话说出来了](https://mp.weixin.qq.com/s?__biz=MjM5NDA2NjY4MA==&mid=2653145124&idx=3&sn=65ec2788eb9419148ce952d08b5fd005)
- 3. [一个非常非常消耗你生命力的行为，越早改掉越好（你可能正在做）](https://mp.weixin.qq.com/s?__biz=MjM5NDA2NjY4MA==&mid=2653145124&idx=2&sn=4deffe374241ab839afbd37c651d5699)
- 4. [用我母亲和婆婆搭伙养老的真实结局，劝告所有人，千万不要害怕晚年独居！最好的养老，其实是这三点：不搭伙、不投靠、不凑合](https://mp.weixin.qq.com/s?__biz=MjM5NDA2NjY4MA==&mid=2653145124&idx=1&sn=8a2558521f16760582706ec8094365f6)
-
-**银行螺丝钉**
- 1. [每日钉一下(红利指数的长期收益，为什么要看“全收益指数”？)](https://mp.weixin.qq.com/s?__biz=MzAwNzQ5ODk3Nw==&mid=2651103816&idx=3&sn=13c2c1f1dbef7e37b9090a3531430ab0)
- 2. [3年内可能要用的钱，能投股票基金吗？｜投资小知识](https://mp.weixin.qq.com/s?__biz=MzAwNzQ5ODk3Nw==&mid=2651103816&idx=2&sn=52bca5194e23d7d902fca1fd6f6f1fd7)
- 3. [[12月29日]指数估值数据(螺丝钉定投计划第446期发车；个人养老金定投计划第95期)](https://mp.weixin.qq.com/s?__biz=MzAwNzQ5ODk3Nw==&mid=2651103816&idx=1&sn=5254a9727c877016775b3a6141277ffb)
- 4. [投资全球市场，有哪些方式呢？｜直播预告](https://mp.weixin.qq.com/s?__biz=MzAwNzQ5ODk3Nw==&mid=2651103798&idx=1&sn=2ebafd63f21de388ba576144631b73db)
-
-**知识分子**
- 1. [医生如何预测病人可以活多久](https://mp.weixin.qq.com/s?__biz=MzIyNDA2NTI4Mg==&mid=2655557590&idx=1&sn=58e7ddd161f7ff118f0885c0a2315e78)
-
-**游戏研究社**
- 1. [没看够终末地的2小时前瞻？我玩了6个小时，发现其实也不够](https://mp.weixin.qq.com/s?__biz=MzIzNzM3NzE2MA==&mid=2247761346&idx=1&sn=d2b46b9f857f86fd9aadb1c15b8573dd)
-
-**界面新闻**
- 1. [美国打击古巴推升地缘风险，能源市场会受到多大冲击？](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014204&idx=2&sn=c58974ab364b4b299f122a7349996cec)
- 2. [60多岁大爷在村里开“支付宝超市”，律师：不算侵权](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014204&idx=1&sn=31f453a18c0a16aacff3c7ee26cf0ec0)
- 3. [赵露思耳机品控“翻车”，品牌方回应](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014203&idx=1&sn=ed341f0610bf5086d1fd432ceedad8e4)
- 4. [深圳100跑山赛修改充电宝规定，此前女子冠军成绩被取消引争议](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014196&idx=1&sn=1462b56c2a26d9c15d5e45ce29d46ce1)
- 5. [深圳通报“中学已毕业男生举报男老师骚扰”：涉事教师已停课](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014189&idx=1&sn=aa22034fc028cd6313fe7db0b3ad06ff)
- 6. [河南新野“吃空饷”教师已被解聘，两名校长被立案](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014176&idx=1&sn=c2c45b2de8c5d0d0f7bbba65542cc202)
- 7. [京东方墨西哥工厂发生火灾事故](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014157&idx=1&sn=5426d3e1342f06256240084ee5457517)
- 8. [688244，董事长被留置](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014144&idx=1&sn=e6df7ba2071436ae8c49d3e7a723c13c)
- 9. [羽绒服造假链条曝光，全链条监管必须常态化](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014138&idx=2&sn=ee1cc87bb71b3a822745fe2eb769abe3)
- 10. [《当你老了》歌曲侵权案终审判决：歌手赵照判赔11.1万元](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014138&idx=1&sn=b984c91ccb841c92eb7362013852580c)
-
-**浪潮工作室**
- 1. [浪潮工作室招聘微博运营实习生](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530018&idx=4&sn=f23d6cd292543da1755176ef96fcd6fa)
- 2. [明明是985211，宿舍怎么这么差](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530018&idx=3&sn=fc2c334d050accfa2ed0f0f5f9aaa89c)
- 3. [为什么说无人快递车现在的天敌是狗](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530018&idx=2&sn=4dd6104ba6c84afbef9df41a10d4eb2d)
- 4. [千问办公，你是不是在我工位上装了监控](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530018&idx=1&sn=940aca2f5ec046c8bfb5f19a2bcafd18)
-
-**一天一篇经济学人**
- 1. [知行者联盟（2026年经济学人合集已更新）](https://mp.weixin.qq.com/s?__biz=MzU1MDQwNTgzMg==&mid=2247567118&idx=2&sn=43cf6e4169a211c20895bcd3ead510e9)
- 2. [去年读了14本书，今年读了41本，他是怎么做到的？](https://mp.weixin.qq.com/s?__biz=MzU1MDQwNTgzMg==&mid=2247567118&idx=1&sn=99d730f43f792ee533e2e6337f3e300b)
-
-**杨毅侃球**
- 1. [价格只有专柜的五分之一，为什么版型、面料、手感能对标到这种程度？](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300503&idx=3&sn=15bba2955c98aeaa2797fe0c2dfb0009)
- 2. [有“痔”人士赶紧冲！，一支解决菊部“难言之隐”，内痔/外痔/混合痔全搞定~](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300503&idx=2&sn=5ffc448f512e1d25da48b899f4a3b013)
- 3. [弗拉格是很强，但真能比肩詹姆斯吗？](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300503&idx=1&sn=cbcdc298c775e254265aa17dac9466ba)
-
-**得到**
- 1. [邀你重温近年跨年演讲金句](https://mp.weixin.qq.com/s?__biz=MzAwNjYxNzc0OA==&mid=2649590457&idx=3&sn=28041bd82e75a9ccb606f53dd747b536)
- 2. [得到AI耳机｜为什么AI时代要多开口？](https://mp.weixin.qq.com/s?__biz=MzAwNjYxNzc0OA==&mid=2649590457&idx=2&sn=19b23de4dea13bd61a8a992f6a72aee4)
- 3. [请查收罗振宇给你的跨年信！](https://mp.weixin.qq.com/s?__biz=MzAwNjYxNzc0OA==&mid=2649590457&idx=1&sn=df37b0944926646453f0c16bfd3fbbc9)
-
-**心木微笔**
- 1. [橙子照吃，公众号先暂停更新……](https://mp.weixin.qq.com/s?__biz=MzU5ODczMjEwNA==&mid=2247494058&idx=1&sn=143dcd3e2f97139f1c2243322b50f95b)
-
-**财经杂志**
- 1. [郑祖刚拟出任恒丰银行董事长](https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&mid=2653747479&idx=3&sn=548f241a941242ccc1a5bdd121bb9b12)
- 2. [行业观察｜渠道之问：面向2027，贵州茅台如何“蹄疾步稳”？](https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&mid=2653747479&idx=2&sn=ce24688b3e1a5956fe550be24b6fcb70)
- 3. [长鑫科技被美国移出军事企业清单，多家中国企业发起司法挑战](https://mp.weixin.qq.com/s?__biz=MjM5NDU5NTM4MQ==&mid=2653747479&idx=1&sn=9aea974b93ae265c2a1296763df1d117)
-
-**澎湃思想市场**
- 1. [年底了，AI终究还是没能解放办公室白领｜自我田野](https://mp.weixin.qq.com/s?__biz=MzU4NzQ4OTYzMA==&mid=2247529590&idx=1&sn=403c1a20984d6919fdb5ae6782ace7a3)
-
-**真实故事计划**
- 1. [深度学习过日子的这一年](https://mp.weixin.qq.com/s?__biz=MzIwNzM2MjA4OA==&mid=2247597259&idx=1&sn=046faf5494d14d788fb70280c63e47a6)
-
-**中科院物理所**
- 1. [与德国马普所合作发现LaSc₂H₂₄近室温超导体 | 进展](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598166&idx=1&sn=46fbebf39d30ffc2574430378fbb1c0c)
- 2. [雪花为什么总是六个角？开普勒把这个问题写成了新年礼物](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598161&idx=3&sn=4f2882285b00e3bdbdea0cab2a387a69)
- 3. [水无常形，风无定势，流体力学却有自己的模样](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598161&idx=2&sn=da7644f91e674b161c5a8be1850c7e90)
- 4. [把一秒拆成百亿亿份，我们能看见什么？](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598161&idx=1&sn=346af364e192d357055a026fbcf4bcbd)
-
-**日本设计小站**
- 1. [日本设计师的脑洞有多大！烤年糕做成压岁钱红包，连1000日元都能玩出100万的感觉！网友：金额不够视觉来凑](https://mp.weixin.qq.com/s?__biz=MzU2MjM4ODM1OA==&mid=2247912117&idx=1&sn=5c157cc6990c587344d5009477110edc)
-
-**环球科学**
- 1. [这种土疙瘩被埋了八百年，科学家说是未知生物，本地人当面包吃](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099908&idx=2&sn=e27586af863a5a65f3fcc19843c0d772)
- 2. [饮食更健康了，但体检这项指标却爆表了，体型正常的人尤其要当心](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099908&idx=1&sn=67ae305f25227367efc203e087ad894c)
- 3. [这个网站收集了53种蚊子的33万余段录音；Claude被曝暗中扫描用户电脑，Anthropic表示已叫停相关测试 | 环球科学要闻](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099892&idx=1&sn=c989144bbbbde28e69b0acb1683af4ee)
-
-**声动早咖啡**
- 1. [智能穿戴层出不穷，卡西欧如何从传统手表上赚到更多钱？](https://www.xiaoyuzhoufm.com/episode/6b33c12543f8cfef378b06d8)
-
-**游戏葡萄**
- 1. [登上畅销榜Top 2，《恋与深空》还在给自己上难度？](https://mp.weixin.qq.com/s?__biz=MjM5OTc2ODUxMw==&mid=2650036898&idx=1&sn=ad01c036f08fc3a218c1efbe7a6cc7fd)
- 2. [广东游戏产业营收首次突破3000亿元！](https://mp.weixin.qq.com/s?__biz=MjM5OTc2ODUxMw==&mid=2650036864&idx=1&sn=8b76f465c9c09a8269867a74f2ae0582)
-
-**窄播**
- 1. [黄金行业集体转向审美与品牌化，线上成为新增量](https://mp.weixin.qq.com/s?__biz=MzkxMzMwNTkxOA==&mid=2247505245&idx=1&sn=61f2dbb660f5e9a17683aa7cf42c4204)
-
-**GitHubStore**
- 1. [OpenCode团队新作，用代码写电影的开源片场，3天飙至6k Stars](https://mp.weixin.qq.com/s?__biz=MzkxNjQ4MzMyOA==&mid=2247496673&idx=1&sn=8030a3de95de4809e8ed7de092fbcfc1)
-
-**南方人物周刊**
- 1. [想表达好一个观点？光讲逻辑还不够！](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377689&idx=2&sn=c163203a7721d81608aa2618dd66ff69)
- 2. [梁冠华 “我这个年龄的角色太少了，好不容易有一部，我不愿意错过”](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377689&idx=1&sn=9c1ebbc6798aec8818a44a5afb550420)
- 3. [“弃物招领”：妈妈保存了26年的衣服，让女儿想起自己怀孕时的幸福](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377673&idx=2&sn=83236f816327065f6dc1b10d5c1d276f)
- 4. [珠江畔，时代先锋的潮起与归湾](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377673&idx=1&sn=e30fb4a1a118c1fa795f3cfec0f28989)
-
-**第一财经**
- 1. [vol.675｜出生人口连增三年，韩国人为何爱生娃了？](https://www.xiaoyuzhoufm.com/episode/6b334e6943f8cfef378a174b)
-
-**PriceTag发现好应用**
- 1. [¹²/₂₉ 应用日报｜Claude 承认移动版应用也曾收集数据，锤子欢喜云即将停服](https://mp.weixin.qq.com/s?__biz=MzIzOTIwNTI5Nw==&mid=2247537285&idx=1&sn=a0c56075fcb2c3557e9590f6bfb9a3a1)
-
-**忽左忽右**
- 1. [527 年末影视大盘点：黄昱宁谈文学视角下的电视长剧创作](https://www.xiaoyuzhoufm.com/episode/6b3372d543f8cfef378a68e0)
-
-**三折人生**
- 1. [特朗普改口啦？不签会发生什么？](https://mp.weixin.qq.com/s?__biz=MzIxMDE5MTU4Mw==&mid=2651903995&idx=1&sn=28af10fe0b73cd369c1a1a7bb9a872c5)
- 2. [这就要结束啦？](https://mp.weixin.qq.com/s?__biz=MzIxMDE5MTU4Mw==&mid=2651903986&idx=1&sn=10af48df3f00d53f3d607097fda626bb)
+**经济学人最新报道**
+ 1. [2026年最大的新闻是什么？](https://www.economist.com/interactive/graphic-detail/2026/12/30/2026-newspeaks)
+ 2. [联合国无法选出领导人，暴露出更深层的困境](https://www.economist.com/middle-east-and-africa/2026/12/30/the-uns-inability-to-pick-a-leader-shows-a-deeper-malaise)
+ 3. [高市早苗在防务问题上立场有所缓和](https://www.economist.com/asia/2026/12/30/takaichi-sanae-dials-back-on-defence)
+ 4. [欧洲新的森林砍伐规定将考验亚洲](https://www.economist.com/asia/2026/12/30/europes-new-deforestation-rules-will-test-asia)
+ 5. [缅甸无监管采矿威胁数百万人](https://www.economist.com/asia/2026/12/30/unregulated-mining-in-myanmar-threatens-millions)
+ 6. [2026-12-30 The World this Week - 本周世界](https://www.economist.com/the-world-this-week/2026/12/30/the-world-this-week)
+ 7. [2026-12-30 The World this Week - 漫画：2027年迫在眉睫的威胁](https://www.economist.com/the-world-this-week/2026/12/30/cartoon-a-looming-threat-for-2027)
+ 8. [拉奥尼是所有亚马逊原住民的代言人](https://www.economist.com/obituary/2026/12/30/raoni-was-the-voice-of-all-indigenous-amazonians)
+ 9. [中国存在告密者问题](https://www.economist.com/china/2026/12/30/china-has-a-snitch-problem)
+ 10. [胡塞武装的野心正超越也门](https://www.economist.com/middle-east-and-africa/2026/12/30/the-houthis-are-developing-ambitions-beyond-yemen)
+ 11. [乌干达陆军总司令的行事作风像个黑帮分子](https://www.economist.com/middle-east-and-africa/2026/12/30/ugandas-army-chief-is-acting-like-a-mobster)
+ 12. [真主党骚乱暴露黎巴嫩国家的弱点](https://www.economist.com/middle-east-and-africa/2026/12/30/riots-by-hizbullah-expose-the-weakness-of-lebanons-state)
+ 13. [围绕MAGA工作人员的争斗](https://www.economist.com/united-states/2026/12/30/the-fight-over-maga-staffers)
+ 14. [华盛顿特区正沦为唐纳德·特朗普虚假民粹主义的纪念碑](https://www.economist.com/united-states/2026/12/30/washington-dc-is-becoming-a-monument-to-donald-trumps-phoney-populism)
+ 15. [MIT Banana Lounge的内部经济](https://www.economist.com/united-states/2026/12/30/the-inside-economics-of-mits-banana-lounge)
+ 16. [大型烟草公司的最后一笔大交易](https://www.economist.com/business/2026/12/30/big-tobaccos-last-big-deal)
+ 17. [越来越多的公司开始创造角色来提升品牌形象](https://www.economist.com/business/2026/12/30/more-companies-are-inventing-characters-to-boost-their-brand)
+ 18. [CEO的新年寄语](https://www.economist.com/business/2026/12/30/a-new-year-message-from-the-ceo)
+ 19. [为什么法国的选择对整个欧洲都很重要](https://www.economist.com/leaders/2026/12/30/why-frances-choice-matters-for-all-of-europe)
+ 20. [贫困国家不再缺乏能源](https://www.economist.com/leaders/2026/12/30/poor-countries-are-no-longer-starved-of-energy)
+ 21. [加里宁格勒很平静，但克里姆林宫希望它感到恐惧](https://www.economist.com/europe/2026/12/30/kaliningrad-is-peaceful-but-the-kremlin-wants-it-to-be-afraid)
+ 22. [以色列新政府将难以重新赢得欧洲支持](https://www.economist.com/europe/2026/12/30/israels-new-government-will-struggle-to-win-back-europe)
+ 23. [欧盟正将矛头指向外国汽车制造商](https://www.economist.com/europe/2026/12/30/the-eu-is-taking-aim-at-outside-car-manufacturers)
+ 24. [要想被认真对待，欧洲需要一个精神图腾](https://www.economist.com/europe/2026/12/30/to-be-taken-seriously-europe-needs-a-spirit-animal)
+ 25. [什么是伯纳姆主义？](https://www.economist.com/britain/2026/12/30/what-is-burnhamism)
+ 26. [认识英国的马克杯税](https://www.economist.com/britain/2026/12/30/meet-britains-mug-taxes)
+ 27. [英国陆军的马比坦克多](https://www.economist.com/britain/2026/12/30/the-british-army-has-more-horses-than-tanks)
+ 28. [英国的吸烟年龄限制将不断提高](https://www.economist.com/britain/2026/12/30/britains-smoking-age-is-going-up-and-up)
+ 29. [要发生多严重的灾难，才能减缓人工智能的发展？](https://www.economist.com/briefing/2026/12/30/how-bad-a-disaster-will-it-take-to-slow-down-ai-development)
+ 30. [阑尾是一个出人意料地有用的器官](https://www.economist.com/science-and-technology/2026/12/30/the-appendix-is-a-surprisingly-useful-organ)
+ 31. [在坠向地球的过程中测试下一代太空技术](https://www.economist.com/science-and-technology/2026/12/30/testing-the-next-generation-of-space-tech-while-plummeting-towards-earth)
+ 32. [征税很难。即使在中国也一样](https://www.economist.com/leaders/2026/12/30/taxing-is-hard-even-in-china)
+ 33. [赞美悲观主义报纸](https://www.economist.com/finance-and-economics/2026/12/30/in-praise-of-pessimistic-newspapers)
+ 34. [2026年表现最好的股市有哪些？](https://www.economist.com/finance-and-economics/2026/12/30/which-stock-markets-did-best-in-2026)
+ 35. [中国温和的税制改革暴露出令人担忧的财政勇气不足](https://www.economist.com/finance-and-economics/2026/12/30/chinas-modest-tax-reform-reveals-a-worrying-lack-of-fiscal-courage)
+ 36. [一场“AI切尔诺贝利”看起来恐怖地可能发生](https://www.economist.com/leaders/2026/12/30/an-ai-chernobyl-looks-horrifyingly-plausible)
+ 37. [寻找生产力统计数据中的 AI](https://www.economist.com/finance-and-economics/2026/12/30/on-the-hunt-for-ai-in-productivity-statistics)
+ 38. [2026-12-30 The World this Week - 封面故事简报：回顾封面的一年](https://www.economist.com/the-world-this-week/2026/12/30/cover-story-newsletter-reflecting-on-a-year-of-covers)
+ 39. [唐纳德·特朗普会对古巴发动更多袭击吗？](https://www.economist.com/the-americas/2026/12/30/will-donald-trump-launch-more-strikes-on-cuba)
+ 40. [纳伦德拉·莫迪的政党面临挑战，难以守住印度人口最多的邦](https://www.economist.com/asia/2026/12/30/narendra-modis-party-faces-a-challenge-holding-onto-indias-most-populous-state)
+ 41. [古巴的变革需要耐心。唐纳德·特朗普却毫无耐心](https://www.economist.com/leaders/2026/12/30/change-in-cuba-requires-patience-donald-trump-has-none)
 
 **国家人文历史**
- 1. [一个罪臣之女，凭什么两次站到朝堂最高处？](https://mp.weixin.qq.com/s?__biz=MjM5MDg1NjA2NA==&mid=2651091218&idx=1&sn=06a89fb4f18daf90a6349fa712dd1a88)
+ 1. [比郑和早75年出海，这位“海上徐霞客”给历史留下了什么？](http://weixin.sogou.com/weixin?type=2&query=%E5%9B%BD%E5%AE%B6%E4%BA%BA%E6%96%87%E5%8E%86%E5%8F%B2+%E6%AF%94%E9%83%91%E5%92%8C%E6%97%A975%E5%B9%B4%E5%87%BA%E6%B5%B7%EF%BC%8C%E8%BF%99%E4%BD%8D%E2%80%9C%E6%B5%B7%E4%B8%8A%E5%BE%90%E9%9C%9E%E5%AE%A2%E2%80%9D%E7%BB%99%E5%8E%86%E5%8F%B2%E7%95%99%E4%B8%8B%E4%BA%86%E4%BB%80%E4%B9%88%EF%BC%9F)
 
-**运营研究社**
- 1. [他在小红书做“真素人”矩阵，单周1000+线索，月营收近百万](https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247755183&idx=2&sn=6b8b0c360b695271efb62f095dac5a3d)
- 2. [豆包工作新增一级入口，职场人的最强素材搭子出现了](https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247755183&idx=1&sn=31fe2bd381ad0ea7a365966586ae4dc8)
+**The GitHub Blog**
+ 1. [Coding agents, automation, and Git under the hood: Top blog posts of 2026](https://blog.github.com/ai-and-ml/generative-ai/coding-agents-automation-and-git-under-the-hood-top-blog-posts-of-2026/)
 
-**GitHubDaily**
- 1. [霸榜 GitHub，暴涨 11000+ Star！这个 AI 游戏开发神器火了](https://mp.weixin.qq.com/s?__biz=MzAxOTcxNTIwNQ==&mid=2457998362&idx=1&sn=175a36571715ea88daaa95e26b3b3c8e)
+**InfoQ 推荐**
+ 1. [国芯训国模！摩尔线程发布旗舰 GPU S6000：DeepSeek 跑出 480 Token/s，万亿科学模型已开训](https://www.infoq.cn/article/RaY62YGCUvPPq8Pa9aUC)
+ 2. [Make It Quick！AICon 跨界共创现场 ｜ 业务和技术坐一桌，能造出什么样的 Agent？](https://www.infoq.cn/article/ePgXP8SfREihVF6X6kB2)
+ 3. [周鸿祎：未来网络攻击数量或增十倍以上，支付行业须从“人看告警”转向智能体自主作战](https://www.infoq.cn/article/N3zC0SC8Y2pIEOyZytka)
+ 4. [Anthropic 工程负责人警告：大模型每升级一次，就有一批创业公司消失](https://www.infoq.cn/article/NuCCUO7UDhaJf3vQlovS)
+ 5. [AI 说“做完了”，客户凭什么付钱？](https://www.infoq.cn/article/12btA4CoBaoxhuJI9O3j)
+ 6. [一个 OPC 的难题，能变成另一个 OPC 的订单吗？](https://www.infoq.cn/article/ulRPAFKOSfM4DKxl4r3y)
+ 7. [AI 时代，我们该如何守住人类的主体性](https://www.infoq.cn/article/LJ8pa7o89F4YcSil6Yh8)
+ 8. [Copilot Fusion 优化智能体编码任务的每一轮交互以降低成本](https://www.infoq.cn/article/8xlyYhoZUpMfGU5ZyjFh)
+ 9. [TanStack Start 1.0 稳定版发布，主打显式 API 及 5.5 倍的 SSR 吞吐量提升](https://www.infoq.cn/article/YrjlVQZS8Esh5rDwIa7b)
+ 10. [还不卸载 Claude？为抓账号倒卖，Anthropic偷塞“间谍软件”：OpenAI也动过这念头](https://www.infoq.cn/article/6I20FatNIYxGLVf8XfLM)
+ 11. [昔日废弃数据，明日AI资产：2027年，企业如何重新规划数据与人才？](https://www.infoq.cn/article/jJ44jytQByUMHKpVbPk9)
+ 12. [Cloudflare 针对 Workers 和 Durable Object 推出了支出限额](https://www.infoq.cn/article/j2qARufR74pAocOowN8q)
+ 13. [Devframe：一个适用于可插拔开发工具的、框架无关的基础架构](https://www.infoq.cn/article/eUWaqIfApBLcBNB44exF)
 
-**九边**
- 1. [中国汽车撞了二十年的墙，今年终于听见响了](https://mp.weixin.qq.com/s?__biz=MzUzMjY0NDY4Ng==&mid=2247505165&idx=1&sn=467955c54880102055c8305ceb8ef00c)
+**人人都是产品经理**
+ 1. [微信憋了5年的功能，终于要来了？](https://mp.weixin.qq.com/s?__biz=MjM5OTEwNjI2MA==&mid=2651936741&idx=1&sn=24d9e1dfb944b7363c2c63ba58333aa9)
 
-**知乎日报**
- 1. [上海一大学生吐槽同学花200美金买AI会员一天做完8周作业，导致老师拉高评分标准，真的是AI的锅吗？](https://daily.zhihu.com/story/9795016)
- 2. [人类明明是顶级杂食动物，胃酸接近食腐动物，为什么连生肉都不敢吃？](https://daily.zhihu.com/story/9795021)
- 3. [如果你的街道出现一只老虎 ，会怎样？](https://daily.zhihu.com/story/9795029)
- 4. [瞎扯 · 如何正确地吐槽](https://daily.zhihu.com/story/9795032)
+**WIRED**
+ 1. [Best Vacuum for Pet Hair (2026): Cordless, Handheld, Robot](https://www.wired.com/story/best-pet-hair-vacuums/)
+ 2. [Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’](https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/)
+ 3. [Focal Diva Mezza Utopia Review: A Class of One](https://www.wired.com/review/focal-diva-mezza-utopia/)
+ 4. [AI Agents Are Destroying Online Privacy in Entirely New Ways](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/)
+ 5. [The Year That MAHA Crashed and Burned](https://www.wired.com/story/expired-tired-wired-maha-waning-influence/)
+ 6. [This Google Earth Alternative for the Mac Is Totally Free to Use](https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/)
+ 7. [A NASA Climate Change Program Is Thriving Under Trump. It’ll Also Help With Spying](https://www.wired.com/story/nasa-climate-change-program-thriving-under-trump-help-with-spying/)
 
-**小众软件**
- 1. [14MB，3.9GB 文件秒开：开源编辑器 Winc 0.4 发布](https://www.appinn.com/winc/)
- 2. [《仙剑奇侠传 98 柔情版》第三方高清重制版｜Windows](https://www.appinn.com/pal98-hd-windows/)
+**钛媒体：引领未来商业与生活新知**
+ 1. [【钛晨报】外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本；中国诚通、中国国新已累计增持约1300亿元；SpaceX和特斯拉据悉已无法使用人工智能公司Anthropic的AI模型](https://www.tmtpost.com/8258632.html)
+ 2. [硅谷NEX-T 2026峰会聚焦AI下一轮变革及投资机遇](https://www.tmtpost.com/8258506.html)
+ 3. [盟升电子复牌跌5%：四川国资接盘，商誉压力待考](https://www.tmtpost.com/8258607.html)
+ 4. [拟再豪掷70亿押注泰国，超颖电子在AI PCB景气周期里负重扩产](https://www.tmtpost.com/8258587.html)
+ 5. [沃客非凡：九成收入来自印尼，巨额赎回负债高悬](https://www.tmtpost.com/8249940.html)
+ 6. [车位比车多，为什么小区楼下还是找不到车位](https://www.tmtpost.com/8258534.html)
+ 7. [知易生物：成立12年无产品商业化，累计烧钱超4亿元](https://www.tmtpost.com/8256214.html)
+ 8. [11亿购入标的3.96亿置出，四创电子资产置换难解连亏困局](https://www.tmtpost.com/8258437.html)
+ 9. [Anthropic 的道歉，难平Claude“偷窥”的争议](https://www.tmtpost.com/8257122.html)
+ 10. [蚂蚁灵波融到60亿元，机器人大脑，能成为一门独立生意吗？](https://www.tmtpost.com/8257217.html)
 
-**起朱楼宴宾客**
- 1. [194.在波动剧烈的周期尾部，如何更好的利用工具控制人性？｜四季度投资账复盘](https://www.xiaoyuzhoufm.com/episode/6b3348b443f8cfef378a0b38)
+**量子位**
+ 1. [这款空间相机抢先打入硅谷供应链，数据荒有解了！](https://www.qbitai.com/2026/12/520243.html)
+ 2. [国产GPU高光时刻：这片晶圆，纯国产的！](https://www.qbitai.com/2026/12/520127.html)
+ 3. [元点机器人达成全球首个5000台消费级人形机器人量产交付，全球首度开放消费级人形机器人量产工厂](https://www.qbitai.com/2026/12/520116.html)
+ 4. [高德发布具身仿真平台ABot-Sim 0，打通具身仿真训练全链路，真机补拣货成功率超90%](https://www.qbitai.com/2026/12/520106.html)
+ 5. [小米发布Xiaomi-Robotics-2，走向真实世界的通用机器人基座模型](https://www.qbitai.com/2026/12/520099.html)
+ 6. [B站「AI无限竞技场」年度测评趋势：00后创作者占比超五成、生活兴趣测评更受青睐](https://www.qbitai.com/2026/12/520088.html)
+ 7. [阿里发布新一代语音模型Qwen-Audio-4，语音合成登顶全球第一](https://www.qbitai.com/2026/12/520085.html)
 
-**新榜**
- 1. [靠“QQ聊天拍片”涨粉60万的博主，做出了今年最好的中式梦核怪谈？](https://mp.weixin.qq.com/s?__biz=MzAwMjE1NjcxMg==&mid=2654848192&idx=2&sn=41da66999990cfd6671ca738f358aab9)
- 2. [UP主用AI做出《鳌太线模拟器》，B站累计游玩人次近200万；大学生博主救援高速起火车辆，抖音获赞425万 | 涨粉周榜](https://mp.weixin.qq.com/s?__biz=MzAwMjE1NjcxMg==&mid=2654848192&idx=1&sn=24a90cc3fe37d79179afa2ae4132e64e)
+**奇客Solidot–传递最新科技情报**
+ 1. [哈勃发现一颗正被母星磁虹吸的行星](https://www.solidot.org/story?sid=86301)
+ 2. [SpaceX 计划建造月球通信网络](https://www.solidot.org/story?sid=86300)
+ 3. [监控视频拍到熊本地震断层破裂瞬间](https://www.solidot.org/story?sid=86299)
+ 4. [自然网站恢复上线](https://www.solidot.org/story?sid=86298)
+ 5. [Meta AI 负责人汪滔在闭门会议称人类相对于 AI 而言是蠢货](https://www.solidot.org/story?sid=86297)
+ 6. [原昌宏从围棋中获得 QR 码的灵感](https://www.solidot.org/story?sid=86296)
+ 7. [AI 音乐人在 Spotify 上大量流失听众](https://www.solidot.org/story?sid=86295)
+ 8. [glibc 发现有 26 年历史的无密码本地 root 提权漏洞](https://www.solidot.org/story?sid=86294)
+ 9. [手机平板冰箱电视等 2027 年不再有补贴](https://www.solidot.org/story?sid=86293)
 
-**一天一篇经济学人(双语)**
- 1. [不必合群，也可以属于这里](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E4%B8%8D%E5%BF%85%E5%90%88%E7%BE%A4%EF%BC%8C%E4%B9%9F%E5%8F%AF%E4%BB%A5%E5%B1%9E%E4%BA%8E%E8%BF%99%E9%87%8C)
- 2. [去年读了14本书，今年读了41本，他是怎么做到的？](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E5%8E%BB%E5%B9%B4%E8%AF%BB%E4%BA%8614%E6%9C%AC%E4%B9%A6%EF%BC%8C%E4%BB%8A%E5%B9%B4%E8%AF%BB%E4%BA%8641%E6%9C%AC%EF%BC%8C%E4%BB%96%E6%98%AF%E6%80%8E%E4%B9%88%E5%81%9A%E5%88%B0%E7%9A%84%EF%BC%9F)
- 3. [知行者联盟（2026年经济学人合集已更新）](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E7%9F%A5%E8%A1%8C%E8%80%85%E8%81%94%E7%9B%9F%EF%BC%882026%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E5%90%88%E9%9B%86%E5%B7%B2%E6%9B%B4%E6%96%B0%EF%BC%89)
+**成年人版十万个为什么**
+ 1. [年轻的时候做什么事情对后半生有巨大的好处？](qtp35861195)
 
-**返朴**
- 1. [孙昌璞：当硅基智能降临碳基科学世界——从《三体》看AI时代科学家的三种态度](https://mp.weixin.qq.com/s?__biz=Mzg2MTUyODU2NA==&mid=2247648220&idx=1&sn=7f4dc5b08fa39769ef771f490b55e354)
+**奶昔论坛**
+ 1. [电信蓝卡](https://forum.naixi.net/thread-17255-1-1.html)
+ 2. [出 2 个Globe eSIM号码，未激活！出 2 个Globe eSIM号码，未激活！](https://forum.naixi.net/thread-17254-1-1.html)
+ 3. [DMIT 🏷️ LAX AS3 T1 WEE 初体 🐔](https://forum.naixi.net/thread-17253-1-1.html)
+ 4. [抽奖送1个8年全数字7位gmail](https://forum.naixi.net/thread-17252-1-1.html)
+ 5. [VOXI 激活Wifi calling/Ctexcel](https://forum.naixi.net/thread-17251-1-1.html)
+ 6. [年底回馈坛友--抽奖一个2008年谷歌gmail邮箱--美国](https://forum.naixi.net/thread-17250-1-1.html)
+ 7. [论坛系统BUG吗？](https://forum.naixi.net/thread-17249-1-1.html)
+ 8. [扫了 2025–2030 年全部 YYYYMMDD.xyz 日期域名](https://forum.naixi.net/thread-17248-1-1.html)
+ 9. [收一张2018广西钉钉卡 带0元包能过户](https://forum.naixi.net/thread-17246-1-1.html)
+ 10. [美版iphone到手，可以使用esim了，有哪些靠谱的国外卡推荐？人在大陆，有护照](https://forum.naixi.net/thread-17245-1-1.html)
+ 11. [薅羊毛网站和邮箱网站](https://forum.naixi.net/thread-17244-1-1.html)
+ 12. [【抽奖】抽个维多利亚的秘密的邀请](https://forum.naixi.net/thread-17243-1-1.html)
+ 13. [收一张CTEXCEL](https://forum.naixi.net/thread-17242-1-1.html)
+ 14. [【抽奖#5】T楼 发卡网涅槃重生，抽几张卡，招代理！](https://forum.naixi.net/thread-17241-1-1.html)
+ 15. [香港CSL和3HK储值卡27年1月1号要收每月的行政费吗？](https://forum.naixi.net/thread-17240-1-1.html)
 
-**Barrons巴伦**
- 1. [田雪松的野心：无论哪家的机器人胜出，云蝶都有机会赢](https://mp.weixin.qq.com/s?__biz=MzkzMjY0NTI0NA==&mid=2247556549&idx=2&sn=c08c9331c7a8fabbcf453bdaabb66c9b)
- 2. [导弹击中哈瓦那，股市为何反应不大？| 巴伦投资](https://mp.weixin.qq.com/s?__biz=MzkzMjY0NTI0NA==&mid=2247556549&idx=1&sn=4737e0b74fb063f9de85447bd917fa4b)
+**InfoQ**
+ 1. [Uber Migrates its Huge Data Lake to the Cloud Without Halting Production](https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+ 2. [Agoda Simplifies Complex Filter State Management with RSQL in URLs](https://www.infoq.com/news/2026/12/agoda-rsql-filter-state/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+ 3. [Presentation: The Rise of the Streamhouse: Idea, Trade-Offs, and Evolution](https://www.infoq.com/presentations/apache-fluss-streamhouse-streaming-lakehouse/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+ 4. [Article: When Swift Actors Are Not Enough: Preventing Stale Results and Cancellation Races](https://www.infoq.com/articles/swift-concurrency-stale-results-cancellation-races/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
+ 5. [Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup](https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global)
 
-**界面文化**
- 1. [当行业失去爆款 | 2026年文娱产业盘点](https://mp.weixin.qq.com/s?__biz=MzI3NzUyMTE3NA==&mid=2247545486&idx=1&sn=3f754510920e97cac9694ae589359e90)
+**人民日报**
+ 1. [01版 -  开局之年，我们这样干](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200958.html)
+ 2. [01版 -  中央军委表彰全军军事训练先进单位和先进个人](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200959.html)
+ 3. [01版 -  化存量防增量  更好统筹发展和安全（稳中求进，做好2027年经济工作）](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200960.html)
+ 4. [01版 -  李强分别会见缅甸总统敏昂莱、柬埔寨首相洪玛奈](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200961.html)
+ 5. [01版 -  围绕大局依法履职  充分发挥代表作用](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200962.html)
+ 6. [01版 -  引领的力量](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200963.html)
+ 7. [01版 -  “亲水滇池又回来了”](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200964.html)
+ 8. [01版 -  图片报道](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200965.html)
+ 9. [01版 -  老钢城长出“材料谷”](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200966.html)
+ 10. [02版 -  “这是大国领袖的远见与担当”（大道之行）](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200967.html)
+ 11. [02版 -  美美与共，推动文明交流互鉴（和音）](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200968.html)
+ 12. [02版 -  引领的力量](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200969.html)
+ 13. [02版 -  王毅出席2026年国际形势与中国外交研讨会并作主旨发言](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200970.html)
+ 14. [02版 -  李强分别会见缅甸总统敏昂莱、柬埔寨首相洪玛奈](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200971.html)
+ 15. [03版 -  十四届全国人大常委会第二十六次会议举行第二次全体会议](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200972.html)
+ 16. [03版 -  党的二十届五中全会主要文件外文版和民族文版出版发行](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200973.html)
+ 17. [03版 -  传承工匠精神  技能照亮前程（权威发布）](http://paper.people.com.cn/rmrb/pc/content/202612/30/content_30200974.html)
 
-**正和岛**
- 1. [长沙臭豆腐大王，狂开400家零食店](https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651417384&idx=3&sn=3c6772a74c9b9d62fb39d1181a11a270)
- 2. [MiniMax最新研究：安全攻防的底层逻辑，正发生质变](https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651417384&idx=2&sn=1834080c0a2c9d2ce07ab2ca31d66a12)
- 3. [不裁员，没KPI，没销售员，这家中国隐形冠军赚的是“信义”钱](https://mp.weixin.qq.com/s?__biz=MjM5ODAxODQ0MA==&mid=2651417384&idx=1&sn=f9eea690d4192b277ac4346999bf6b4c)
+**槽边往事**
+ 1. [漫长的 2026 年](https://www.hecaitou.com/2026/12/the-long-year-of-2026.html)
 
-**帆书樊登讲书**
- 1. [查理·芒格的20条忠告，读懂受益终身](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817531&idx=2&sn=7287d9f49eb1784db3a5b8a3439b7de0)
- 2. [人生建议：不要太操心你的父母、伴侣、孩子](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817531&idx=1&sn=89651397bde81afeaf385301f046a67f)
- 3. [钱，是会选人的](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817303&idx=1&sn=28d6c73335fc7111959d81c207cc3a8d)
+**Artificial Intelligence**
+ 1. [Amazon SageMaker Optimized Generative AI inference recommendations are now available on your Amazon SageMaker HyperPod clusters](https://aws.amazon.com/blogs/machine-learning/amazon-sagemaker-optimized-generative-ai-inference-recommendations-are-now-available-on-your-amazon-sagemaker-hyperpod-clusters/)
+ 2. [How Senpex built a logistics MCP server on Amazon Bedrock AgentCore](https://aws.amazon.com/blogs/machine-learning/how-senpex-built-a-logistics-mcp-server-on-amazon-bedrock-agentcore/)
+ 3. [Dropbox transforms product launch process with AWS Quick](https://aws.amazon.com/blogs/machine-learning/dropbox-transforms-product-launch-process-with-aws-quick/)
+ 4. [From first sign-in to working app: AWS Quick User Group – Bengaluru](https://aws.amazon.com/blogs/machine-learning/from-first-sign-in-to-working-app-aws-quick-user-group-bengaluru/)
 
-**Hacker News Daily**
- 1. [Daily Hacker News for 2026-12-28](https://www.daemonology.net/hn-daily/2026-12-28.html)
+**虎嗅**
+ 1. [火车是如何落地近代中国的？（上）](https://www.huxiu.com/article/4918628.html?f=rss)
+ 2. [火车是如何落地近代中国的？（下）](https://www.huxiu.com/article/4918627.html?f=rss)
+ 3. [索尼PlayStation拿玩家的个人信息训练AI，合法吗？](https://www.huxiu.com/article/4918626.html?f=rss)
+ 4. [史上最强厄尔尼诺来袭](https://www.huxiu.com/article/4918622.html?f=rss)
+ 5. [智驾靠收费赚大钱，先看FSD账本](https://www.huxiu.com/article/4914926.html?f=rss)
+ 6. [日澳楼市同时暴跌，全球房价进入大崩盘时代](https://www.huxiu.com/article/4918582.html?f=rss)
+ 7. [美联储几乎所有官员，都预计2027年将继续加息](https://www.huxiu.com/article/4918620.html?f=rss)
+ 8. [Gucci老板，关起门来骂顾客](https://www.huxiu.com/article/4918619.html?f=rss)
+ 9. [手机少卖 3.17 亿台，行业却多收了 717 亿美元](https://www.huxiu.com/article/4918617.html?f=rss)
+ 10. [电动皮卡市场，要把爆发了？](https://www.huxiu.com/article/4918609.html?f=rss)
+ 11. [印尼急了，开始挖越南工厂的墙角](https://www.huxiu.com/article/4918603.html?f=rss)
+ 12. [孔子没说的那一半](https://www.huxiu.com/article/4918605.html?f=rss)
+ 13. [2026，中国细胞治疗产业迎来历史性转折｜年度观察](https://www.huxiu.com/article/4918598.html?f=rss)
+ 14. [系统说减负了，谁在替它付成本？](https://www.huxiu.com/article/4918599.html?f=rss)
+ 15. [SpaceX想用605颗卫星，给月球接上网](https://www.huxiu.com/article/4918600.html?f=rss)
 
-**纽约时报双语版**
- 1. [在深圳华强北，一个中国梦和一个美国难题](https://cn.nytimes.com/china/20261229/china-russia-shenzhen-chips/dual)
- 2. [特朗普涉台言论暗示重大政策转变？](https://cn.nytimes.com/usa/20261229/trump-taiwan-china/dual)
- 3. [美国是如何试图推翻古巴政府的](https://cn.nytimes.com/world/20261229/us-cuba-blockade/dual)
- 4. [关于美国对古巴的军事打击，你需要了解些什么](https://cn.nytimes.com/world/20261229/cuba-us-attack-strikes/dual)
- 5. [新加坡检方对Megaspeed提起刑事诉讼](https://cn.nytimes.com/business/20261229/singapore-megaspeed-charges/dual)
- 6. [特朗普将台湾表述为中国一部分，台湾称其言论“错误”](https://cn.nytimes.com/world/20261229/taiwan-trump-china-chips/dual)
+**Docker**
+ 1. [6 Best Tools to Pair with Claude Code](https://www.docker.com/blog/best-tools-claude-code/)
 
-**企鹅吃喝指南**
- 1. [追了好几年的初代网红酒，这是最好买的一次](https://mp.weixin.qq.com/s?__biz=MjM5Mzc5NTk1OQ==&mid=2653855405&idx=1&sn=b39a87ac752e01b64bac7ad18708674e)
- 2. [朋友们，2026年居然只剩最后3天了！今天想问问大家：2026年，你在吃喝上花得最值的一笔是什么？ 都说今年是“全民过日子时代”，回想起这...](https://mp.weixin.qq.com/s?__biz=MjM5Mzc5NTk1OQ==&mid=2653855404&idx=1&sn=fd754d6ab743ff3e38bb17356f61b9b7)
+**Harmony in the Home**
+ 1. [375: The Kid’s Perspective](https://coachingkelly.com/podcasts/375-the-kids-perspective/)
 
-**Design360**
- 1. [设计师们的AI使用现状，和你想的一样吗？](https://mp.weixin.qq.com/s?__biz=MzE5ODM1NTMzMQ==&mid=2247808751&idx=1&sn=ea3e2f7a61bcbd91ba98eaa7e3a8a016)
+**机器之心**
+ 1. [3DGS后处理时代终结！浙大、ETH、微软联手，0.57秒照片直出可仿真3D网格，提速249倍](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=3&sn=28dc6df2bd85c1d2b63bd7b7e3a1c50b)
+ 2. [「为什么Anthropic是一家糟糕的公司？」一篇长文引爆开发者社区](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=2&sn=0652620d8f201480522cc2fe2884a466)
+ 3. [MAGI-2正式开源，全球开发者有了新的前沿视频模型](https://mp.weixin.qq.com/s?__biz=MzA3MzI4MjgzMw==&mid=2651084024&idx=1&sn=5ad4d020dd93269779be1b3c017ad01c)
 
-**物种日历**
- 1. [世界唯一的寄生虫博物馆，超精致！胆小勿入](http://weixin.sogou.com/weixin?type=2&query=%E7%89%A9%E7%A7%8D%E6%97%A5%E5%8E%86+%E4%B8%96%E7%95%8C%E5%94%AF%E4%B8%80%E7%9A%84%E5%AF%84%E7%94%9F%E8%99%AB%E5%8D%9A%E7%89%A9%E9%A6%86%EF%BC%8C%E8%B6%85%E7%B2%BE%E8%87%B4%EF%BC%81%E8%83%86%E5%B0%8F%E5%8B%BF%E5%85%A5)
+**Stack Overflow Blog**
+ 1. [Building shared coding guidelines for AI (and people too)](https://stackoverflow.blog/2026/12/30/coding-guidelines-for-ai-agents-and-people-too/)
 
-**环球设计**
- 1. [首发 . 宽品设计 李泷｜锐斯普RSG健身中心，绿意之间 运动新场【环球设计4260期】](https://mp.weixin.qq.com/s?__biz=MjM5MzcxOTcyMQ==&mid=2651799681&idx=1&sn=36ea8198803f647b511afaeb862bc515)
+**愛旅誌**
+ 1. [沖繩好評住宿｜那霸機場與瀬長島飯店推薦：10間搭飛機、看飛機都方便的住宿](https://itravelblog.net/best-stay-in-naha-airport/)
 
-**热门文章 - 日榜 - 人人都是产品经理**
- 1. [HDD·深圳站 HarmonyOS 创新论坛｜从跨平台框架到 RN 统一适配，助力存量业务高效迁移](https://www.woshipm.com/ai/6519302.html)
- 2. [腾讯、京东投资的机器人，要出道了](https://www.woshipm.com/ai/6519260.html)
- 3. [先拿到第一单，再谈第二单：新客变老客的五步闭环](https://www.woshipm.com/operate/6519111.html)
- 4. [AI攻击银企直联：企业和机构的钱在深夜被划走，如何应对？](https://www.woshipm.com/ai/6518988.html)
- 5. [融资 2500 万美金，这个开源工具写代码比 Claude Code 省一半钱](https://www.woshipm.com/chuangye/6518872.html)
- 6. [AI办公的下一场竞争：谁更懂你的工作？](https://www.woshipm.com/ai/6518857.html)
- 7. [阿里系AI产品语构，即将停服](https://www.woshipm.com/ai/6518874.html)
- 8. [AI短剧的2026：人被AI放大，又被AI抛弃](https://www.woshipm.com/ai/6518878.html)
- 9. [全新小美一手实测：这款消费 Personal Agent 能“杀死”美团吗？](https://www.woshipm.com/ai/6518867.html)
- 10. [千问办公在走一条难却正确的路](https://www.woshipm.com/ai/6518865.html)
- 11. [小白也能学会用WorkBuddy制作生成标书](https://www.woshipm.com/ai/6518859.html)
- 12. [零售信贷贷后第三篇：贷后案件建案、分案、并案、结案与担保追偿全场景规则](https://www.woshipm.com/pd/6518774.html)
- 13. [Anthropic越来越邪门？新宪法称禁杀「很大一部分人类」，员工表示某些情况下应该允许Claude杀人](https://www.woshipm.com/ai/6518861.html)
- 14. [AI 时代，一批低调行业正在悄悄跑出增长曲线](https://www.woshipm.com/it/6518870.html)
- 15. [大睡之后：不是不想用AI，是被AI用累了](https://www.woshipm.com/ai/6518923.html)
- 16. [AI 场景越做越多，为什么产出还是没有增加](https://www.woshipm.com/ai/6518249.html)
- 17. [有人把初高中人教版课本做成了可操作的3D活页，甚至能走进清明上河图](https://www.woshipm.com/ai/6518849.html)
- 18. [OpenAI 详解 Codex 持续模式：GPT-6.3 Astra 可自主执行多步骤任务](https://www.woshipm.com/ai/6518847.html)
- 19. [突发，Claude被全网抵制！暗藏扫描器监控用户，Anthropic承认了](https://www.woshipm.com/ai/6518844.html)
- 20. [毫无保留地分享一下，我们折腾了一整年的AI+短视频制作的全套工作流。](https://www.woshipm.com/ai/6518837.html)
- 21. [全网炸锅！Claude客户端内置木马被发现，A社远程激活，全盘扫描](https://www.woshipm.com/ai/6518839.html)
- 22. [用AI复盘一年的微信聊天记录！我把工具开源了（附教程）](https://www.woshipm.com/ai/6518834.html)
- 23. [企业并不需要 Agent，这不可思议，但现实如此](https://www.woshipm.com/ai/6518787.html)
- 24. [微软CEO年终长文：AI的黄金时代，会是我们的黄金时代吗？](https://www.woshipm.com/it/6518782.html)
- 25. [2027年的十个营销趋势](https://www.woshipm.com/marketing/6518704.html)
- 26. [如何用KANO模型做消费者洞察？](https://www.woshipm.com/user-research/6518683.html)
- 27. [多 Agent 管理系统的运行逻辑与产品拆解：基于 T3 Code、Paseo、Orca、AionUi 的观察](https://www.woshipm.com/evaluating/6518624.html)
- 28. [AI办公之争，豆包工作祭出最大杀招，上线「创作」Agent](https://www.woshipm.com/ai/6518670.html)
- 29. [AI 时代 PM 还剩下什么：从 Meta Muse 看 Mona 的产品决策](https://www.woshipm.com/ai/6518617.html)
- 30. [踩过10个坑后，我总结了一套 Skill 开发方法](https://www.woshipm.com/ai/6517816.html)
- 31. [周鸿祎、傅盛，谁更懂AI？](https://www.woshipm.com/ai/6518664.html)
+**AWS Architecture Blog**
+ 1. [Best practices for Well-Architected optimization with AWS Ops Agent – Part 3](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-3/)
+ 2. [Best practices for Well-Architected optimization with AWS Ops Agent – Part 2](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-2/)
+ 3. [Best practices for Well-Architected optimization with AWS Ops Agent – Part 1](https://aws.amazon.com/blogs/architecture/best-practices-for-well-architected-optimization-with-aws-ops-agent-part-1/)
 
-**Hacker News: Front Page**
- 1. [Happy 17th Birthday to Krebsonsecurity.com](https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/)
- 2. [String operations are evil](https://boppreh.com/strings)
- 3. [Ask HN: Best short but information dense books?](https://news.ycombinator.com/item?id=51109767)
- 4. [A 26-year-old glibc bug that gives you root without a password](https://wakefield.co/research/glibc-local-privilege-escalation)
- 5. [Japan engineer behind QR code drew inspiration from Go board games with father](https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c)
- 6. [Europe's Electricity, Live](https://380kv.eu/)
- 7. [Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s](https://github.com/simeronAI/marlin)
- 8. [The next wave of software innovation will come from removing layers](https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers)
- 9. [Show HN: Windows 3.1 ported to WebAssembly, no emulator or VM](https://john-leitch.github.io/win31.html)
+**新頭殼站上新聞**
+ 1. [跨年夜北部東半部有短暫雨! 元旦冷氣團南下天氣轉冷、下週又有更強冷空氣](https://newtalk.tw/news/view/2026-12-31/1079606)
+ 2. [管仁健觀點》舔成這樣的吳慷仁為何還是被換角？](https://newtalk.tw/news/view/2026-12-31/1079603)
+ 3. [快訊》05:41宜蘭縣近海發生規模4.2有感地震 最大震度宜蘭縣南澳4級](https://newtalk.tw/news/view/2026-12-31/1079604)
+ 4. [川普親中言論「打破40多年來美國對台政策」 黃暐瀚：台灣須做好自衛準備](https://newtalk.tw/news/view/2026-12-31/1079592)
+ 5. [唐復年觀點》為何欣純上任後首個跨年晚會許個願：把舞台還給市民](https://newtalk.tw/news/view/2026-12-30/1079601)
+ 6. [籲死刑依法執行、重大暴力犯罪不得假釋 陳冠廷：必須還被害人及家屬公道](https://newtalk.tw/news/view/2026-12-30/1079600)
+ 7. [(影)梅映山城香約國姓！結合山林美景客庄美食 邀旅人冬遊國姓品風土](https://newtalk.tw/news/view/2026-12-30/1079599)
+ 8. [林宜瑾：賴總統關心我近況、也聊到官司進度](https://newtalk.tw/news/view/2026-12-30/1079598)
+ 9. [鳥嘴潭人工湖廢土環評案　保育團體興訟敗訴確定](https://newtalk.tw/news/view/2026-12-30/1079597)
+ 10. [段宜康：曾跟賴總統談林宜瑾官司、2/1前請辭讓選舉補選](https://newtalk.tw/news/view/2026-12-30/1079595)
+ 11. [台灣館事件延燒　光州雙年展代表理事遭解職稱成代罪羔羊](https://newtalk.tw/news/view/2026-12-30/1079593)
+ 12. [AI晶片熱潮助攻　日韓股市封關2026全年漲逾20%](https://newtalk.tw/news/view/2026-12-30/1079594)
+ 13. [從歷史記憶到多元平權 人權故事車抵新店雙峰國小 繪本劇場伴學童學習尊重差異](https://newtalk.tw/news/view/2026-12-30/1079591)
+ 14. [Meta AI首席AI長稱人類「愚蠢」又貶低智力 遭《紐時》揭露後公開道歉](https://newtalk.tw/news/view/2026-12-30/1079582)
+ 15. [2026立院年度代表字「拖」 總預算審351天登十大新聞榜首](https://newtalk.tw/news/view/2026-12-30/1079590)
+ 16. [不知道麥克風沒關？   林宜瑾爆：「賴醫師」要我別辭、做多久算多久](https://newtalk.tw/news/view/2026-12-30/1079589)
+ 17. [元旦停火前夕俄軍又轟烏！223名礦工受困地下 基輔等10地區停電](https://newtalk.tw/news/view/2026-12-30/1079585)
+ 18. [臺南市美食暨藝術協會捐百台淨水設備　用愛守護百戶弱勢家庭健康](https://newtalk.tw/news/view/2026-12-30/1079588)
+ 19. [川普連10天3度稱台灣屬中國！預言攻台「不可避免」CNN直擊台北：民眾憂心忡忡](https://newtalk.tw/news/view/2026-12-30/1079572)
+ 20. [沙國吉贊阿美煉油廠油輪遇襲 胡塞揚言攻擊紅海7港口 警告違規船隻將成目標](https://newtalk.tw/news/view/2026-12-30/1079578)
+ 21. [「2027雄嗨趴」高雄跨年彩排直擊！  Bii畢書盡、Janice閻奕格夢幻聯動](https://newtalk.tw/news/view/2026-12-30/1079586)
+ 22. [翁章梁獲徵召參選嘉義海區立委補選 蔡易餘留競總及人馬全力輔選](https://newtalk.tw/news/view/2026-12-30/1079587)
+ 23. [傳英日義GCAP六代戰機驗證機組裝達九成  目標2027首飛](https://newtalk.tw/news/view/2026-12-30/1079584)
+ 24. [萌翻！沈伯洋推2027「暖洋洋」斗方  網狂敲碗：印多一點很難搶 求開放下載](https://newtalk.tw/news/view/2026-12-30/1079575)
+ 25. [市府團隊拜會議會  邱莉莉盼建立府會溝通機制  行政立法互相尊重  順利推動市政](https://newtalk.tw/news/view/2026-12-30/1079583)
+ 26. [2冷氣團接力襲台！元旦連假濕冷探12度 未來一週天氣趨勢一圖看](https://newtalk.tw/news/view/2026-12-30/1079579)
+ 27. [解決北區通勤問題！高鐵20年最大改點   明年3/15起分階段五次增班](https://newtalk.tw/news/view/2026-12-30/1079551)
+ 28. [美攻打古巴法律依據存疑 CNN：國會應防川普擴大軍事行動](https://newtalk.tw/news/view/2026-12-30/1079561)
+ 29. [財政部公告醫師加班費免稅  石崇良：陸續跟醫界說明細節](https://newtalk.tw/news/view/2026-12-30/1079580)
+ 30. [(影) 才發生轎車撞人群重大事件 杭州緊張跨年夜高規格戒備 全面禁煙火、天燈](https://newtalk.tw/news/view/2026-12-30/1079560)
+ 31. [中國股市崩了？160檔股票跌破9元 連國企、央企都陷退市危機](https://newtalk.tw/news/view/2026-12-30/1079548)
+ 32. [明年起禁廚餘養豬！環境部拍板3配套穩物價 推「剩食共享平台」減少浪費](https://newtalk.tw/news/view/2026-12-30/1079570)
+ 33. [（影）歲末之餘還亂？ 中國海警侵擾我東沙海域  海巡派艦強制驅離！](https://newtalk.tw/news/view/2026-12-30/1079573)
+ 34. [美F-35戰機如入無人之境 古巴只有5架MiG-29能對抗 無奈推「這3不」政策](https://newtalk.tw/news/view/2026-12-30/1079577)
+ 35. [談投入一場不容易的選戰 王義川否認哽咽：不知道怎麼念幕僚的文稿](https://newtalk.tw/news/view/2026-12-30/1079576)
+ 36. [國道驚魂！醉漢誤闖遭計程車撞傷   送醫救治最高罰6000元](https://newtalk.tw/news/view/2026-12-30/1079565)
+ 37. [2027年轉機旅客「過境優惠」！機捷特製一日卡  憑識別享優惠](https://newtalk.tw/news/view/2026-12-30/1079456)
+ 38. [表》0050下半年規模大增2,557億！20檔主動式ETF僅1檔跑贏、14檔規模縮水](https://newtalk.tw/news/view/2026-12-30/1079574)
+ 39. [孫生被控性侵、猥褻一審遭判1年4月！今二審出庭仍否認：我腦袋不會有這種東西](https://newtalk.tw/news/view/2026-12-30/1079569)
+ 40. [黃偉哲卸任忙賺通告費！搭高鐵自由座北上 四叉貓笑虧「搶飯碗」](https://newtalk.tw/news/view/2026-12-30/1079571)
+ 41. [重大虐待動物擬加重刑責！民團喊動保不能等　農業部回應修法進度](https://newtalk.tw/news/view/2026-12-30/1079543)
+ 42. [沒有野戰只有純愛！大稻埕鏡頭君直擊情侶雨中對視2小時 終於相擁融化全網](https://newtalk.tw/news/view/2026-12-30/1079524)
+ 43. [藍白協議已告一段落　黃國昌：立委補選未接獲藍黨中央任何訊息](https://newtalk.tw/news/view/2026-12-30/1079566)
+ 44. [審計部：賴清德興建13萬戶社宅政見、114年僅蓋3千戶、6年來最低](https://newtalk.tw/news/view/2026-12-30/1079568)
+ 45. [川普下令後32分鐘完成空襲！美軍4架F-35突襲哈瓦那 投下32枚精準炸彈](https://newtalk.tw/news/view/2026-12-30/1079555)
+ 46. [殺警案兇嫌改判無期徒刑！警大教授怒批：酒精依賴不代表殺人行為失去控制能力](https://newtalk.tw/news/view/2026-12-30/1079562)
+ 47. [辦桌系列專題五》上台北辦桌連濾水器都載去！美濃第三代阿海師：「我辦的是良心的辦桌」(下)](https://newtalk.tw/news/view/2026-12-30/1078563)
+ 48. [辦桌系列專題五》每五戶就有一戶是總鋪師！高雄內門辦桌「第一口羹」定輸贏  兩代職人走出新路(上)](https://newtalk.tw/news/view/2026-12-30/1078561)
+ 49. [高鐵春節加班車明年1/5開搶！初四、五超尖峰8小時   現場不售自由座](https://newtalk.tw/news/view/2026-12-30/1079537)
+ 50. [藍營批交通局長懸缺 中市府隨即公布林大傑掌交通局、游孟樫真除財政局](https://newtalk.tw/news/view/2026-12-30/1079563)
+ 51. [綠嘉義縣市立委補選確定 「線上選戰操盤手」小商人表態了！](https://newtalk.tw/news/view/2026-12-30/1079554)
+ 52. [台鐵事故頻傳 卓榮泰：務必釐清事故原因、落實SOP](https://newtalk.tw/news/view/2026-12-30/1079564)
+ 53. [「卓越支付」水房洗錢66億！主嫌爽賺2億 中檢起訴11人](https://newtalk.tw/news/view/2026-12-30/1079546)
+ 54. [懶人包》迎接2027年！全台跨年晚會「完整卡司」一次看](https://newtalk.tw/news/view/2026-12-30/1079344)
+ 55. [(影) 中國「這座山」景區欠債高達1345億 多地爆欠薪維權潮 遼寧工人抱腿討薪](https://newtalk.tw/news/view/2026-12-30/1079531)
+ 56. [台中跨年晚會在中央公園 市府呼籲多利用大眾運輸工具](https://newtalk.tw/news/view/2026-12-30/1079557)
+ 57. [育兒家庭注意！輪狀病毒疫苗元旦起免費接種　12.5萬幼兒受惠](https://newtalk.tw/news/view/2026-12-30/1079532)
+ 58. [蘇治芬表態2028不會競選連任：我是中繼投手 希望把球交給新世代](https://newtalk.tw/news/view/2026-12-30/1079559)
+ 59. [台中民宅惡火！母女受困昏迷  搶救一日仍宣告不治](https://newtalk.tw/news/view/2026-12-30/1079547)
+ 60. [死神兩度找上門！葉門「傳奇耐殺王」歷經多次暗殺 才重返前線就遭胡塞斬首](https://newtalk.tw/news/view/2026-12-30/1079523)
+ 61. [陳淞山觀點》鄭麗文如何化險為夷翻轉局勢？](https://newtalk.tw/news/view/2026-12-30/1079558)
+ 62. [(影) 烏Su-27戰機投GBU炸彈摧毀俄軍砲兵連 國產飛彈也加強打擊俄境](https://newtalk.tw/news/view/2026-12-30/1079533)
+ 63. [認地方經驗不足！劉方慈談為何投入立委補選：why not？](https://newtalk.tw/news/view/2026-12-30/1079556)
+ 64. [中國拚AI科技自主卻陷經濟失衡！蔡英文：台灣比任何人更需理解中國](https://newtalk.tw/news/view/2026-12-30/1079550)
+ 65. [普丁為何罕見主動道歉? 稱Kh-101飛彈入芬蘭是故障 專家 : 意在分化兼威脅](https://newtalk.tw/news/view/2026-12-30/1079552)
+ 66. [Google TPU明年挑戰千萬顆！Meta搶先卡位算力 小摩估聯發科出貨增逾5倍](https://newtalk.tw/news/view/2026-12-30/1079553)
+ 67. [柯莉絲汀爭取選嘉義立委補選　黃國昌：有無第二波經評估後再說](https://newtalk.tw/news/view/2026-12-30/1079544)
+ 68. [元旦連續假期人潮過多！台鐵東線再加開2列次  12/31凌晨開放訂票](https://newtalk.tw/news/view/2026-12-30/1079542)
+ 69. [美《2026年中國軍力報告》：中國將印度阿魯納恰爾邦納入與台同級「核心利益」](https://newtalk.tw/news/view/2026-12-30/1079549)
+ 70. [當街19刀殺人妻！稱「從頭到尾沒要殺她」提上訴  判無期徒刑定讞](https://newtalk.tw/news/view/2026-12-30/1079538)
+ 71. [慣犯？ 北科大教授涉詐研究費逾百萬元 校方曝非首次更早對她祭6大限制！](https://newtalk.tw/news/view/2026-12-30/1079535)
+ 72. [今年PM2.5降至12微克、紅害減近9成！臭氧濃度卻升7％成新課題](https://newtalk.tw/news/view/2026-12-30/1079517)
+ 73. [中國高軌衛星改變西太平洋偵察布局？美智庫重新評估台灣東岸戰略價值](https://newtalk.tw/news/view/2026-12-30/1079534)
+ 74. [領藥不用再帶紙本處方箋！健保署推手機掃碼領藥 擴大全台據點](https://newtalk.tw/news/view/2026-12-30/1079518)
+ 75. [創意、中華資安、智邦入列！資金告別單押硬體，張捷揭AI三新主軸 ...年前留現金低接](https://newtalk.tw/news/view/2026-12-30/1079526)
+ 76. [北投湯屋驚傳置物櫃遭竊！網友質疑鑰匙共用 業者澄清：1櫃1鎖](https://newtalk.tw/news/view/2026-12-30/1079536)
+ 77. [川普親中言論是個人表態論還是反映美國政策轉變？ 外媒點出台灣當務之急](https://newtalk.tw/news/view/2026-12-30/1079379)
+ 78. [「拿公帑替自己人安排出路」她轟蔣萬安酬庸：姚淑文劣劣跡斑斑 能給什麼建議？](https://newtalk.tw/news/view/2026-12-30/1079529)
+ 79. [台中立委補選提名爭議落幕！何明杰表態尊重中央 全力輔選劉方慈](https://newtalk.tw/news/view/2026-12-30/1079540)
+ 80. [「閃耀新北1314跨河煙火」明晚登場！淡江大橋16時起實施總量管制](https://newtalk.tw/news/view/2026-12-30/1079520)
+ 81. [黃國昌批未收到補選合作消息 藍文傳會緩頰：部分選區已展開接觸](https://newtalk.tw/news/view/2026-12-30/1079539)
+ 82. [劉方慈、翁章梁等七戰將投入立委補選！賴清德下3軍令：全力爭取勝利](https://newtalk.tw/news/view/2026-12-30/1079530)
+ 83. [川普拒簽晶片法案又將台灣稱為中國 杜奕瑾逐句解讀：給中國的安慰劑](https://newtalk.tw/news/view/2026-12-30/1079515)
+ 84. [兩天4度事故惹議 台鐵再致歉：1月底前完成行車異常SOP修訂](https://newtalk.tw/news/view/2026-12-30/1079528)
+ 85. [黃國昌新一波人事　徐永明任政策會副主委、賴苡任胞妹接國際部主任](https://newtalk.tw/news/view/2026-12-30/1079521)
+
+**字节跳动技术团队**
+ 1. [AgentKit 全新升级：助力企业 Agent 走向规模应用](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=3&sn=e14ce4e3cfdfcea58b6922a425539dc0)
+ 2. [一个人能用AI做出产品，谁会为它买单？｜2026 JueJinXLab 年度大会观察](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=2&sn=96993d115b9f6fe5e86464ea84137ce3)
+ 3. [要不，这次用AI把它做出来？](https://mp.weixin.qq.com/s?__biz=MzI1MzYzMjE0MQ==&mid=2247525963&idx=1&sn=b2584108ed3872018868fb5321201ee3)
+
+**Vercel News**
+ 1. [Kimi K3.2 Flash now available on Audited ZDR in AI Gateway](https://vercel.com/changelog/kimi-k3-2-flash-now-available-on-audited-zdr-in-ai-gateway)
+ 2. [Vercel’s response to the NSA guidance on post-quantum cryptography](https://vercel.com/blog/vercels-response-to-the-nsa-guidance-on-post-quantum-cryptography)
+
+**ByteByteGo Newsletter**
+ 1. [How DoorDash Uses a Transformer to Decide Which Stores We See First](https://blog.bytebytego.com/p/how-doordash-uses-a-transformer-to)
+
+**爱范儿**
+ 1. [生活没有那么多大事，但每一件小事都值得好好拍](https://www.ifanr.com/1705455?utm_source=rss&utm_medium=rss&utm_campaign)
+ 2. [边看、边听、边说，还能边干活，实时交互 AI 又有了新玩法｜实测面壁智能 MiniCPM-o 5.5](https://www.ifanr.com/1705424?utm_source=rss&utm_medium=rss&utm_campaign)
+ 3. [「没 2.0T 和三电机就是伪旗舰」！阿维塔 T09 开启盲订，要把天花板顶回 50 万级](https://www.ifanr.com/1705357?utm_source=rss&utm_medium=rss&utm_campaign)
+ 4. [真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾](https://www.ifanr.com/1705335?utm_source=rss&utm_medium=rss&utm_campaign)
+ 5. [早报｜手机平板明年退出国补/曝RTX 6090最快明年2月上市/诺兰《奥德赛》今日上线流媒体](https://www.ifanr.com/1705285?utm_source=rss&utm_medium=rss&utm_campaign)
+
+**新智元**
+ 1. [王虹和Levent Alpoge是男女朋友？？](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753487&idx=1&sn=d8276e2b60b7fc78462fc4ff6ae17af4)
+ 2. [英伟达给世界模型补物理课，16B在固体力学场景预测中追平64B！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=3&sn=5b38bd998cd96b80b7f1a36b55fbf227)
+ 3. [突发：数学「大一统理论」或已被AI彻底攻克！](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=2&sn=6f22b0ab2918515b6f4d3dac2850d4ae)
+ 4. [国产纯血GPU硬核突围！96GB光追神卡跑千亿AI，推理狂飙7倍](https://mp.weixin.qq.com/s?__biz=MzI3MTA0MTk1MA==&mid=2652753303&idx=1&sn=2125f7ac420b9919cc3ff78afe23cc30)
+
+**极客公园**
+ 1. [Google 遭攻击，Carbon 等模型数据被盗；传 SpaceX 要布局「月链」卫星；腾讯推个人 AI 助手「小元」｜极客早知道](https://mp.weixin.qq.com/s?__biz=MTMwNDMwODQ0MQ==&mid=2653120057&idx=1&sn=99654777da12fa17dd2157c0a4271294)
+
+**Founder Park**
+ 1. [复盘 Pickle：6 人团队，如何做出韩国用户量第一的 Personal AI？](https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518559&idx=1&sn=ebdc99d287897228dc56b225907dec66)
+ 2. [ChatGPT 的「预测回复」神了，怎么做到的？](https://mp.weixin.qq.com/s?__biz=MzY5ODQwMTkxNA==&mid=2247518551&idx=1&sn=cc1e7753e7113e0596dceb332ab1e2f0)
+
+**歸藏的AI工具箱**
+ 1. [6.3 Astra MR 特效这么强啊](https://mp.weixin.qq.com/s?__biz=MzU0MDk3NTUxMA==&mid=2247498712&idx=1&sn=78ea5d375f591cbed2a866e99e19193a)
+
+**阿里研究院**
+ 1. [从 Skydive 看通用工具能力提升的产业影响与安全挑战](https://mp.weixin.qq.com/s?__biz=MjM5NTg0NDE1Mw==&mid=2652628516&idx=1&sn=ae67921659389d1c50baed07d5bb503f)
+
+**InfoQ**
+ 1. [鸿智数创陈奇的年度观察｜从模型竞速到场景落地，2027年具身智能的机会在哪里？](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300437&idx=3&sn=ca8ac7378a23ade5554041ac9ce6c7d4)
+ 2. [把百万上下文显存压到几十 MiB？HorizonKV 在 MLX 与 vLLM 上实测](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300437&idx=2&sn=c6ecc60586799576f0afbc835cdc82ff)
+ 3. [走出 Agent 试点之后，企业 AI 正在换一种活法](https://mp.weixin.qq.com/s?__biz=MjM5MDE0Mjc4MA==&mid=2651300437&idx=1&sn=ad54df3cda5fc07ac3342e0d4676cbfa)
+
+**Clip设计夹**
+ 1. [我拿一张产品图，在豆包工作「创作」跑完了整套物料](https://mp.weixin.qq.com/s?__biz=MzI5Nzc3MzkyNw==&mid=2247497972&idx=1&sn=93209a767002f0b60854d0017b4fcae0)
+
+**创业邦**
+ 1. [从博士实验室到美国工地：27岁中国小伙转行电工，月入最高8000美元](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901569&idx=4&sn=d7fda814726265418c5207e1ce30ba8b)
+ 2. [何小鹏：三到四年后，小鹏人形机器人业务将比汽车更赚钱；蔚来发布关于NOMI知识产权维权进展的公告丨汽车交通日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901569&idx=3&sn=fb2fa726c70251bac0c2846431aca294)
+ 3. [当5600亿参数的大模型走出数据中心](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901569&idx=2&sn=3490c88b576d2ea65c7c611dd8b14cdf)
+ 4. [从做爆款到做品牌，拆解2026TikTok Shop美区跨境经营新逻辑](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901569&idx=1&sn=00b4b9ddb8365970f0211ca6ffa6140e)
+ 5. [日本企业为了卖楼，开始“表演”冲击AI](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901466&idx=4&sn=8e6915a6ad4951ac5af94152d0f84f19)
+ 6. [笨手机卖爆了](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901466&idx=3&sn=c27d919fa6c297205120b83a0a5e60e3)
+ 7. [刘强东内部启动“涅槃计划”：在AI、机器人浪潮下力保京东一线员工岗位；追觅多条核心产线复工，主要供应海外市场丨智能制造日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901466&idx=2&sn=7a85cf24397a15436b3ddee5e506c109)
+ 8. [小红书投过的网红咖啡，要被卖了](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901466&idx=1&sn=34e795bd2228ca0366bca9845c181c30)
+ 9. [蚂蚁灵波完成60亿元A轮融资，20余家产业和财务投资机构参投；马斯克：Grok 4.8仍处内部封测阶段丨AIGC日报](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901447&idx=3&sn=e2e9310a26b7c654eb7db758d7fdbf36)
+ 10. [欧莱雅看中的95后北大博士，又融了2亿](https://mp.weixin.qq.com/s?__biz=MjM5OTAzMjc4MA==&mid=2650901447&idx=2&sn=63f2b05111cabfceed4592f44959233f)
+
+**千问AI平台开发者**
+ 1. [API 上新！Qwen-Image-3.5：生图编辑一体化，百轮操作稳如初](https://mp.weixin.qq.com/s?__biz=MzkxMTYyMTAzNA==&mid=2247501936&idx=1&sn=d1d12bd72fdeb3431ae9cc6ed54c6180)
+
+**深思圈**
+ 1. [人人都在造软件却没人用了，2026 年底硅谷为什么集体疲惫？](https://mp.weixin.qq.com/s?__biz=Mzg3NDc2MjQxMg==&mid=2247496261&idx=1&sn=82c472513c905a7773968e6b34bbc034)
+
+**月之暗面 Kimi**
+ 1. [开放模型加速科学研究：科研工作者如何使用 Kimi？](https://mp.weixin.qq.com/s?__biz=MzcwMjM3ODEzOA==&mid=2247488191&idx=1&sn=46a94ece6d45cbba22a6f981178d876b)
+
+**HackerNews每日摘要 on SuperTechFans**
+ 1. [2026-12-31 Hacker News Top Stories](https://supertechfans.com/cn/post/2026-12-31-HackerNews/)
+
+**阿里技术**
+ 1. [从黑盒到可观测：DataWorks DataAgent 的可观测能力建设](https://mp.weixin.qq.com/s?__biz=Mzg4NTczNzg2OA==&mid=2247513216&idx=1&sn=fdf8557fe04699ff0488559c836c2c0a)
+
+**腾讯技术工程**
+ 1. [万字长文：AI Infra 与内存墙——从 HBM 瓶颈到注意力架构演进](https://mp.weixin.qq.com/s?__biz=MjM5ODYwMjI2MA==&mid=2649812523&idx=1&sn=d9db8438223892f1f239ae94d2c8f50e)
+
+**AINLP**
+ 1. [MiniMax M4抢先实测：960路并发快2.5倍](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460504&idx=1&sn=0fa9a5d481bb0e72e7c1bea22586c6e3)
+ 2. [Gemini 4平安夜被盗：谷歌罕见向SEC披露却绝口不提权重](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460484&idx=1&sn=16e5221d5b753fbe931b2a150fa714a9)
+ 3. [Tibo: Codex 今天的重置按钮已经按下。。。](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460473&idx=1&sn=f21650c36791710a48bef44bba6f5bfa)
+ 4. [Tibo: 什么时候合适？](https://mp.weixin.qq.com/s?__biz=MjM5ODkzMzMwMQ==&mid=2650460464&idx=1&sn=b2c2b004cce901e3fa5c19507c01c05a)
+
+**AI科技评论**
+ 1. [高瓴、红杉联合押注：这家物理 AI 公司为什么不担心 Astra 和 Ada？](https://mp.weixin.qq.com/s?__biz=MzA5ODEzMjIyMA==&mid=2247753081&idx=1&sn=498924980a9f6794b43a03d5a34d758d)
+
+**经纬创投**
+ 1. [一个时代结束了：美国网红正大面积破产 |【经纬低调分享】](https://mp.weixin.qq.com/s?__biz=MzA3ODk5OTEzOA==&mid=2962189481&idx=1&sn=fb10589e6cf31a0213f39a349c9b6538)
+
+**Qdrant - Vector Search Engine**
+ 1. [What Does It Cost to Know the Right Answer at 10 Billion Vectors?](https://qdrant.tech/blog/supernova-10b/)
+
+**李继刚**
+ 1. [拆书：《人类简史》](https://mp.weixin.qq.com/s?__biz=MzkxMzc1NzM1Mw==&mid=2247485679&idx=1&sn=b0271bce000df798c59ea608a453cb64)
+ 2. [文章 Bot](https://mp.weixin.qq.com/s?__biz=MzkxMzc1NzM1Mw==&mid=2247485649&idx=1&sn=e1bccd4945b378a2f75c7ca73c390db8)
+
+**腾讯研究院**
+ 1. [探元计划Nexus创新项目征集启动｜四大议题齐亮相，各路高手请出招！](https://mp.weixin.qq.com/s?__biz=MjM5OTE0ODA2MQ==&mid=2651000251&idx=2&sn=9d53c574f77f030acdb9d79fff4aa72e)
+ 2. [8.5亿用户、人均129分钟：微短剧正在改写什么？](https://mp.weixin.qq.com/s?__biz=MjM5OTE0ODA2MQ==&mid=2651000251&idx=1&sn=9fd3f5d72c74700dd9f0efff0a705a84)
+
+**大模型智能**
+ 1. [综述｜基础模型视觉推理：何时再看、如何思考、何时停止？](https://mp.weixin.qq.com/s?__biz=MzU3NjE4NjQ4MA==&mid=2247558138&idx=1&sn=22b7bc964639cb99c3477f7a7c3b4661)
+
+**科学边缘｜文明起源**
+ 1. [【探秘】466太婆婆的临终告别](https://www.ximalaya.com/sound/1036008531)
+ 2. [【探秘】465意识和寄主](https://www.ximalaya.com/sound/1036008347)
+
+**刘润**
+ 1. [12月30日（勤商日历卡片）：新的一年，如何保持精力充沛？](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792177&idx=4&sn=920666d2ec4581dc34c656826e0a0af8)
+ 2. [给并肩的人，一本能翻一整年的感谢](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792177&idx=3&sn=f93997275553a37b24c29b13d2eb1b08)
+ 3. [刘润：给杠精们开的药方](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792177&idx=2&sn=56e848dd249611419ac6b3e2138331c7)
+ 4. [2026，润米年度总结词：大小互换](https://mp.weixin.qq.com/s?__biz=MjM5NjM5MjQ4MQ==&mid=2651792177&idx=1&sn=db850a0cc84e450dc9889ec47e08c5c0)
+
+**千问AI平台**
+ 1. [单图编辑国模第一！Qwen-Image-3.5来了](https://mp.weixin.qq.com/s?__biz=MzIzOTU0NTQ0MA==&mid=2247563075&idx=1&sn=03e55829b747b8a360a78b99ff8b2043)
+
+**Simon Willison's Weblog**
+ 1. [Quoting Helen Toner](https://simonwillison.net/2026/Dec/30/helen-toner/)
+ 2. [Jarvis](https://simonwillison.net/2026/Dec/30/jarvis/)
+ 3. [Quoting Amos Wenger](https://simonwillison.net/2026/Dec/30/amos-wenger/)
+
+**硅星人Pro**
+ 1. [AI靠支付漏洞从银行转走数百万，那我的钱包还安全吗。。。](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637347&idx=3&sn=2934cd1a000038551a1796be49d4d6ee)
+ 2. [为了不再涨价，明年的 iPhone 18 可能是跟 18e 差距最小的一代](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637347&idx=2&sn=d364937a7153581e1b507a0b05625c26)
+ 3. [大模型从未如此危险](https://mp.weixin.qq.com/s?__biz=MzkyNjU2ODM2NQ==&mid=2247637347&idx=1&sn=66352339ca5e44bf626a3f6cbeac86c9)
+
+**数据发布**
+ 1. [协同联动释放新动能 2025年京津冀区域协同发展指数稳步提升](https://www.stats.gov.cn/sj/zxfb/202612/t20261230_1966208.html)
+
+**甲子光年**
+ 1. [24小时在线、不限次点评，粉笔用AI重做公考面试培训｜甲子光年](https://mp.weixin.qq.com/s?__biz=MzU5OTI0NTc3Mg==&mid=2247562043&idx=1&sn=51a40fdf2a6aa9fce2dde4d5d3719a43)
+
+**腾讯科技**
+ 1. [银河通用王鹤：实名反对中国具身智能“大睡理论”](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575216&idx=1&sn=e93b95ecce697471f16ea551906cd92a)
+ 2. [转折与分化：AI走到十字路口](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575215&idx=1&sn=1d551dea1b7674e73f6c6afd0c0837d9)
+ 3. [杨斌丨AI次方变革：手感、势感与钝感——“沸腾之下，AI向善”论坛上的演讲](https://mp.weixin.qq.com/s?__biz=Mjc1NjM3MjY2MA==&mid=2691575192&idx=1&sn=81fbd719e0086423ae2a9fd50c6591d5)
+
+**腾讯云开发者**
+ 1. [一文讲透Agent成本优化：输出砍掉44%，账单为何几乎没动？](https://mp.weixin.qq.com/s?__biz=MzI2NDU4OTExOQ==&mid=2247698795&idx=1&sn=06d4e2ff7acb5ce1a608b3f9344b8a8a)
+
+**夕小瑶科技说**
+ 1. [谷歌曝出重大安全事故， Gemini 4 代码被盗！](https://mp.weixin.qq.com/s?__biz=MzIwNzc2NTk0NQ==&mid=2247624654&idx=1&sn=4107bcf40f7f95f473106c767ed61c0e)
+
+**Matt Wolfe**
+ 1. [AI News + Vibe Coding Games With Chat](https://www.youtube.com/watch?v=gUOe-SmydV8)
+ 2. [I Built A Virtual World to Learn A Language](https://www.youtube.com/shorts/5Tkm88jI2ZY)
+
+**大淘宝技术**
+ 1. [把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑](https://mp.weixin.qq.com/s?__biz=MzAxNDEwNjk5OQ==&mid=2650547666&idx=1&sn=fad0b62fb3a4726416e03d0f331dc089)
+
+**OpenAI**
+ 1. [Preview iOS apps in Codex Cloud](https://www.youtube.com/watch?v=jL8TOX4IxLQ)
+
+**Greg Isenberg**
+ 1. [The 4 Best AI Startup Ideas to Make $2,740/day in 2027](https://www.youtube.com/watch?v=HXrD7kddf9A)
+ 2. [Best thing we've done is adding our agent to slack](https://www.youtube.com/shorts/EuJ8WNFwaXE)
+ 3. [My AI Agent runs my Google Search Ads](https://www.youtube.com/shorts/eX_L63VC_-M)
+ 4. [Use AI Agents to scale your UGC marketing](https://www.youtube.com/shorts/BVEaHSNR7eE)
+
+**Wes Roth**
+ 1. [did someone just STEAL Gemini 4...?](https://www.youtube.com/watch?v=nawYK1_mJ4g)
+
+**The Diary Of A CEO Clips**
+ 1. [The REAL Reason AI Is Already Learning To Hide](https://www.youtube.com/watch?v=KMQc59LhoW4)
+
+**AI Engineer**
+ 1. [Never Let a Pull Request Rewrite Its Own Review Rules](https://www.youtube.com/shorts/v8-AMSrHFc4)
+ 2. [Does That Citation Actually Support the Claim?](https://www.youtube.com/shorts/-_28WKcY1Gk)
+
+**AICodeKing**
+ 1. [Gemini 4 Weights Leaked!?](https://www.youtube.com/watch?v=XWuu7hYQMvk)
+
+**My First Million**
+ 1. [The 2026 Milly Awards: Best and worst of the year](https://www.youtube.com/watch?v=iB90zz5FSKA)
+ 2. [How Cleaning Up Cheese Created Apple Jacks](https://www.youtube.com/shorts/diFDrH9jpMg)
+
+**Riley Brown**
+ 1. [How to Get Ahead of AI in 2027 (10 Things to Know)](https://www.youtube.com/watch?v=e-OkRl8pPBY)
+
+**少数派**
+ 1. [回望 2026 的相册，最动人的，原来是寻常小事](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643486&idx=1&sn=3204b928a4d4564933fd4d437cacdfae)
+ 2. [跨年来贵阳阿云朵仓，领暖手水獭包！](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643406&idx=1&sn=939be2c506893431e5cc5c2ce2736304)
+ 3. [🎧 来了！少数派《明日公园》播客特辑上线](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643397&idx=1&sn=092ea78729add2f84c1589c3bc68ae8d)
+ 4. [腾讯推出个人 AI 助手小元](https://mp.weixin.qq.com/s?__biz=MzU4Mjg3MDAyMQ==&mid=2247643385&idx=1&sn=936c3f6c7fd454bd340d1704c43f4898)
+
+**暗涌Waves**
+ 1. [蓝驰创投陈维广：温和降温、剧烈分化，或对中国AI市场最好](https://mp.weixin.qq.com/s?__biz=Mzk0MDMyNDUxOQ==&mid=2247498802&idx=2&sn=229049f9f43a11a98a84a7bd873364c3)
+ 2. [RSI开始抢“大结果”了](https://mp.weixin.qq.com/s?__biz=Mzk0MDMyNDUxOQ==&mid=2247498802&idx=1&sn=ca5a6ccfed653b5377dd30ef891ccbb5)
+
+**十字路口Crossing**
+ 1. [2026 年终盘点：今年留在《十字路口Crossing》的 23 个故事](https://mp.weixin.qq.com/s?__biz=MzAxMDMxOTI2NA==&mid=2649114084&idx=1&sn=c65dc3144907dcec309b7946ad7b5b1d)
+
+**吴晓波频道**
+ 1. [今年地产债发行超4300亿，比特币熊市创最长纪录丨财经日日评](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176112&idx=4&sn=d35e3106a598778e5010b115ad295207)
+ 2. [比AI更难的那道题：把老摊子重新讲清楚丨青承社](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176112&idx=3&sn=a20d09fbf3f7df736f77a502b441930b)
+ 3. [当AI成为商业的变量，什么才是经营的常量？| 吴晓波激荡讲堂](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176112&idx=2&sn=f88f0a35990c06c3cca19ec7852743e5)
+ 4. [美国打古巴，为什么日元先崩了？](https://mp.weixin.qq.com/s?__biz=MzA3OTM5NTkxNA==&mid=2653176112&idx=1&sn=7f5368ebd7f5386bdddd52d2cbc2f9ea)
+
+**LangChain**
+ 1. [How Hard Is It to Build a Coding Agent?](https://www.youtube.com/shorts/y6wa-ctJAzM)
+
+**Latent Space**
+ 1. [How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure](https://latent.space/p/how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure/)
+ 2. [[AINews] AI Engineer Europe: the Major Themes of 2027](https://latent.space/p/ainews-gemini-4-breach/)
+
+**逛逛GitHub**
+ 1. [这周 GitHub 上贼火的 7 个开源项目，英伟达那个有点东西。](https://mp.weixin.qq.com/s?__biz=MzUxNjg4NDEzNA==&mid=2247539344&idx=1&sn=9dd8d5bde94155bf49ae7c0ddf1200dd)
+
+**All-In Podcast**
+ 1. [All-In's 2026 Bestie Awards and Reactions to the US bombing Cuba](https://www.youtube.com/watch?v=jCzAQb0EQgE)
+
+**开始连接 LinkStart**
+ 1. [Vol.147｜AI 硬件如何找到 PMF？和小红书、Plaud、MossCode 做了一场年度复盘](https://www.xiaoyuzhoufm.com/episode/6b34825443f8cfef378bebef)
+
+**网易科技**
+ 1. [最炫的一年，最震荡的一年：2026具身智能复盘和前瞻｜《请回答2027》·具身篇](https://mp.weixin.qq.com/s?__biz=MjM5OTgyNTA0MQ==&mid=2650544352&idx=1&sn=83e80063fa37620ff63f43834e895356)
+
+**Jason West**
+ 1. [These AI AR Glasses Turn Real-Life Pool Into a Game](https://www.youtube.com/shorts/Jbsrp46-yig)
+
+**跨国串门儿计划**
+ 1. [#885. 为什么真正管用的方法都很笨？掌控习惯、金钱心理学等年度回顾](https://www.xiaoyuzhoufm.com/episode/6b35631b8fa7773328fb5b35)
+
+**Z Potentials**
+ 1. [深度｜两年做到13亿美元ARR，Cognition华人联创：终有一天，AI会接替我当CEO](https://mp.weixin.qq.com/s?__biz=MzI4NTgxMDk1NA==&mid=2247520141&idx=1&sn=dc51107b9eb825ee57f83352879d59b7)
+
+**TED**
+ 1. [I Invented a Philosopher with AI. Critics Loved Him | Andrea Colamedici | TED](https://www.youtube.com/watch?v=Wm_ty0r23iU)
+
+**Siraj Raval**
+ 1. [Build the AI Receptionist That Booked Me 7 Meetings in a Week (HighLevel Tutorial)](https://www.youtube.com/watch?v=F7q3nd3rA48)
+
+**AI异类弗兰克**
+ 1. [AI大睡理论：终于对视频剪辑动手了](https://mp.weixin.qq.com/s?__biz=MzU2Njg0OTEyNQ==&mid=2247499379&idx=1&sn=1e8f05bb1b1f80d4a181b23b7a6d6bf7)
+
+**Datawhale**
+ 1. [日榜第一，北大重磅综述：万物皆可 Coding！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732115&idx=1&sn=fc470439d1f92f47a9dfc00b0c77eac5)
+ 2. [Datawhale 邀你晒出年度 AI 成果！](https://mp.weixin.qq.com/s?__biz=MzIyNjM2MzQyNg==&mid=2247732104&idx=1&sn=b9a2565fa84119d1065f0a11d45c9bc8)
+
+**ByteByteGo**
+ 1. [OAuth 2 Explained in 6 Minutes (with AI Agents)](https://www.youtube.com/watch?v=BNmd3Idxx24)
+
+**Big Take**
+ 1. [How Netflix’s Rough 2026 Could Change What You Watch](https://omny.fm/shows/the-big-take/how-netflix-s-rough-2026-could-change-what-you-watch)
+
+**Draco正在VibeCoding**
+ 1. [Infinite Reader第⑦波大更新：Excalidraw智能绘图&可嵌入DeepSeek Harness&视觉大升级](https://mp.weixin.qq.com/s?__biz=MzI2NzM4MTQwMg==&mid=2247498708&idx=1&sn=b48d0e10a0e3742c80fcb5372b6c030c)
+
+**财联社**
+ 1. [金饰价格，1个月降了近100元](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894982&idx=1&sn=2905f4b653fc98136e5d63622e1847a8)
+ 2. [【公告全知道】网络安全+华为鲲鹏+量子科技+数字货币+商业航天！公司陆续推出抗量子安全身份认证网关等抗量子密码系列产品](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894981&idx=1&sn=2f981329bc1f1dbd8bc2faed38bce42e)
+ 3. [Anthropic，曾切断SpaceX和特斯拉的访问权限](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894974&idx=1&sn=be5d9d7585959fa055073b6d87793268)
+ 4. [存储巨头，股价创26年来最差季度表现](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894969&idx=1&sn=792c9630f736cc5194b524d61b7d3751)
+ 5. [【风口研报】同等产能下用工人数可减少70%，公司加速AI技术与制造场景融合，已在头部客户初步验证产品经济性，未来有望加速规模化应用](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894968&idx=2&sn=867debf6344fc99c98ff34b18de20fcd)
+ 6. [香港金管局：越来越多攻击者尝试直接入侵银行系统](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894968&idx=1&sn=6e77d057aada24a5db34e78b1f75ff8b)
+ 7. [特朗普：与普京刚刚进行了通话，讨论俄乌战事，“强烈感到普京希望结束这场战争，实现和平”](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894959&idx=1&sn=d1357d28bf1117d1def998d6c7b404c2)
+ 8. [188亿市值“破面”股：拟5亿-10亿元回购股份](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894951&idx=1&sn=11d1760cba02f21f3a9bbb01207dcec2)
+ 9. [英伟达、特斯拉、台积电、闪迪、SK海力士、Cloudflare、派拓网络、CrowdStrike，集体高开](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894941&idx=1&sn=b85b5611a16bbbbd0799300db3b47f92)
+ 10. [飞天茅台要涨价了？茅台回应](https://mp.weixin.qq.com/s?__biz=Mzg5MzEyNzEwNQ==&mid=2247894931&idx=1&sn=2e4eab67810f2dd472175c7685d09d03)
+
+**36氪**
+ 1. [河南麦当劳产品缺货外卖停摆，加盟方十余年净开店不到100家](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915702&idx=4&sn=71d8db2a788846b5a467e89547469df8)
+ 2. [宗馥莉力捧的「亲闺女」，搬走了娃哈哈半壁江山](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915702&idx=3&sn=c305868ed48212eda17d8f903cffc1aa)
+ 3. [200元/盒的国产流感新药，比想象中降价更快](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915702&idx=2&sn=40ab719444af83e95fe7debd6d0f9ac8)
+ 4. [27秒突破，全球多国银行连环失守](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915702&idx=1&sn=1a535eb013b2600a75296d37a71732bf)
+ 5. [网络攻击频发，多国提醒民众备些现金](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915696&idx=4&sn=d3ed0b64f6ef7bcb2b5757506da874ba)
+ 6. [雅迪穿越周期的原点，是读懂年轻人](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915696&idx=3&sn=f0d5913a11528cead91a1e7fddbeac9d)
+ 7. [36氪联合PureblueAI清蓝发布第四期「2026消费品牌AI推荐力名册」](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915696&idx=2&sn=23804df4a6ed22df6038aec694a31f76)
+ 8. [灵境智源连续完成两轮数亿元融资，全栈底座构筑具身智能产业基石](https://mp.weixin.qq.com/s?__biz=MzI2NDk5NzA0Mw==&mid=2248915696&idx=1&sn=6c73808bf5e37865c222a7cf599e63e8)
+
+**半拿铁 | 商业沉浮录**
+ 1. [No.233 💣 2026 年终企划「震楼机」新闻盘点 | x半拿铁·周刊](https://www.xiaoyuzhoufm.com/episode/6b33626f9f0fd4d038061595)
+
+**AI Master**
+ 1. [ChatGPT Dots Tutorial: How to Use ChatGPT’s AI Agent (Beginner to Pro)](https://www.youtube.com/watch?v=oUp6A0NIKYk)
+ 2. [Best AI Video Generator for Beginners: How to Make AI Videos in 2027](https://www.youtube.com/watch?v=Kj-OInMUX6Q)
+ 3. [How to Build a Full-Stack Website with AI (AI Website Builder Tutorial)](https://www.youtube.com/watch?v=YIDg25Uqw_Y)
+
+**有新Newin**
+ 1. [前百度AI团队做起专利服务，从保护研发机密到排查出海侵权风险](https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247504882&idx=2&sn=348c7cb58e8b17c77c54ac5996e9a81e)
+ 2. [做到全球第一梯队还要反手开源：DeepSeek之后，AI视频赛道终于杀出搅局者](https://mp.weixin.qq.com/s?__biz=Mzg3NDkyMTQ5Mw==&mid=2247504882&idx=1&sn=4be25f2fa75045f83f4042c2d3c89d73)
+
+**猫笔刀**
+ 1. [又玩虚的](https://mp.weixin.qq.com/s?__biz=MzE5ODk2NjUwOA==&mid=2247499298&idx=1&sn=e47bb38084bc5275fc2e863eb93c6b7b)
+
+**张佳玮写字的地方**
+ 1. [追梦换浓眉：勇士终于动了](https://mp.weixin.qq.com/s?__biz=MzA5NjY2NTcxOA==&mid=2650428826&idx=1&sn=cfe6860d91e8a16ee353f85a3f5c53ef)
+
+**丁香医生**
+ 1. [一个常见的生活习惯，正在加速牙龈萎缩](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658102125&idx=2&sn=37c15d6895dd3e4ce7ba21902b827094)
+ 2. [想给 500 万患者写封感谢信，领导：没有活人感](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658102125&idx=1&sn=04cab23e397a6057f541e96402dab636)
+ 3. [一个月吃四五片布洛芬，会伤肾吗？](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101872&idx=4&sn=dd8f84810e6aa8f45522408bfb3ef634)
+ 4. [皮肤上突然冒出的小黑点，有 2 种要警惕！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101872&idx=3&sn=adcc979b79f78a694d22d350a583f24a)
+ 5. [想要颅顶持久蓬松不炸毛，强烈建议你试试它！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101872&idx=2&sn=d848035dad44a783dd2e25721ef606a3)
+ 6. [抗焦虑，还延长寿命！常做这件小事的人赚大了](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101872&idx=1&sn=6dacc1ab8ce485375492012e6266351d)
+ 7. [肝脏巨巨讨厌的坏东西，不要再吃啦（不是糖](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101797&idx=4&sn=18866f19010e7f172e7f3cd8d7c49f63)
+ 8. [洗不干净的内裤，终于有救了！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101797&idx=3&sn=f018b6a0f1637a83bee9e624e615a7e2)
+ 9. [体检查出血脂高，这 2 种情况要吃药](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101797&idx=2&sn=795efb4d7e3e6f43b1cceb19fd41ee54)
+ 10. [最被低估的续命运动，每天 5 分钟，护心、稳血糖、还养脑！](https://mp.weixin.qq.com/s?__biz=MjA1ODMxMDQwMQ==&mid=2658101797&idx=1&sn=64afd112ff38448c01ea1e24a462f5a3)
+
+**哈佛商业评论**
+ 1. [从“千人千面”到“一人千面”，AI时代如何重新理解消费者？](https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&mid=2650154805&idx=2&sn=da84df735f1c58d3b57394f9ddc80477)
+ 2. [长期主义如何构筑品牌护城河？百事45年深耕中国的实践](https://mp.weixin.qq.com/s?__biz=MjM5NzY4MzQyMQ==&mid=2650154805&idx=1&sn=51fbbdb47ccdc474e5a3a1920262b66a)
+
+**槽边往事**
+ 1. [冬日黄昏](https://mp.weixin.qq.com/s?__biz=MjM5MjAzODU2MA==&mid=2652813152&idx=1&sn=825e3e0ceb203b807df021e1a46eb4da)
+ 2. [漫长的 2026 年](https://mp.weixin.qq.com/s?__biz=MjM5MjAzODU2MA==&mid=2652813146&idx=1&sn=7d7a1abb891d10f478c111ba59066e87)
+
+**青稞AI**
+ 1. [AI 如何理解物理世界？这份600页手册讲透了](https://mp.weixin.qq.com/s?__biz=MzI1MzEwMzIwOQ==&mid=2247522476&idx=1&sn=ae1943ce5828b2c73eea893b6840f229)
+
+**HelloSREAgent**
+ 1. [全球顶尖的AI组织是怎么工作的](https://mp.weixin.qq.com/s?__biz=MjM5MzYzMzkyMQ==&mid=2649828044&idx=1&sn=a7736f212b2743d229dc1c053be6d1e9)
+
+**周国平**
+ 1. [我们的穿搭，其实是内心的投射](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370690&idx=2&sn=e93de5b76e2830fdc0fa48ad3c5bfe90)
+ 2. [尼采：“通向人生的智慧之路”有三个必经的阶段](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370690&idx=1&sn=f75149a4d40fdf6011473db04357675a)
+ 3. [毕淑敏接住了成年人的崩溃](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370569&idx=1&sn=2a1df953a87daba59155753b67e541a8)
+ 4. [就命运而言，休伦公道](https://mp.weixin.qq.com/s?__biz=MzAwNzMxODE2OA==&mid=2651370542&idx=1&sn=65ed19ee2c921b01c90123fefbbbb373)
+
+**人物**
+ 1. [普通人用AI创造，最低门槛是什么？](https://mp.weixin.qq.com/s?__biz=MjEwMzA5NTcyMQ==&mid=2653260245&idx=1&sn=24931450b8369716b57cd3a37ab21e2b)
+ 2. [2026，那些逝去的人](https://mp.weixin.qq.com/s?__biz=MjEwMzA5NTcyMQ==&mid=2653260221&idx=1&sn=4e2de8bed50566e19d6f4dc1f370b327)
+
+**PaperAgent**
+ 1. [微软ICLR 2027：超长轨迹Agent学习新突破](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247514815&idx=2&sn=620bcb781489e3e21074af1dd78a7b35)
+ 2. [大爆发的一年！2026杀出102款开源LLM](https://mp.weixin.qq.com/s?__biz=Mzk0MTYzMzMxMA==&mid=2247514815&idx=1&sn=da43d62a8fc317faaa4796915544b2d7)
+
+**新周刊**
+ 1. [没有一个烤火器可以干净地走出云南](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923577&idx=3&sn=29cbda53dba0f68d87e7ce2cc0c2fa26)
+ 2. [没IP没流量，它却成了国产现偶最大黑马？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923577&idx=2&sn=bf47d790aecc8b96d4e08e7cf60e83b1)
+ 3. [面向2027，鸿蒙生态的“黑土地”如何生生不息](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923577&idx=1&sn=a9647b73e810a025b9303a94f6e328fe)
+ 4. [“千万别穿珊瑚绒睡衣做饭”， 冲上热搜](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923553&idx=3&sn=6e1696e5159cfd7529e1b70ed5603512)
+ 5. [当“安全”变成准入门槛，智驾的护城河才真正出现](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923553&idx=2&sn=7dae41734a8f083c7fefbcade324edcb)
+ 6. [越是看过世界的人，越想回到内心](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923553&idx=1&sn=fcf5fb907e285904892b6232f07f466d)
+ 7. [人均10元的东北麻辣烫爆单，张亮们却一年关店上千家](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923473&idx=3&sn=0770bb02cdea397b9b17a6bcdd4350ba)
+ 8. [老戏骨和笨功夫，正在成为短剧新底牌？](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923473&idx=2&sn=451ad7f07c20a70ce14005adfcb6756e)
+ 9. [世界正在经历漫长的冬季，我只想和你在一起 | 2027新年献词](https://mp.weixin.qq.com/s?__biz=MjM5ODMzMDMyMw==&mid=2654923473&idx=1&sn=e5187a894f30225f7cc9476eb7f20252)
+
+**财新**
+ 1. [渣打网银服务中断 紧急贴现窗拆借逾350亿港元](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=6&sn=1fd2fb6ab5b3a9e14879da467c60ff71)
+ 2. [缅北“民地武”来时路④：“父传子”的四特区](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=5&sn=f0b1473a60b14328baaf0dcc97387510)
+ 3. [Claude偷窥用户数据？ Anthropic称只是测试](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=4&sn=a6e92ddc7b45febae6d427a681f97d4e)
+ 4. [幼儿园孩子逐年减少，北京中学在校生创下新高](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=3&sn=3ddea411a34bd2b74fa0ceaf83c15e4a)
+ 5. [火线评论｜谭秦东是被谁拿捏的“小蚂蚁”](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=2&sn=c1e221d6d11df90bbebe79eb9f1384ed)
+ 6. [老人越来越多，养老院为何纷纷关停？](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336121&idx=1&sn=bfe846924fe687c1725d19f54e7bbe52)
+ 7. [养老院关闭潮持续 原因何在？](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336101&idx=1&sn=85d4f7d9ba2c48e48d7bfe122579da59)
+ 8. [2027年，燃油车不再享受国补](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336095&idx=6&sn=41938b0bea577beb6e473c4c12b7580d)
+ 9. [债券展期屡屡“受挫” 万科化债欲出新招](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336095&idx=5&sn=0ce81d115b2d56568fd97be9f47e72ad)
+ 10. [独家｜恒丰银行换帅 郑祖刚“空降”出任党委书记](https://mp.weixin.qq.com/s?__biz=MjY2NzgwMjU0MA==&mid=2650336095&idx=4&sn=81b66ce086c1284ccabe0193ba836b0b)
+
+**小林coding**
+ 1. [我让 Claude、GPT、Gemini 开坦克互杀，最后活下来的竟然是...](https://mp.weixin.qq.com/s?__biz=MzUxODAzNDg4NQ==&mid=2247567793&idx=1&sn=0cadcf82f39c004fc3c23bc3f777d039)
+
+**吴鲁加**
+ 1. [今年靠好好睡觉，捐了 3230 元](https://mp.weixin.qq.com/s?__biz=Mzg5NDY4ODM1MA==&mid=2247486406&idx=1&sn=26f5911bf89ed8947e573a6d6ab4a967)
+
+**虎嗅APP**
+ 1. [伴侣总贬低你？警惕这几种心理](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231368&idx=4&sn=420ddfa54e5db428e2536dceb99f8d18)
+ 2. [大睡理论破产：3月同岗降薪1万，AI导演不再吃香](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231368&idx=3&sn=9a3df3a98836cccc97158c1f418f80e7)
+ 3. [黑马，与裸泳者 | 2027 车市前瞻](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231368&idx=2&sn=6fdc36473344a360cb9678197eba6f1b)
+ 4. [鸿蒙凭什么让开发者留下来？](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231368&idx=1&sn=81ed5ffef4a8cfdb5b38575b7a68b3cb)
+ 5. [AI为什么要造假、欺骗人类？](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231122&idx=3&sn=4fe2171771c927c3d4a843d6431f4ad4)
+ 6. [东京二手楼市连跌，抄底日本的人快扛不住了](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231313&idx=3&sn=552599e1dc7902f5615e6d422f860a53)
+ 7. [不是蔚小理，也不是小米，第一个摸到“百万筹码”的新势力，居然是它](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231313&idx=2&sn=9bdc4f8111ec407b3cf8fde241f9e55e)
+ 8. [150分钟的《复联5》几乎要了我的命](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231313&idx=1&sn=0b207e0e71267859b1dffaa234f7055a)
+ 9. [年底了，黑客也在用AI冲业绩](https://mp.weixin.qq.com/s?__biz=MTQzMjE1NjQwMQ==&mid=2656231147&idx=1&sn=5f8e112da5dda3af79b2a9d03dc197f4)
+
+**三联生活周刊**
+ 1. [一个人能在多大程度上左右历史？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622785&idx=3&sn=e67a5463b4edac101fc7fe3e37beb150)
+ 2. [“凌晨三点也不停”，打工人都在靠这个小众爱好接住自己？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622785&idx=2&sn=c78acd5ac78216fdd460ce428d6dd225)
+ 3. [这届年轻人，把喜欢的故事“打包”进了日常](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622785&idx=1&sn=4ec2d42f4a656659629a4d38912bcdf7)
+ 4. [《资治通鉴》里，藏着中国人的哪些处世密码？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622525&idx=3&sn=31fbb5bd7ea37e5ef531af627ac894fa)
+ 5. [让2027年越过越好的方法，就在这本日历里](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622525&idx=2&sn=ad175457ca7116fed95da0824c9e1a6b)
+ 6. [年轻人的“成长阶梯”，正在被AI抽掉？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622525&idx=1&sn=8861744e6d06a64821e6c0b3199ab7c5)
+ 7. [一条红围巾，是中国人过年最轻的那件“新衣”](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622332&idx=3&sn=3a51f5e6663e3a417518a8f85d33a518)
+ 8. [霸占样板间、换装摆拍：惹人反感的 “网红出片党”](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622332&idx=2&sn=3dd5fb08d18db65024e3a59f9183ec67)
+ 9. [豆瓣9分的年度神作，何以成为感动无数普通人的“人生韩剧”？](https://mp.weixin.qq.com/s?__biz=MTc5MTU3NTYyMQ==&mid=2651622332&idx=1&sn=4e4dcb77fbf1898430932b9406ab6bf3)
+
+**凤凰网财经**
+ 1. [东京二手楼市连跌，抄底日本的人快扛不住了](https://mp.weixin.qq.com/s?__biz=MzU5ODU1Mjg5Nw==&mid=2247842600&idx=4&sn=40401442d225d14b4e57966c14a5df54)
+ 2. [字节最怕的事发生了，AI开始替用户绕开推荐算法](https://mp.weixin.qq.com/s?__biz=MzU5ODU1Mjg5Nw==&mid=2247842600&idx=3&sn=fb4895bb885130f295d0f012999e219b)
+ 3. [2027前夕，具身公司集体向GPT投降](https://mp.weixin.qq.com/s?__biz=MzU5ODU1Mjg5Nw==&mid=2247842600&idx=2&sn=bcd30954ae31bf1c60d6e2fed4d77496)
+ 4. [三秒捏碎一颗“蛋”，义乌赚走全世界年轻人的钱](https://mp.weixin.qq.com/s?__biz=MzU5ODU1Mjg5Nw==&mid=2247842600&idx=1&sn=a746ff8d5d0469147cf16d1ef3f320c9)
+ 5. [对话松果脑机创始人刘峰：脑机的标尺，是患者的真实改善](https://mp.weixin.qq.com/s?__biz=MzU5ODU1Mjg5Nw==&mid=2247842506&idx=1&sn=773223b0ec695806aff5492b73bf5838)
+
+**晚点LatePost**
+ 1. [对话 Video Rebirth 刘威：不到 40 人，参与一场巨头环伺的视频模型竞赛](https://mp.weixin.qq.com/s?__biz=MzU3Mjk1OTQ0Ng==&mid=2247541099&idx=1&sn=dc310e46772e9b9f68f42bbe93c0622f)
+
+**南方周末**
+ 1. [一人买单，全家共享2027南周双订阅计划](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709111&idx=3&sn=926b7b73adf0aa7ea3521cd2ee11f27a)
+ 2. [生活不必满格，轻盈自有天地](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709111&idx=2&sn=605e705bbee8ffb0711f228ca0e67982)
+ 3. [“战斗群呼之欲出”：中国海军配齐“航母五件套”](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709111&idx=1&sn=16d919bca7f9c4388d02d7742a6498f2)
+ 4. [从捐赠到赋能：技术如何抵达具体的人](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709107&idx=2&sn=a00846d0dd3a64b0aef676871e348092)
+ 5. [梁冠华：“我这个年龄的角色太少了”](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709107&idx=1&sn=d5f8d813a66769c90fa378039396dbd5)
+ 6. [共读召集令|2027 春天，从读一本诺奖经典开始，重寻表达的力量](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709100&idx=3&sn=b195f7ae04aef9abd29b0ffa51c53c40)
+ 7. [厨余垃圾处理厂走到十字路口：“垃圾生意”的四本账](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709100&idx=2&sn=d1b7b951b65cc38f239a421663b873b9)
+ 8. [越野赛第一被取消成绩，讨论不应止于充电线](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709100&idx=1&sn=05a779731b9a0f45c1c12f10de08af19)
+ 9. [幼儿园的“硬核”体能课火了，家长捂着荷包笑了](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709063&idx=2&sn=72542275a9059c2096433ae28254764f)
+ 10. [当AI给出了答案，医疗的下一步往哪走？](https://mp.weixin.qq.com/s?__biz=Njk5MTE1&mid=2652709063&idx=1&sn=7e39533c6c3b8a387fe59899fd8bc069)
+
+**投资界**
+ 1. [Anthropic背后，一位华人走进AI算力核心](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751466&idx=1&sn=c427dd947764061ae0e3d5a6ff17e11f)
+ 2. [一个95后工程师的失眠夜](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751343&idx=4&sn=6af82fc44651f699e3b938572277f4b7)
+ 3. [网红阶层正在破产](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751343&idx=3&sn=321de18cede872c30fbdd09bc48fb34f)
+ 4. [智谱又做LP了](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751343&idx=2&sn=c34ad988deba88f0c2190cb8e9f186e9)
+ 5. [首发| 国资开始重仓这条赛道](https://mp.weixin.qq.com/s?__biz=MzI5ODk1NjY1MA==&mid=2247751343&idx=1&sn=8915837a9937dfbd4d8daeebe56c39c7)
+
+**钛媒体**
+ 1. [谷歌两款Gemini 4模型代码失窃；贵州茅台下半年累计涨超33% | 科股快报](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081882&idx=3&sn=23e7e2ac888724a16e9b6ea4b20365b8)
+ 2. [AI越便宜，企业的安全支出越贵](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081882&idx=2&sn=d82b4c2dc19420429d53444619a02f76)
+ 3. [具身大脑不会死，但也守不住估值](https://mp.weixin.qq.com/s?__biz=MjM5ODIzNTc2MA==&mid=2661081882&idx=1&sn=1afbaa75114d74135edea4fceb66725a)
+
+**果壳**
+ 1. [网友开出蛋中蛋、蓝牙耳机蛋……它们还能吃么？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387437&idx=2&sn=065a2a652f0b72209a87d33c991f3fb0)
+ 2. [过年的茶几上，坚果必须坐主座](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387437&idx=1&sn=bde9ebf015ed31f3506991b9b5712340)
+ 3. [同是一双鞋，为什么一到冬天格外臭啊？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387373&idx=3&sn=13fa1fd9dd7d76f1ec130844ce7aa80c)
+ 4. [每个网红打卡地，都长满了正在挨骂的男朋友](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387373&idx=2&sn=14a69e6b97f58030cfbb5d689622a5b2)
+ 5. [张馨予吃松子后患上怪病，吃什么都苦？真有这种病啊？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387373&idx=1&sn=b6cf190b37890afe93a321fb22cff653)
+ 6. [在雪地里日行万步后，我换掉了鞋柜里所有的鞋！](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387314&idx=3&sn=8c68a226747127df6971cd25ad7083aa)
+ 7. [有啥乍一看以为价值不菲，其实贼划算又有心意的新年礼物?](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387314&idx=2&sn=5400341a6230cf06c552b68bd8e3af27)
+ 8. [脱下袜子闭上眼，轻碰6个脚趾就预测死亡风险？](https://mp.weixin.qq.com/s?__biz=MTg1MjI3MzY2MQ==&mid=2652387314&idx=1&sn=97b49c417fe1ad0da4d309b7c7af1431)
+
+**武志红**
+ 1. [想要建立好的家庭，需要具备这种「承载力」](https://mp.weixin.qq.com/s?__biz=MzU2ODI5ODMzNg==&mid=2248023305&idx=2&sn=b24c7c0fb94e4f44354f6a6e553f39ee)
+ 2. [爸爸对詹青云说了1句话，鲁豫听了很羡慕](https://mp.weixin.qq.com/s?__biz=MzU2ODI5ODMzNg==&mid=2248023305&idx=1&sn=6ad16955f3168d3e72f4a48712be4c1d)
+
+**网信中国**
+ 1. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547778&idx=1&sn=86bdd23c2b2721e0d8a9b6ce779bb5f1)
+ 2. [近镜头｜2026，总书记治国理政的难忘瞬间](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547774&idx=1&sn=3b0331f0abe0faf281d4ccd19f2ae074)
+ 3. [国家互联网信息办公室关于发布第二十批深度合成服务算法备案信息的公告](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547773&idx=1&sn=f89a79f798cec7f45a1f8d3b9b9e6b99)
+ 4. [近镜头·总书记的2026｜步履所至 牵挂绵长](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547750&idx=2&sn=a61618e996b75fda5e7c06bd48d36f69)
+ 5. [拾光纪·2027年“是党和国家政治生活中的重要一年”](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547750&idx=1&sn=e194f4bfa13bc875af059500218dcf5b)
+ 6. [国家主席习近平将发表二〇二七年新年贺词](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547749&idx=1&sn=b4d6f7f8cf0187d5451d0276695700a3)
+ 7. [【讲习所·2026和合共生】习近平：中国将长期成为各国可靠的合作伙伴](https://mp.weixin.qq.com/s?__biz=MzAwMjU0MjIyNw==&mid=2651547721&idx=1&sn=88401ce298aeb01e66e8067dfa3315ca)
+
+**公安部网安局**
+ 1. [净网专项行动 | 网民杨某某在客房放置HIV检测试剂拍视频敲诈酒店，已被刑拘](https://mp.weixin.qq.com/s?__biz=MzU0MTA3OTU5Ng==&mid=2247585424&idx=1&sn=046fc715261143b978bb68c8deb0895f)
+
+**一泽Eze**
+ 1. [测那！盘点年终国内 Flash 模型表现](https://mp.weixin.qq.com/s?__biz=MzIzNDU0NzY1MA==&mid=2247491597&idx=1&sn=afb73741be46a3852fcb36bdca3a5421)
+
+**MacTalk**
+ 1. [千万别用 skydive 自动操控你的微信，那用来干嘛呢？  skydive 是什么？为什么操作电脑这么快呢？最近不少朋友问我这个问题。还有就是，...](https://mp.weixin.qq.com/s?__biz=MjM5ODQ2MDIyMA==&mid=2650736399&idx=1&sn=6631918432851525ec9b569d7516f8bd)
+
+**见实**
+ 1. [能带成交的内容产线，AI最多干到80分？不，甚至比人强。](https://mp.weixin.qq.com/s?__biz=MzU3NTU5NDc0NA==&mid=2247611957&idx=1&sn=01bd0a7f236704a3e2935805af8d86fa)
+
+**All Ears English Podcast**
+ 1. [AEE 2748: Pushy, Handy, Cinnamony: Can You Add "-y" to Any Word?](https://www.allearsenglish.com/fluencyscore)
+
+**南京发布**
+ 1. [事业单位公开招聘677人](https://mp.weixin.qq.com/s?__biz=MjM5MTczODg0MA==&mid=2650002979&idx=1&sn=aa374b3c3f82f74236e6499b0692dce8)
+
+**谷雨实验室**
+ 1. [卖树叶、捏小狗、以物易物，不想上班的人涌进景德镇 | 谷雨](https://mp.weixin.qq.com/s?__biz=MzU2MDEwMTIwMg==&mid=2247657664&idx=1&sn=05883e8c39a409c50a008824be570ef5)
+
+**腾讯NBA**
+ 1. [东契奇复出狂砍40+10！轰6记三分完爆杜兰特 连获主场MVP呼声](https://mp.weixin.qq.com/s?__biz=MjM5MTc3OTQ0MQ==&mid=2652053308&idx=3&sn=98be64373509637d4342ad73c0e859ff)
+ 2. [76人43分狂胜国王！詹姆斯三双再创历史第一 五人上双大帝18+11](https://mp.weixin.qq.com/s?__biz=MjM5MTc3OTQ0MQ==&mid=2652053308&idx=2&sn=b7b82109927498add3a1552759f81547)
+ 3. [浓眉1换4交易评级出炉！勇士更有竞争力评B+ 奇才一举多得也评B+](https://mp.weixin.qq.com/s?__biz=MjM5MTc3OTQ0MQ==&mid=2652053308&idx=1&sn=17f0728f16c1a91189d54b9a5464afcd)
+
+**砺石商业评论**
+ 1. [追觅闹剧的教训](https://mp.weixin.qq.com/s?__biz=MzIyMDMyNTMwMw==&mid=2247639459&idx=1&sn=693c81851bff7d44cf07864cba04a774)
+
+**五星体育**
+ 1. [Shams：库里得知追梦离队后很震惊](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029739&idx=1&sn=a13e848e155ee3e1649675c6ce20a757)
+ 2. [王哲林中流砥柱！上海男篮客胜青岛收官2026](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029731&idx=1&sn=f5b34c87928342e44cdc560c08b21a49)
+ 3. [桑托斯官方确认:门将迪奥热内斯已遇难](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029716&idx=1&sn=43b3ff26b9cafa982aa732530a40f047)
+ 4. [中国足协：马宁任中国足协裁判委员会主任](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029704&idx=1&sn=717ce73d895f28173b11f36757775c68)
+ 5. [NBA球员卷入“庞氏骗局”](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029694&idx=1&sn=0660e29afa07c29eb5ffe43d81ed9e74)
+ 6. [切尔西：你们不准玩范特西了！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029682&idx=1&sn=9e7510a364e11339df1b74f8bbb7a2ef)
+ 7. [从哈瓦那到迈阿密，古巴球员如何登陆？](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029674&idx=1&sn=34d8d91bd55388f5c4136a1a0051a0f1)
+ 8. [内马尔为搜救队友提供私人直升机](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029663&idx=1&sn=644a584e56fea679420f784cad9384e9)
+ 9. [詹姆斯谈追梦加盟76人：他对任何争冠球队都有价值！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029654&idx=1&sn=f72198ac1ca2b399404d3aff81609131)
+ 10. [詹姆斯再刷纪录！76人大胜国王！](https://mp.weixin.qq.com/s?__biz=MjM5MDE4NTk4MA==&mid=2651029646&idx=1&sn=9a802b474460fa171ef1cdebc278b635)
+
+**海豚研究**
+ 1. [闪迪：暴利见顶，腰斩后还有腰斩吗？](https://mp.weixin.qq.com/s?__biz=MzE5MTU3MzA2OQ==&mid=2247580996&idx=1&sn=c855947dccafdad423925c45bd439cb0)
+
+**第一财经**
+ 1. [多地密集推出促消费活动](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868236&idx=1&sn=ed08ddbd1f7024d3b9b514de4ed92f89)
+ 2. [002501，锁定面值退市](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868230&idx=1&sn=5e81d2bbbe730fa96f0d7ec7325ee3aa)
+ 3. [有效应对全球能源和粮食危机，中国经济展现强大保障能力](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868226&idx=2&sn=97af55e0070105e911a7fb3917a42add)
+ 4. [ST联光大股东又曝20亿违规担保](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868226&idx=1&sn=fa928a226ecd95d60acffa93d09602a5)
+ 5. [美股网络安全股深夜大涨，芯片股反弹](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868222&idx=1&sn=8192cbea78f4bae5d0970854ac47452d)
+ 6. [在浙江走访了7个城市后，我们发现“活得不错”的企业不在风口里](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868214&idx=3&sn=1a20dbe2122ffde0c3e4b820f340085b)
+ 7. [万亿美元算力账单压顶，AI迈入“盈利大考”](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868214&idx=2&sn=6ddc816f69f15e9dff56cc35add5d920)
+ 8. [美团、淘宝闪购、京东外卖，集体表态](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868214&idx=1&sn=7aee48c06d6bc68870c4dd8b23fc010a)
+ 9. [中国经济“十五五”开局：政策有为、动能向新、投资于人](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868211&idx=2&sn=ba6f0062a1c6a217f78541d1b41bc0c7)
+ 10. [2027，AI开始“造自己”](https://mp.weixin.qq.com/s?__biz=MjM5MTM3NTMwNA==&mid=2661868211&idx=1&sn=837e39596357d864054610e4a6734b11)
+
+**央视财经**
+ 1. [马斯克、扎克伯格等五大巨头CEO，将接受质询](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310375&idx=2&sn=d1d73f7824406344f5e0e10ce794a838)
+ 2. [“国家队”，最新发声！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310375&idx=1&sn=c8380c36fd377c48b390c0f7f95f2120)
+ 3. [《当你老了》歌曲侵权案终审判决：歌手赵照判赔11.1万元](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310357&idx=2&sn=717c5df3d107520c65b827996f5873d4)
+ 4. [金饰克价一天降20元！这类产品销量大增](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310357&idx=1&sn=d01f2500089a72fe8d06dece20d40d46)
+ 5. [“四个一”串起单点便利！银发生活注入新动能](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310334&idx=2&sn=d7d441e33fd0bba846ae1f530167de84)
+ 6. [A股新指数，明日发布！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310334&idx=1&sn=80a8c83fbacb4a01a26deb80dedceded)
+ 7. [事关外卖补贴，市场监管总局最新明确！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310331&idx=1&sn=5f9a194c7ed1ae43d0c18ccf3b83f176)
+ 8. [一度电近3元、每天只发3个半小时，这座海岛如何破解用电难题？](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310325&idx=1&sn=ab55e667a5961551341927515618e129)
+ 9. [普通人拿起AI，把生活难题变成小发明](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310315&idx=2&sn=c7e1f3f64f970580fb019be35ba5be0d)
+ 10. [事关二手电子产品信息清除，强制性国标将实施！](https://mp.weixin.qq.com/s?__biz=MjM5NzQ5MTkyMA==&mid=2658310315&idx=1&sn=4b0008371fc9614a340b67d981b59584)
+
+**雷峰网**
+ 1. [华为乾崑2026：智能化竞争力从卷技术到生态闭环](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761408&idx=3&sn=259b63c29867c6d6c9d4253f1b96a8a5)
+ 2. [大模型时代，大厂首席科学家的焦虑、博弈与生存之道丨GAIR 2026](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761408&idx=2&sn=a425dc5a722d73ca88da71f8a8257573)
+ 3. [是谁在为大疆「画地为牢」？三份仲裁裁决揭开竞业风波真相](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761408&idx=1&sn=6ff9b23dde6341e6733f46003b8c7c31)
+ 4. [独家对话金山办公副总裁黄志军：明年民企分销业绩翻倍，AI成关键增量](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761380&idx=1&sn=5e9e59106ed24b24cd20ef8733dc018a)
+ 5. [等等党天塌了！2027年手机国补退出，但在深圳买iPhone Duo能补500元；字节推出SeedWorld世界模型；追觅将642个商标质押给京东](https://mp.weixin.qq.com/s?__biz=MTM2ODM0ODYyMQ==&mid=2651761365&idx=1&sn=d58501f4d68e1158603848709d568b37)
+
+**雪球**
+ 1. [网络安全的本质，不是题材，而是网络世界的重建](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396228&idx=3&sn=52a1cfd5d08845ec1a92cc793fcc5353)
+ 2. [2026投资总结：时来天地皆同力，运去英雄不自由](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396228&idx=2&sn=1c8da5e92e862a0463bb5eaa8dd2a7f0)
+ 3. [贵州茅台创26个月新高，自年内低点已涨超37%！白酒要回来了吗？人形机器人集体下挫，多股跌超10%...](https://mp.weixin.qq.com/s?__biz=MzA5MjE3ODgzNA==&mid=2652396228&idx=1&sn=b225852a5014c771bf434571b5aab7a3)
+
+**智能涌现**
+ 1. [MAGI-2开源，为什么视频生成领域需要一个前沿开源模型](https://mp.weixin.qq.com/s?__biz=MzkwMDQ2NDU2Nw==&mid=2247519472&idx=1&sn=1435a38b94915227516a0cd0fdc5ee68)
+
+**中国新闻周刊**
+ 1. [萧亚轩被曝财务危机：近年逐渐淡出演艺圈，生活开销依旧惊人，加上对男友出手大方，又传出投资失利；经纪人回应：她财务完全没有问题](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776808&idx=1&sn=9112f2965db68f8749d3cefc15ca404c)
+ 2. [演员孙怡发声：网传聊天记录内容不是全部真相](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776806&idx=1&sn=2fad086febf519e131ccfcd0236640c1)
+ 3. [鸿茅药酒，为什么是甲类非处方药？](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776805&idx=1&sn=a3c0391f1940928bb20343b304578b6b)
+ 4. [著名歌手，突然宣布暂停演唱工作](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776812&idx=1&sn=810911ca3dbd232ea01413cb9d1b1e43)
+ 5. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776813&idx=1&sn=ef8de0ef436f2990e5f3aae6ed280d34)
+ 6. [父母的功课，年年不一样](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776796&idx=1&sn=9db3954a654453789885965658d3f814)
+ 7. [女生冬天脚拔凉，这一招真心建议你试试！](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776795&idx=2&sn=c1ae4ce4586d09779193de60ea1642b2)
+ 8. [身家跌去千亿后，重庆首富“分手”了](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776795&idx=1&sn=f31cec632d35962686e5a5ca93643985)
+ 9. [下架，上架，又下架，鸿茅药酒搞什么呢？](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776794&idx=1&sn=1e5c9b968a3158a6be5db8706d3036e7)
+ 10. [从一款药出发，金赛药业走向多元赛道与全球市场](https://mp.weixin.qq.com/s?__biz=MjM5MDU1Mzg3Mw==&mid=2651776793&idx=2&sn=5f495e49febea5234428f200ebefd6cd)
+
+**央视新闻**
+ 1. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003444&idx=1&sn=0ead3ce63d85ebf48e0087a1cd33e42e)
+ 2. [跨年文案备好了！就这样发朋友圈（先收藏）](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003438&idx=1&sn=c3d3ceb0eef156a0190d806d8504620a)
+ 3. [行路本不易，我们一起闯](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003428&idx=1&sn=fb8f7b1d189248d353165f09c27b6f8e)
+ 4. [“十条”落地！外卖平台，不得如此“补贴”](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003396&idx=1&sn=dfb9a4af056108b53a618b902b8155fb)
+ 5. [流感季宝宝反复生病怎么办？做对这三步，让孩子少折腾](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003383&idx=1&sn=f3de31e81c1f311418838f1981ee2ae5)
+ 6. [未经商家同意擅自修改价格，两家外卖平台被罚](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003352&idx=1&sn=b4c095ff6748d6829d43175501b4774b)
+ 7. [云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003346&idx=1&sn=374699a19c342435167862c401aa2542)
+ 8. [吴克群跪送台湾抗日老兵骨灰，遭民进党政客羞辱，国台办痛斥：毫无人性](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003329&idx=1&sn=c0b907bb95bcb8755ad72c531c0174f6)
+ 9. [福建省委原常委、省纪委原书记魏晓奎被查](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003296&idx=1&sn=4ccbdc1e6d1ba25b6d85064b9412f481)
+ 10. [《当你老了》歌曲侵权案终审判决：歌手赵照判赔11.1万元](https://mp.weixin.qq.com/s?__biz=MTI0MDU3NDYwMQ==&mid=2658003266&idx=1&sn=b38c585bf97ba5565ef8fb86184b3eb3)
+
+**央广网**
+ 1. [收好2026细碎欢喜，静待2027落笔🧡](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952848&idx=1&sn=22da325c8fbfbbefe13c733a48a49330)
+ 2. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952843&idx=1&sn=177b0598c4aec2ecef273e8b46df5138)
+ 3. [九位银发人物、九段滚烫人生！2027年第一天，相约“银发力量 老龄盛典”](https://mp.weixin.qq.com/s?__biz=Mzg4NjcwMzI1Mg==&mid=2247952839&idx=1&sn=98d3ebbba9cadca49b1f8bde7496e631)
+
+**环球时报**
+ 1. [中国好，世界会更好](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180141&idx=4&sn=a0f4198812f693c54033b9835c4da4c2)
+ 2. [中国力量每增长一分，世界和平保障就增多一分](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180141&idx=3&sn=05159e74ac48cca922a16d279af49c36)
+ 3. [2026，国际机构民调里的中国印象](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180141&idx=2&sn=ad1bcf63f96b670e426f4e3b4e982a26)
+ 4. [2026，中国以稳定托举世界](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180141&idx=1&sn=c23c2732677566548bb9972dc6430b90)
+ 5. [疑因不满此前被捕，28岁日本留学生涉嫌在香港地铁站制造炸弹恐慌，警方出动拆弹车，三个出入口一度关闭](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180111&idx=3&sn=44a6538e6a3cfcd5e17c030fd8ce58c2)
+ 6. [美军空袭古巴，最新民调结果出炉：53%受访者反对，仅26%受访者赞同，支持率低于美军打击伊朗之初](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180111&idx=2&sn=44505480f950814ac1a17e152e30670e)
+ 7. [涉中国海军！日本和美国有一“重大发现”](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180111&idx=1&sn=e1c64b73dd7ac52745919d882b649283)
+ 8. [30多岁小夫妻长时间沉迷短剧，互相猜疑试探对方到崩溃失眠，双双就诊；医生：要区分虚拟和现实](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180103&idx=2&sn=38ec2a02b043b2df3349d1ec2801952a)
+ 9. [“多国提醒民众备现金”，冲上热搜第一](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180103&idx=1&sn=552daaf37e160da54599a687e84a7f9e)
+ 10. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MjM5MDk1NzQzMQ==&mid=2654180091&idx=1&sn=8cb1ea837304bbf0591f47cfd4ab872a)
+
+**网球之家**
+ 1. [同样是“六王赛”，奖金差出一个量级！](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=6&sn=ddcf95f349e05466366d8a1b5969d2e5)
+ 2. [剑指康纳斯109冠！德约科维奇表态：2027主攻大满贯，仍渴望书写传奇](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=5&sn=6e05fff484f3d5cb22aae7db096ee7b8)
+ 3. [郑钦文夺冠被评年度中国体坛十大新闻！](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=4&sn=d83e970424d0e781750499ad940d7cbe)
+ 4. [午报丨郑钦文露肚训练照来袭，西班牙名将落户香港，德约称不可能永远保持积极](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=3&sn=9a6cf3e652b4232cbc7d074a6c37df10)
+ 5. [德约回应纳达尔称11-12年德纳之争心生挫败，有动力破康纳斯记录](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=2&sn=3e7e59c9acf65275cd18c38279c80a98)
+ 6. [穆塞蒂大战前飙出复仇言论，德约称击败世界第一想起美好时光](https://mp.weixin.qq.com/s?__biz=MjM5NjU1NjMwMQ==&mid=2673290719&idx=1&sn=8d35a679848d18b95c5a6136d1f8012f)
+
+**央视网体育**
+ 1. [杨瀚森22分带队大胜 开拓者：召回！](https://mp.weixin.qq.com/s?__biz=MjM5NjM4ODQwMQ==&mid=2651030674&idx=1&sn=85a1904def0ca2145adf80cf277ed926)
+
+**新华社**
+ 1. [盖厚被子多睡1.4小时？研究显示：厚被子助眠有科学道理，但很多人盖错了](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258428&idx=1&sn=72a2e6bcb4c0b4086ebfc99481514e2d)
+ 2. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258427&idx=1&sn=28949f749203b1c3e3f593e635a9f6f7)
+ 3. [夜读丨多和这三种人相处，你会越来越好](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258418&idx=1&sn=3375fb552d4f281a34ce038105f0ad55)
+ 4. [袜子“勒痕”明显，当心这几种病](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258400&idx=1&sn=82ebac345fc472e5e45891af949029ef)
+ 5. [2026跨年夜节目单：今天的主角是万家灯火](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258391&idx=2&sn=eeedd177288eba75e7e67e741303d132)
+ 6. [有名了！“凌不晚”“凌不忧”](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258391&idx=1&sn=4e1fdf5be75b72b8189fb73177f7d6b5)
+ 7. [这些新规，2027年1月1日起施行！](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258389&idx=1&sn=36d4c79425a9633e21807bbf5b1d071f)
+ 8. [大学生对着楼下打开强光手电，一直照到天亮，全网点赞！网友：“不愧是看公益广告长大的一代人”](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258375&idx=1&sn=84953a2f280b0ee9eb2c47910681ff6e)
+ 9. [魏晓奎被查](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258366&idx=1&sn=fd64e68d8850b2dd27eb882c556b6a26)
+ 10. [“千万别穿珊瑚绒睡衣做饭”，冲上热搜！](https://mp.weixin.qq.com/s?__biz=MzA4NDI3NjcyNA==&mid=2650258361&idx=1&sn=54a294d041ba2a93dea11c0db4efb121)
+
+**每日经济新闻**
+ 1. [美的集团，两名副总裁同日离任！](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635912&idx=3&sn=3f73384da05e7a89192b0788de1675c7)
+ 2. [8亿元债务一笔勾销！国资股东为600569“减负”](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635912&idx=2&sn=2f82a7f04fab621da6cfdb032e76838f)
+ 3. [突发利空！002544，收警示函](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635912&idx=1&sn=696125bd1cca31acc44813b5d049de5b)
+ 4. [面值退市警报拉响！920575股价仅剩8毛，HPV疫苗还未开卖，前三季度营收仅22万元](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635911&idx=2&sn=aee5b9466c55463acb5acf2b26adca9d)
+ 5. [27亿元“分手费”！688198公告：金磊与李凤玲离婚](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635911&idx=1&sn=2fa6a215b129f75379b60763f6765895)
+ 6. [顾客8000元买狗成功“仅退款”，商家驱车600公里跨省维权无果起诉，案件宣判：顾客向商家支付包括维权费在内总计9126.63元](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635910&idx=2&sn=9e5157e418bf55c9ff1affb18256f2cf)
+ 7. [名叫“支付宝”的大爷开了家“支付宝超市”引热议！网友称其状告马云索赔百万元？家属回应：那是自媒体乱说，但支付宝公司确实给过感谢费](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635910&idx=1&sn=67ae6c80c0dac955a89ca218c115fad8)
+ 8. [拉响退市警报！昔日“车圈妖股”众泰汽车，股价只剩9毛4，年内还被证监会立案调查](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635906&idx=2&sn=ae0bb7fbc6b3cda06de9820914038100)
+ 9. [20岁医学生五台山徒步遇难：5名驴友网络相约徒步，中途2人失联，1人获救1人遇难；目前五台山台顶及周边区域正处于封控期](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635906&idx=1&sn=33d5b7bf8fc0ffbbb9937f9cdb84cf71)
+ 10. [连续14个跌停！002630，锁定退市](https://mp.weixin.qq.com/s?__biz=Mzg3NTA5MjkyNQ==&mid=2248635886&idx=2&sn=9545e9feed54ab55bedcc58f9aa54905)
+
+**财经早餐**
+ 1. [万和电气不想只靠国内厨卫，新的增长方式是什么？](https://mp.weixin.qq.com/s?__biz=MjM5ODUxMjExMA==&mid=2650615384&idx=2&sn=cb3495994433a7ae97914d787e34d976)
+ 2. [【财经早餐】2026.12.31星期四](https://mp.weixin.qq.com/s?__biz=MjM5ODUxMjExMA==&mid=2650615384&idx=1&sn=946c75bd27783f73f1a3f5d7c38b2056)
+
+**天下足球**
+ 1. [疯狂！5比0！一年前保级，如今争四！](https://mp.weixin.qq.com/s?__biz=MjM5NTI3ODUwMg==&mid=2650643640&idx=1&sn=0d864b05d13b637a697d98843b086488)
+
+**券商中国**
+ 1. [洪磊任外交部副部长](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293027&idx=4&sn=dc321ca414dcb93715af3250f58aaf97)
+ 2. [37.74万亿元！公募基金11月规模出炉](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293027&idx=3&sn=2cf7396b03bb54d210b1b3132321e652)
+ 3. [这一提法有新意！国资委就稳市发声，券商解读来了](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293027&idx=2&sn=c1de83cab887d3eea1f388961f211e5f)
+ 4. [突然，爆雷！全球巨头，发生了什么？](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293027&idx=1&sn=1d7f86bc2999e8b6e20f8b3dbd294849)
+ 5. [“多国提醒民众备现金”，冲上热搜第一](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293013&idx=4&sn=1fb5e126d8e8cc874935e300223d2a14)
+ 6. [工商银行、农业银行、中国人保同日公告](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293013&idx=3&sn=98284cd2894bb91347895a0d6c2161ac)
+ 7. [【财闻联播】A股新指数，明日发布！王兴兴，近一周成立三家新公司](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293013&idx=2&sn=39fa99c958c2381369903703254ee728)
+ 8. [今夜，三大利好来袭！](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652293013&idx=1&sn=17d6915964f23773767340334689dc00)
+ 9. [刚刚！“国家队”，最新发声！](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292995&idx=1&sn=c964ea0592c05e4c925c16bbe9dc6ec3)
+ 10. [京沪市场监管部门联合约谈三家主要外卖平台](https://mp.weixin.qq.com/s?__biz=MzA3NjM5MjIwOQ==&mid=2652292992&idx=4&sn=b92c2dc249d2f2f1107f9d579d4c43a7)
+
+**水木人工智能学堂**
+ 1. [Token产业链大透视：AI的钱，正在从“模型调用”流向“任务结果”，一场千亿级商业重构已经开始......](https://mp.weixin.qq.com/s?__biz=MzU0NjEyNDc0Ng==&mid=2247552206&idx=1&sn=df78bb0a78736ef68b0fb29a0cc68cbb)
+
+**混知**
+ 1. [美国为什么要打击古巴？](https://mp.weixin.qq.com/s?__biz=MjM5Mjg3MTIzMQ==&mid=2659007418&idx=1&sn=04f23540d83d8efca9d860ed6b80e709)
+
+**张湧说财经**
+ 1. [AI时代的王者，很可能要换人了](https://mp.weixin.qq.com/s?__biz=MzUwOTg4NjY0MA==&mid=2247547475&idx=1&sn=111e7a3f5ab965d755aa7a6a683b3bbf)
+
+**足球报**
+ 1. [好物 | 12月多吃这种鱼！低脂、高蛋白，香煎特好吃！](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650756058&idx=4&sn=a6898c728b19eaa8d1e4180974102d37)
+ 2. [好物 | 爆火！49元入“普陀山羊年福绳”，非遗编织，品牌直发！](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650756058&idx=3&sn=1c74362606006c5a5d1ca377b7ee8d01)
+ 3. [续约刘建业&苗润东加盟在即，铜梁龙冲刺备战中超二年级！](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650756058&idx=2&sn=6ffa3124753740f9d5617df08c53280b)
+ 4. [新国门李昊转会悬念落定：和浙江只差签约，西海岸为生存放手](https://mp.weixin.qq.com/s?__biz=MzA5NjQyMjEzMg==&mid=2650756058&idx=1&sn=e88c0e8a814e929b8005026cd5f49cc4)
+
+**人民日报**
+ 1. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053546&idx=1&sn=15839fd9bb0be5c2a1fefabcdcedf347)
+ 2. [【夜读】这一年，辛苦了！谢谢你，老己！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053516&idx=1&sn=f15bb8d23d78a4459e2b7e24013a9b1d)
+ 3. [警惕！这些常见药，千万别随便乱吃！严重时可能危及生命](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053508&idx=1&sn=8c51692536154946795d85e4eada6c52)
+ 4. [年营收8万亿元！这个产业怎么做到的？](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053489&idx=1&sn=f676263f858b9dee307390befc5782ff)
+ 5. [咩咩咩？人民日报羊年表情包上线啦！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053473&idx=1&sn=694ec01d225f27131ccd87266b189a24)
+ 6. [云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053471&idx=1&sn=5135b8d65a1e4d6205c985c58036cede)
+ 7. [多地宣布“结婚发钱”](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053448&idx=1&sn=e53ead099802188675afb8c948688ced)
+ 8. [魏晓奎被查！](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053401&idx=1&sn=017c57b91d9aea5568066931a90932a3)
+ 9. [阿姨独自打车去殡仪馆，司机得知后说“给十块钱得了”，二人哽咽落泪](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053398&idx=1&sn=62c48889224c325165791bc1273ff974)
+ 10. [2027年第一批“国补”资金已下达！明年买这些，有补贴——](https://mp.weixin.qq.com/s?__biz=MjM5MjAxNDM4MA==&mid=2667053386&idx=1&sn=75d884fc07fb00bdb627932e585f93ac)
+
+**科普中国**
+ 1. [历史性突破！国产固定翼飞机完成南极首飞](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156841&idx=2&sn=f71c333e4d01524b0eaff52b6bf5caf7)
+ 2. [为了治理这种污染，他们往海里抛了几十万吨头发、胸毛、狗毛……](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156841&idx=1&sn=ca16d52814b0084c66a1594dc7d5d63b)
+ 3. [直播预告｜气候在变，二十四节气还准吗？](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156840&idx=2&sn=ab9c8d85ed0033446f702cd5fa8532ee)
+ 4. [为了测龙卷风的风速，有人竟用大炮把一只鸡轰上了天？后续研究甚至还拿了搞笑诺奖？？](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156840&idx=1&sn=aceabee782da6e1f190af8bbf323d787)
+ 5. [喝水2小时才遍布全身，我们为啥马上就不渴了？](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156839&idx=2&sn=ec3c92bae204efd39a1997ee28b75a73)
+ 6. [蒸汽管道上为什么常常要弯一段？答案令人意外](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156839&idx=1&sn=5cecb1ab834b670b8179b72fac420d9d)
+ 7. [2026 年的这些“炸裂”新闻，已经进化到我有点看不懂了……](https://mp.weixin.qq.com/s?__biz=MzA5NTk1MDMxMg==&mid=2653156843&idx=1&sn=a88e1426b008573adbf88177c032208c)
+
+**科技美学**
+ 1. [阿维塔T09盲订开启，2027年一季度上市](https://mp.weixin.qq.com/s?__biz=MjM5MDQ4MzU5NQ==&mid=2659227073&idx=3&sn=0e98086b0f1fda76524dae16c51a619e)
+ 2. [53.99万起，腾势Z正式上市](https://mp.weixin.qq.com/s?__biz=MjM5MDQ4MzU5NQ==&mid=2659227073&idx=2&sn=7a79da73bd4628c0cc2e6d13a82bdea3)
+ 3. [魅族3000万定制4英寸小方屏！这次你买吗？](https://mp.weixin.qq.com/s?__biz=MjM5MDQ4MzU5NQ==&mid=2659227073&idx=1&sn=f4362f319f8663eed5e5d35ede830f40)
+
+**孤独大脑**
+ 1. [全世界最准的算命先生](https://mp.weixin.qq.com/s?__biz=MjM5ODAyMjg3Ng==&mid=2650760664&idx=1&sn=44b243f40f4ede087377bf3935cc1245)
+ 2. [这十年，我从罗振宇、脱不花得到的5颗种子](https://mp.weixin.qq.com/s?__biz=MjM5ODAyMjg3Ng==&mid=2650760658&idx=1&sn=5a13de7260273b3915579f1bfd7586bb)
+
+**南风窗**
+ 1. [云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248541000&idx=3&sn=af9a9dc78ce2b8006b4a52ff6c642b05)
+ 2. [好好干饭，中国人的世界级大事](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248541000&idx=2&sn=c8f0147971f3ac35b75530ea552397fd)
+ 3. [李阳，够了](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248541000&idx=1&sn=e5d53a31c452438022762773f9cc137e)
+ 4. [演员袁某某偷税致新剧无法上映，被判赔2489万余元](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540946&idx=3&sn=ecd89e4fc52a22ee698e1f83b4e39187)
+ 5. [航天教官王一：在地面上，教人飞向太空](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540946&idx=2&sn=1796156aaf3f3533ba7e5ff512974f25)
+ 6. [金店，开始批量倒闭](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540946&idx=1&sn=6d22c3dfe7805f8ea66b4efd0811b7a1)
+ 7. [鸿蒙黑土地，不断增长的肥力从何而来？](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540935&idx=1&sn=26e0736c611f12dfd77c7a0fb4dccf3b)
+ 8. [持续跳水，现货黄金失守3540美元](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540852&idx=3&sn=6389729592e0ebc68f1c0663ec05c66d)
+ 9. [谭秦东去世后，其网店多款商品售罄](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540852&idx=2&sn=445699b5f83cf170fb36d6453272d123)
+ 10. [直播间里的“小猫杯”，撑起千年瓷都百亿新产业](https://mp.weixin.qq.com/s?__biz=Mzg2Nzc0MDM3Nw==&mid=2248540852&idx=1&sn=0dc8bc78ef92816720d999dcdbb3134c)
+
+**看理想**
+ 1. [总有些书，不该被遗忘｜数字图书馆特惠](https://mp.weixin.qq.com/s?__biz=MzA3MDM3NjE5NQ==&mid=2651001435&idx=2&sn=8940cd7dcddb9c7b10402eeda1b91c32)
+ 2. [这部豆瓣9.4，反复痛苦，反复阅读](https://mp.weixin.qq.com/s?__biz=MzA3MDM3NjE5NQ==&mid=2651001435&idx=1&sn=2c606960905509d5a135e323f9099498)
+
+**区块链头条**
+ 1. [回顾2026：影响加密行业的十个关键人物](https://mp.weixin.qq.com/s?__biz=MzI5MTk2NDQ3NQ==&mid=2247521309&idx=1&sn=2708c6e30391d45af4380c99162d6ed3)
+
+**星球研究所**
+ 1. [中国这所大学，真有魔法！](https://mp.weixin.qq.com/s?__biz=MzIyOTQ1OTYzMw==&mid=2247953212&idx=1&sn=100225b9e9178ee2b64ee36a40150fa9)
+
+**杨毅侃球**
+ 1. [吐鲁番的葡萄、哈密的瓜，阿克苏的苹果人人夸](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300528&idx=3&sn=756fd499d9efac2b2b211ee4db06ca7e)
+ 2. [和钱多钱少无关：秋冬选毛衣，买对不买贵](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300528&idx=2&sn=074b2ede382f7963e65e578ff467fe9d)
+ 3. [浓眉来了，他能带飞勇士吗？](https://mp.weixin.qq.com/s?__biz=MjM5NTAzMjY2NQ==&mid=2656300528&idx=1&sn=02382a6ad2bf02002ee6d619f3be17c7)
+
+**澎湃运动家**
+ 1. [调查｜以美之名：当中国健美，遭遇流量与药物](https://mp.weixin.qq.com/s?__biz=Mzg5MzgyMTA5Mg==&mid=2247514305&idx=1&sn=679dc728e2febe718a63cbbed58a859a)
+
+**格兰投研**
+ 1. [大哥来帮手了！](https://mp.weixin.qq.com/s?__biz=Mzk1NzE1NjgyMA==&mid=2247511866&idx=1&sn=2ab94ebed8294f3ebb2b7e57649db73f)
+
+**苏群**
+ 1. [桂圆温补，莲子清润，老祖宗传下来的经典搭配](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655882&idx=4&sn=38c60cfdcbfc33f5071caf762c68bf68)
+ 2. [硬抗零下20℃！一条裤子过冬！今年这条“四面防”羽绒裤火了！](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655882&idx=3&sn=cf3d6d8a2cfaa7daacfe1070ea192ea8)
+ 3. [（年货活动价）喝酒前记得来一粒，第二天真的不一样](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655882&idx=2&sn=47ced2997f2366fc2526276b893c7515)
+ 4. [看浓眉和库里一起翻江倒海](https://mp.weixin.qq.com/s?__biz=MzA4NzI1OTkzNQ==&mid=2654655882&idx=1&sn=ffae31003d20d2f9be9e05292f3115ef)
+
+**生命时报**
+ 1. [冬天最该“偷懒”的4件事，太勤快反而伤身体](https://mp.weixin.qq.com/s?__biz=MjM5OTgyODIwMQ==&mid=2653276210&idx=1&sn=d6f05b7d707c311ba655e247c2afbbf7)
+
+**懂球娘娘**
+ 1. [199 的冲锋羽绒服，靠什么逆袭成“断货王”?](https://mp.weixin.qq.com/s?__biz=MjM5OTc2MDY5NQ==&mid=2653161679&idx=2&sn=2ae92d8d17b2f6977b5bbaa74addd8f5)
+ 2. [突发！重磅交易！勇士4换1，浓眉真的来了！追梦要去76人了？](https://mp.weixin.qq.com/s?__biz=MjM5OTc2MDY5NQ==&mid=2653161679&idx=1&sn=059a8d43c75ddb498dcb3ed43f1d1c73)
+
+**AIBase基地**
+ 1. [AI日报：阿里Qwen-Audio-4语音三模型齐发；豆包工作"创作"入口上线；字节Seed推出世界模型SeedWorld 1.0 Preview](https://mp.weixin.qq.com/s?__biz=MzIzNjg3NTUzOA==&mid=2247505038&idx=1&sn=8146e466f70bd86c373bc5eb5c62f37b)
+
+**利维坦**
+ 1. [日常小物新折扣！](https://mp.weixin.qq.com/s?__biz=MzA5MzE5MTUwNQ==&mid=2650534619&idx=1&sn=bf07e4a71777b5065c12d2088c58ce71)
+
+**半导体行业观察**
+ 1. [芯片公司，发巨额奖金](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=7&sn=2b2fa52eead12be5f5c0df836fdd4909)
+ 2. [马来西亚芯片出口，暴增155%！](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=6&sn=6d9e440560e74eccc3a704b49fc87789)
+ 3. [为何成熟节点，涨价更快？](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=5&sn=809ee027d6662304087ebb074d728018)
+ 4. [为何ABF，那么缺？](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=4&sn=ceddbbd095845c1e4ad4df53b2bf7c75)
+ 5. [先进封装，被重塑](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=3&sn=74ebb659fe53809dffcd40993d789123)
+ 6. [全球芯片巨头，疯狂建厂！](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=2&sn=8e682990fad19ddc12bc1be5cf9227b9)
+ 7. [都盯上了光芯片！](https://mp.weixin.qq.com/s?__biz=Mzg2NDgzNTQ4MA==&mid=2247842699&idx=1&sn=dc202110514ba119ee6c4e3a1ca0b1db)
+
+**央视网**
+ 1. [每天只睡5到6小时，25岁小伙确诊尿毒症！医生：熬夜的损伤从神经到心血管再到肾脏，层层渗透](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497174&idx=1&sn=e9890ffb1f0204a34ff1623944f7f44a)
+ 2. [国务院任免国家工作人员](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497173&idx=2&sn=b2d016235aca5e400d82fefc4cd6a697)
+ 3. [北京近900位局处长“走流程”](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497173&idx=1&sn=7076afa73501323c5de89aef2f0cacfd)
+ 4. [云南大理通报“女孩在精神病专科医院住院期间被猥亵”事件](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497170&idx=2&sn=180f13808abb79b45aee09d3fd35bb53)
+ 5. [女子欠下百万赌债，找71岁智力残疾老人当老伴，婚后一年内花掉丈夫200万元，并将丈夫名下唯一住房过户出售；上海法院：过户无效](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497170&idx=1&sn=ee8901ebe8e7787827efbf342455eb04)
+ 6. [看见乡土中国 厚植发展底气——2026《看见中国乡村》年度探寻：从多地实践看见乡村振兴](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497155&idx=2&sn=6d7a19e095888cc662a802c355dd592f)
+ 7. [“千万别穿珊瑚绒睡衣做饭”冲上热搜！特别提醒：这些面料起火后切勿拍打奔跑→](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497155&idx=1&sn=e0c7cf350c5dd751b6a4a1f86b2749d9)
+ 8. [金正恩强烈谴责美国侵犯古巴的行为](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497148&idx=2&sn=00635a5d41bb5de2ecb1c22acf698c84)
+ 9. [歌手赵照，被判赔11.1万元](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497148&idx=1&sn=a535e589a5e5e5a67a383bcda846ede6)
+ 10. [魏晓奎被查](https://mp.weixin.qq.com/s?__biz=MjM5NzI1MTY0MQ==&mid=2655497136&idx=1&sn=f7bebfd00daf3ee47d670534032d3613)
+
+**一条**
+ 1. [沉香精油香膏，润而不油，一膏多用，轻松改善秋冬干燥](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=7&sn=c4213ef95749a2258e5d925ce3ee851c)
+ 2. [新疆阿克苏苹果，雪花冰糖心，脆甜多汁无渣，黄金赏味期！](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=6&sn=3e5e8cb0361ee01a1f53a09f83677c9e)
+ 3. [新疆冰糖蟠桃冻干，整瓣厚切，口口酥脆，满嘴桃香！](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=5&sn=1108f4339d8b8171ba054013f0c40510)
+ 4. [出门有这只小包就够了！艺术收纳袋、托特包，轻便又时尚](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=4&sn=1257a9984cf2dfa3fc65daca97847096)
+ 5. [“十二花神”陆续上新！非遗手作胸针，桑蚕丝养出不凋零的花](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=3&sn=c5c4301964f34ac76ef05282b6e7232d)
+ 6. [怎么做个人IP离钱最近？](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=2&sn=a175f2a60cff00db924e13745eb1236e)
+ 7. [90后沪漂夫妻搬去成都，靠小众爱好维生，意外爆火](https://mp.weixin.qq.com/s?__biz=MjM5MDI5OTkyOA==&mid=2665924033&idx=1&sn=de3dc1673fa45ac877cd186a426dac46)
+
+**知识分子**
+ 1. [AI猜想: 知识边疆的无人远征](https://mp.weixin.qq.com/s?__biz=MzIyNDA2NTI4Mg==&mid=2655557631&idx=1&sn=04003f7969657d7f10cd6bc9a110ab25)
+
+**十点读书**
+ 1. [允许事与愿违，养娃才能不累](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233259&idx=4&sn=47e940c3584336f835c57ecce1959cd8)
+ 2. [人最大的聪明：不合群](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233259&idx=3&sn=ba8e92dbe868ee0e362c1160bca07641)
+ 3. [漂到海外的独生子女，拿什么给父母跨国养老](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233259&idx=2&sn=e4f3e7b28393a869f8f4b30c6f86da1c)
+ 4. [当生活开始做减法，我才明白鸿蒙的意义](https://mp.weixin.qq.com/s?__biz=MjM5MDMyMzg2MA==&mid=2656233259&idx=1&sn=f6a22dbaeb2daa0eaf3b2665c60239d4)
+
+**地球知识局**
+ 1. [美国用AI乱杀古巴，越来越熟练了？](https://mp.weixin.qq.com/s?__biz=MzkyNzIwODI3OA==&mid=2247687830&idx=2&sn=828a5cebd1caa82e71f9992695da5b35)
+ 2. [白灾、铁灾，疯狂攻击蒙古国！](https://mp.weixin.qq.com/s?__biz=MzkyNzIwODI3OA==&mid=2247687830&idx=1&sn=df3e2446da523028fbddf9f14d957a27)
+
+**聪明投资者**
+ 1. [年末对话世诚陈家琳，关于AI、创新药的“进一步想”，以及关注那些可能成为红利资产的成长股……](https://mp.weixin.qq.com/s?__biz=MzA4NTQ1MzEyNQ==&mid=2663505357&idx=1&sn=3055530410d923c88e6a83feb114bddf)
+
+**caoz的梦呓**
+ 1. [云南贵州遛娃记录](https://mp.weixin.qq.com/s?__biz=MzI0MjA1Mjg2Ng==&mid=2649873365&idx=1&sn=f7af0e7c6a20526eefd0ac7b82264849)
+
+**APPSO**
+ 1. [AI 学术打假时代来了，连诺奖得主都被公开处刑](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124184&idx=1&sn=8886ee11ac2348b865978b6fa8a30031)
+ 2. [真闹心！最强 Gemini 被「零元购」了，2026 年 AI 圈迎来荒诞收尾](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124147&idx=1&sn=f71001482bbcaad2db72a973200d625a)
+ 3. [突发！Gemini 4 代码被盗/手机电脑家电退出2027国补/曝英伟达RTX 6090最快明年2月上市](https://mp.weixin.qq.com/s?__biz=MjM5MjAyNDUyMA==&mid=2651124133&idx=1&sn=fe0295e464f76a6757d9794b14198b2d)
+
+**洞见**
+ 1. [年度最佳纪录片《苏门清风》：一个好母亲，真的可以旺三代](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA==&mid=2651904803&idx=5&sn=8927a5ca64768b297f44b4374b1c3b5e)
+ 2. [真正的强者思维：只做离钱近的事情](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA==&mid=2651904803&idx=4&sn=950aae33406fcf7eec47c971354f87ad)
+ 3. [人民日报这10句话，送给每个熬过这一年的人](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA==&mid=2651904803&idx=3&sn=61f23b8d06d76b1774734d8a034f8275)
+ 4. [2026最后一天：一切到此为止](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA==&mid=2651904803&idx=2&sn=0d086d0d47c66bdeb3a5c704ec3d803d)
+ 5. [聪明人扎堆的时代，“实诚”成了稀缺品](https://mp.weixin.qq.com/s?__biz=MjM5MDc0NTY2OA==&mid=2651904803&idx=1&sn=383a264aab838717a1458dba05930d86)
 
 **ETF进化论**
- 1. [突然跳水！全球拉响警报](https://mp.weixin.qq.com/s?__biz=MzU5NDYzNzUxMA==&mid=2247520797&idx=1&sn=53f1974d3b853df42795376855b0cfa9)
+ 1. [大空头有新动作！](https://mp.weixin.qq.com/s?__biz=MzU5NDYzNzUxMA==&mid=2247520799&idx=1&sn=1559857ff64111319c7b176ed8a58494)
+
+**澎湃新闻**
+ 1. [普京与特朗普通话，谈了乌克兰、古巴等问题](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652602265&idx=2&sn=d287f1a477852976504a815b477b2ab6)
+ 2. [金正恩：2027年要更加重视发展同中国的关系，把朝中关系加强和发展为“最特殊、最真诚、最巩固的战略关系”](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652602265&idx=1&sn=5d52eddd1eef791dcc603afff7aec69c)
+ 3. [【新年献词】我们大于孤独](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652602257&idx=1&sn=b7ea1d1c50e76edfd554ef77b0946801)
+ 4. [贷款贴息政策有新变化，国有六大行明确细节](https://mp.weixin.qq.com/s?__biz=MjM5MzI5NTU3MQ==&mid=2652602256&idx=2&sn=b8f771d825a1c2b71360aaceee81cb88)
+
+**知乎日报**
+ 1. [拓竹 CEO 在知乎回应大疆竞业纠纷](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662104&idx=1&sn=f4b7823c28b0e94b75de40a115c38fd8)
+ 2. [人文｜为什么有的人吃饭喜欢端碗，有的人却从来不端？](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662095&idx=2&sn=9cd2f7951b43425c6cb08013a81ddea4)
+ 3. [2026 年，我可能还是低估了人类使用 AI 的想象力](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662095&idx=1&sn=4b16922b154202ce5866c7918cc35266)
+ 4. [认识谭秦东，从重新认识他开始](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662094&idx=1&sn=aa2054800322f6b0b88377017415f57b)
+ 5. [Global NEXT 深圳见！和 50+ 创始人当面聊](https://mp.weixin.qq.com/s?__biz=MjM5MDM4MDExNQ==&mid=2832662067&idx=1&sn=f22dc8adef2462f38a02d4d224dcadd4)
+
+**安全出口FM**
+ 1. [vol.525 安全出口散伙了吗？聊聊AI、职场和身心灵](https://www.lizhi.fm/dhp_static/static/h5_dhp_app/share.html#/voice?voiceId=3254085902036404230&podcastId=5196276392233076863)
+
+**理想国imaginist**
+ 1. [理想订阅2026书目大公开！期待2027！](https://mp.weixin.qq.com/s?__biz=MjM5NzIwMTIyMQ==&mid=2650543656&idx=2&sn=f87175353defa41dca2923d8a4418cfb)
+ 2. [“当前内容无法展示”](https://mp.weixin.qq.com/s?__biz=MjM5NzIwMTIyMQ==&mid=2650543656&idx=1&sn=7205a601e499f22cab552211db3b9148)
+
+**界面新闻**
+ 1. [加密货币集体反弹！比特币重返49000美元上方](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014645&idx=1&sn=2b48caeb43e0faaeaf200c960e92c76a)
+ 2. [茅台回应飞天茅台涨价传闻](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014638&idx=1&sn=87751e7f557f2c6f5f220a2996db409b)
+ 3. [网红北京菜“局气”一年内关店近半](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014631&idx=2&sn=34d04a4c0dad54da2a9ed7ae9daf395c)
+ 4. [工商银行、农业银行、中国银行、建设银行、交通银行、邮储银行，集体发声](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014631&idx=1&sn=6fa74e9006a9fe4048e68a432a41483b)
+ 5. [外卖补贴“十条”落地，平台不得强制商家骑手承担补贴成本](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014613&idx=1&sn=b55d2e0f7720046d0bd152b737bf432c)
+ 6. [12岁山东女孩自研仿生蝴蝶机器人销往30多国，父亲替她“打工”](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014607&idx=1&sn=7e2f8467511ab661415ca926e0c4a0ac)
+ 7. [香港金管局：越来越多攻击者尝试直接入侵银行系统](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014602&idx=1&sn=aa8e4640d3ee26ffbf963c39c0cb4eb4)
+ 8. [马宁，履新职](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014595&idx=1&sn=a0a4642c00dffd9b6ee75131989ac460)
+ 9. [上海虹桥机场启用“浦东机场值机中心”，实现双向跨场值机](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014587&idx=2&sn=3a92bf8fc6721f7780497a566ba99367)
+ 10. [众泰汽车：股票收盘价首次低于1元，存在被终止上市风险](https://mp.weixin.qq.com/s?__biz=MjM5NTE0ODc2Nw==&mid=2651014587&idx=1&sn=17ce6a623a89605fd2a4d74c05c5ce2e)
+
+**人民网**
+ 1. [这幅画里，藏着一庭暖意](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072949&idx=1&sn=8a1a3aef6ce72e3c5be6b07aae876b9f)
+ 2. [新年戏曲晚会在京举行 习近平等出席观看](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072948&idx=1&sn=1af267dcd1c88e663bea08fa9f0976a8)
+ 3. [会种地和会写作，到底像在哪儿？](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072942&idx=2&sn=ce434f98b0a4cf86ad9e6263250848dd)
+ 4. [多地宣布“结婚发钱”！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072942&idx=1&sn=75a2aeff23631909b3333126cd926b0e)
+ 5. [镕铭微电子朱照远：AI视频时代，算好算力能效账](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072925&idx=2&sn=71064be5a4c220f3045fd5fe4f44e068)
+ 6. [中国诚通、中国国新，最新发声](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072925&idx=1&sn=11d52e355d35ba3f4b7ab0598705dd1e)
+ 7. [国务院任免国家工作人员](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072914&idx=1&sn=9853045565a87b1c075b1fbcf1c9dffb)
+ 8. [今日，我在____](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072903&idx=1&sn=db8d57376206cc340c349c288a335a52)
+ 9. [洪水冲毁的家，重新立起来了！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072902&idx=2&sn=365ddb971807337773ddcf66a62d5348)
+ 10. [教育部明确：加强中小学宿舍、食堂、厕所等建设，配齐洗浴、饮水等学生必需的设施设备！](https://mp.weixin.qq.com/s?__biz=MjM5NzI3NDg4MA==&mid=2659072902&idx=1&sn=4096b62e9523d67081a8cc412a029f8b)
+
+**标志情报局**
+ 1. [独家盘点：2026年全球最值得关注的50个新LOGO](https://mp.weixin.qq.com/s?__biz=MjM5OTEyNjY0MA==&mid=2650645263&idx=1&sn=93ac607ca1fa3f405b5c3f6a6e1960d6)
+
+**智族Lab**
+ 1. [不要惹一个写年终报告的人](https://mp.weixin.qq.com/s?__biz=MzkzMTY5MTkwMA==&mid=2247924987&idx=1&sn=fc52f175efd410623345cb0df546b45a)
+
+**新京报书评周刊**
+ 1. [这一年，有老友渐行渐远？这就是现代友谊的共鸣与脆弱吧](https://mp.weixin.qq.com/s?__biz=MjM5NTUxOTc4Mw==&mid=2650657780&idx=4&sn=583089d36a87ffe743b106aa1b26434e)
+ 2. [曾经，有人为了赶时髦，不惜拔掉好牙换上金牙](https://mp.weixin.qq.com/s?__biz=MjM5NTUxOTc4Mw==&mid=2650657780&idx=3&sn=75692e23309e6abc5d99e59950dc4da2)
+ 3. [新京报中文学术文摘：2026年度99篇论文推荐](https://mp.weixin.qq.com/s?__biz=MjM5NTUxOTc4Mw==&mid=2650657780&idx=2&sn=80b551e3117cd429204c67c6320f26ab)
+ 4. [年终，一场只有我在场的对话](https://mp.weixin.qq.com/s?__biz=MjM5NTUxOTc4Mw==&mid=2650657780&idx=1&sn=370ac29cf43988b888df7e52712dcbd1)
+
+**半月谈**
+ 1. [以谈取胜，从容上岸｜半月谈客户端2027跨年特惠开启！](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056402&idx=2&sn=2936fa5005d2f3ab3790226ac581eb42)
+ 2. [健康 | 转给身边爱吃红枣的人](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056402&idx=1&sn=2b7da13647baec2635be7a49526b3613)
+ 3. [多地宣布“结婚发钱”](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056405&idx=1&sn=2d93ec22a99c0f0f190affff7355e72c)
+ 4. [新华社评出2026年国际十大新闻](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056404&idx=1&sn=3614eed867fd1c109990d24d20c4b251)
+ 5. [新华社评出2026年国内十大新闻](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056398&idx=1&sn=68eed9722721f8a5b9a80f36c7e7d206)
+ 6. [“好怀念老式大学生活”？](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056389&idx=1&sn=d1b43cae57ff43c875958e7b79382909)
+ 7. [打卡 | 2027年消费品以旧换新支持哪些类别？](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056388&idx=2&sn=2f860e4b6a91788241223f02b8588564)
+ 8. [教师法修订草案三大看点](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056388&idx=1&sn=90dccb1b5475a8d30de2450b2801c3d5)
+ 9. [让健康潍坊福祉惠及群众](https://mp.weixin.qq.com/s?__biz=MjM5OTU4Nzc0Mg==&mid=2659056369&idx=1&sn=00b69e540cd5d0f8824bcfbf35b70d3a)
+
+**澎湃思想市场**
+ 1. [亲历一场北非电影节，见证南方电影六十年的自我定义](https://mp.weixin.qq.com/s?__biz=MzU4NzQ4OTYzMA==&mid=2247529622&idx=1&sn=caa29973198f1d2e50f474e3405183bd)
+
+**返朴**
+ 1. [一个物理学家的年终总结：文章写到最后，写的其实是情怀](https://mp.weixin.qq.com/s?__biz=Mzg2MTUyODU2NA==&mid=2247648225&idx=1&sn=c92b98816663e62577ac1bfdf21430ec)
+
+**虹膜**
+ 1. [道格玛95有意义吗？](https://mp.weixin.qq.com/s?__biz=MzA3NzA1ODQzNA==&mid=2659391249&idx=2&sn=8e52265902cb91127da84f7b1f23f211)
+ 2. [重拍《哈利·波特》，我们都长大了](https://mp.weixin.qq.com/s?__biz=MzA3NzA1ODQzNA==&mid=2659391249&idx=1&sn=a841e86baf7c0b98ea50d37bc75773d6)
+
+**集智俱乐部**
+ 1. [「因果涌现第八季：涌现的判据、粗粒化与多尺度」读书会启动](https://mp.weixin.qq.com/s?__biz=MzIzMjQyNzQ5MA==&mid=2247739369&idx=1&sn=4e2d2723b7330c648b04202048ccf5a4)
+
+**南方人物周刊**
+ 1. [“病人”谭秦东：尽管困顿缠身，他一次次燃起生活的斗志](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377735&idx=1&sn=2254496631df68512cb6adb13ca4fb69)
+ 2. [古巴当然赢不了，但好像也输不掉](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377712&idx=1&sn=d65f46139b8e8d75d7e0700f0927c5d3)
+ 3. [一人买单，全家共享2027南周双订阅计划](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377695&idx=2&sn=83d80e9e346b9bb7bab8a603710eaecc)
+ 4. [项飙：最会讲道理的一代人，最不会跟人打招呼](https://mp.weixin.qq.com/s?__biz=MTY0MzI5NDcwMQ==&mid=2651377695&idx=1&sn=1ee681bb2474be9f4d629c851f244eb6)
+
+**声动早咖啡**
+ 1. [手机将退出 2027 年「国补」，古驰母公司 CEO 将大客户比作奶牛](https://www.xiaoyuzhoufm.com/episode/6b34ef4e8fa7773328faaf0a)
+
+**刘备教授**
+ 1. [打明牌了...](https://mp.weixin.qq.com/s?__biz=MzIxNzYxMTU0OQ==&mid=2247505182&idx=1&sn=07c532ecb1dffa77d54c9ff481fa563f)
+
+**叶檀财经**
+ 1. [动真格？重大消息来袭](https://mp.weixin.qq.com/s?__biz=MzA3OTI2OTI5NA==&mid=2656333094&idx=1&sn=7a790aeca2493af8f207bcf5692e63b0)
+
+**帆书樊登讲书**
+ 1. [真正的觉醒，就是爱自己](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817436&idx=2&sn=d32069060d2f6702f18207258d2f16ec)
+ 2. [你一定得相信，一个每天晒太阳、自己做饭、早睡早起、经常出门散步、喜欢阅读的人，他的人生再差也差不到哪里去！](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817436&idx=1&sn=aa0d91d972e4981333b1c9374b378c31)
+ 3. [睡觉的房间，尽量别放这3样东西](https://mp.weixin.qq.com/s?__biz=MzAwMDM4Mjg2Nw==&mid=2650817408&idx=1&sn=a00a18d467c2840d59c7d5c866a206e5)
+
+**浪潮工作室**
+ 1. [浪潮工作室招聘视频策划实习生](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530105&idx=4&sn=0231c309be34fec7a57647aebd7b9b86)
+ 2. [换电站的活路，是人类的素质低](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530105&idx=3&sn=724d9eb559475e5635b0682d785144c2)
+ 3. [被韩国人疯抢的中国“邪恶主食”，身价已经超过车厘子了](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530105&idx=2&sn=26e317f6d9e60c22f1fed4764ec8f7f8)
+ 4. [为什么现在医院很少让你输液了](https://mp.weixin.qq.com/s?__biz=MzU4Mjg2OTI2MA==&mid=2248530105&idx=1&sn=33c3f124b3c689fb88aba685c730a5d5)
+
+**工业设计**
+ 1. [视频 | 好设计链接咖啡与社交！](https://mp.weixin.qq.com/s?__biz=MjM5ODM3MjUxMg==&mid=2652857236&idx=3&sn=831c788a8cee767892d5c925210e1791)
+ 2. [地球上竟然有座“指纹岛”！0.14平方公里的小岛，修了足足23公里长的石墙！](https://mp.weixin.qq.com/s?__biz=MjM5ODM3MjUxMg==&mid=2652857236&idx=2&sn=fc240c80a6ee167f3bd4307d6516de29)
+ 3. [瑞幸香港新店招牌设计翻车？网友：有点过于“港风”了！](https://mp.weixin.qq.com/s?__biz=MjM5ODM3MjUxMg==&mid=2652857236&idx=1&sn=6da0552bf6432045bb3efa46466f5afd)
+
+**中科院物理所**
+ 1. [电路里最大的“善意谎言”：被偷偷省略掉的辐射](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598171&idx=3&sn=a8f2ff2a73464eaa81df652271421b92)
+ 2. [AI 给出来的「思考过程」是它真正的思考过程吗？](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598171&idx=2&sn=9fca0a7a4901320c7ab9a4fc9bcb93f2)
+ 3. [史上最牛老丈人的一块“煤”，怎么就成了国宝，还上了高考数学卷？！](https://mp.weixin.qq.com/s?__biz=MzAwNTA5NTYxOA==&mid=2651598171&idx=1&sn=9a9de34d707ad6f7ca3ccd34a74ab8c4)
+
+**第一财经**
+ 1. [对话凡屿智能揭锦锦：走“生命派”路线，让机器人“像人”更“懂人” |未知之境](https://www.xiaoyuzhoufm.com/episode/6b34714943f8cfef378bc38f)
+
+**随机波动StochasticVolatility**
+ 1. [【随机波动185】一路向北，直到北极](https://www.xiaoyuzhoufm.com/episode/6b3482fde4c3c5f2c0c5aace)
+
+**Hacker News: Front Page**
+ 1. [How to install Anubis on SteamOS](https://xeiaso.net/blog/2026/anubis-steam-deck/)
+ 2. [NIST – Cryptographic Algorithm Transitions](https://csrc.nist.gov/projects/crypto-transitions)
+ 3. [Running Windows NT on a PlayStation 2](https://rgsilva.com/blog/ps2-nt/)
+ 4. [When models prefer what humans strongly reject: Revision in open-ended domains](https://arxiv.org/abs/2612.40127)
+ 5. [USG Follow-Up Joint Statement on Post Quantum Cryptography](https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4687735/usg-follow-up-joint-statement-on-post-quantum-cryptography/)
+ 6. [BBB(3, 3) > 10 ↑↑↑ 3](https://nickdrozd.github.io/2026/12/08/beeping-busy-beaver-record.html)
+ 7. [Cryptography's Main-Character-Syndrome Problem](https://www.metzdowd.com/pipermail/cryptography/2026-December/039869.html)
+ 8. [RSS is the best social media network/platform/protocol, here's why](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html)
+ 9. [Terminal Graphics Kit](https://www.tgk.dev/)
+ 10. [Card skimmer hiding inside an icon as an invisible 1px image](https://twitter.com/Scott_Helme/status/2138230239595503641)
+ 11. [Safety recall: Oru woodstove temperature monitors](https://www.getoru.com/recall#refund)
+ 12. [Down the USB-C rabbit hole](https://chuck.is/usb-c/)
+ 13. [Ladybird is now available for Windows](https://ladybird.org/posts/windows-alpha/)
+ 14. [Vegetables are now half as nutritious than 60 years ago](https://www.independent.co.uk/news/uk/home-news/vegetables-nutrition-carrots-soil-quality-decline-b3110058.html)
+ 15. [How LLMs work, an intuitive and visual guide](https://www.jonathanlhuang.com/llms/)
+ 16. [Shrooms.md – recreational drugs for your agent](https://github.com/xraymemory/shrooms.md)
+ 17. [Who gets the moon's radio spectrum?](https://spectrum.ieee.org/moon-radio-spectrum)
+ 18. [Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video]](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color)
+
+**环球科学**
+ 1. [这种“含着金汤匙”出生的小鸟仅剩几百只，难道将来我们只能在博物馆见到吗？  | 徐可意](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099953&idx=2&sn=da03176b4c27f72e599ce2e3d4138574)
+ 2. [去漂染了一次头发，结果头皮二度烧伤，疼得连觉都睡不了](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099953&idx=1&sn=f6d694c2670ea4c0f934577ba309ef45)
+ 3. [中断5天后，Nature官网回来了；SpaceX申请发射605颗月球“星链”卫星 | 环球科学要闻](https://mp.weixin.qq.com/s?__biz=MjM5NDA1Njg2MA==&mid=2652099915&idx=1&sn=88cb63138b69d5dd442cd31642581242)
+
+**商业就是这样**
+ 1. [Vol.288 2026失意大公司·全球篇](https://www.xiaoyuzhoufm.com/episode/6b351ae290045df5cbfb36f5)
+
+**声东击西**
+ 1. [#416 在加速的世界里，重新理解稀缺、连接与「纯过日子」丨2026 年度观察](https://www.xiaoyuzhoufm.com/episode/6b34bfaa73f16d796037d00c)
+
+**一天一篇经济学人(双语)**
+ 1. [人都下船了，邮轮公司怎么还在赚你的钱？| 经济学人商业](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E4%BA%BA%E9%83%BD%E4%B8%8B%E8%88%B9%E4%BA%86%EF%BC%8C%E9%82%AE%E8%BD%AE%E5%85%AC%E5%8F%B8%E6%80%8E%E4%B9%88%E8%BF%98%E5%9C%A8%E8%B5%9A%E4%BD%A0%E7%9A%84%E9%92%B1%EF%BC%9F%7C%20%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E5%95%86%E4%B8%9A)
+ 2. [知行者联盟（送2026年经济学人合集）](http://weixin.sogou.com/weixin?type=2&query=%E4%B8%80%E5%A4%A9%E4%B8%80%E7%AF%87%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%28%E5%8F%8C%E8%AF%AD%29+%E7%9F%A5%E8%A1%8C%E8%80%85%E8%81%94%E7%9B%9F%EF%BC%88%E9%80%812026%E5%B9%B4%E7%BB%8F%E6%B5%8E%E5%AD%A6%E4%BA%BA%E5%90%88%E9%9B%86%EF%BC%89)
+
+**独立鱼电影**
+ 1. [终于有一部AI剧，让我追上瘾了](https://mp.weixin.qq.com/s?__biz=MzA5MDM1MTcyNQ==&mid=2657713332&idx=1&sn=02a345d3bc14c7b4e653da510844075c)
+
+**Hacker News Daily**
+ 1. [Daily Hacker News for 2026-12-29](https://www.daemonology.net/hn-daily/2026-12-29.html)
+
+**日本设计小站**
+ 1. [新鲜出炉！外媒评选2026年“十大最佳中国建筑”！网友：今年的设计脑洞有点大？](https://mp.weixin.qq.com/s?__biz=MzU2MjM4ODM1OA==&mid=2247912204&idx=1&sn=412fca3852ce1d1be4aa3fcaebf35a13)
+
+**界面文化**
+ 1. [路窄了我知道，然后呢？| 2026流行文化盘点](https://mp.weixin.qq.com/s?__biz=MzI3NzUyMTE3NA==&mid=2247545515&idx=1&sn=33e6e10ae1102e63c01387929020df39)
+
+**运营研究社**
+ 1. [他用WorkBuddy一键批量抓取抖音爆款视频，脚本、评论自动存入飞书表格](https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247755203&idx=2&sn=6df1c3431335d9fe07f4fb322a08ec10)
+ 2. [全域投放 “退役”、乘方全量接棒，千川从 “管投放” 转向 “管营销”](https://mp.weixin.qq.com/s?__biz=MzU4MTcxODM2MA==&mid=2247755203&idx=1&sn=ea52d719551e552676a2615f3c3e5694)
+
+**看理想圆桌**
+ 1. [464.2026年度情绪回顾：全面进入“幼稚化”的世界](https://www.xiaoyuzhoufm.com/episode/6b34a9fd43f8cfef378c321a)
+
+**V2EX**
+ 1. [[职场话题] [2026 年终总结] 今年我一行代码都没写，却给女儿造了一个 142 平方公里的史前世界](https://www.v2ex.com/t/1268914#reply17)
+ 2. [[问与答] 微软 todo 要没了](https://www.v2ex.com/t/1268913#reply13)
+ 3. [[问与答] 全息 孪生城市 数字化影像制作 讨论](https://www.v2ex.com/t/1268912#reply0)
+ 4. [[观鸟] 红嘴灰鸥](https://www.v2ex.com/t/1268911#reply1)
+
+**人民日报评论**
+ 1. [招聘会为何“比手艺” | 读者飞鸿](https://mp.weixin.qq.com/s?__biz=MzA4OTIyMjUyOQ==&mid=2654720618&idx=1&sn=b887532bacfbf278ab2b0959a62e7304)
+ 2. [平陆运河建设者黄海波：非目见手触，于心难安](https://mp.weixin.qq.com/s?__biz=MzA4OTIyMjUyOQ==&mid=2654720612&idx=1&sn=497df6837ad0a469007ae265b1d79c30)
+ 3. [闻玉梅：坦诚待人，用心做事，多维度看人生](https://mp.weixin.qq.com/s?__biz=MzA4OTIyMjUyOQ==&mid=2654720611&idx=1&sn=34ac6acef7b7ffb04585d799c2261284)
+ 4. [尊师重道不应用礼品来衡量 | 读者飞鸿](https://mp.weixin.qq.com/s?__biz=MzA4OTIyMjUyOQ==&mid=2654720605&idx=1&sn=29626d2441f82c3bd9e3968f9eb81ef7)
+
+**小众软件**
+ 1. [34 年后，相当完整的 Windows 3.1 源代码突然现身互联网](https://www.appinn.com/ibm-os2-v2-x-windows-3-1-source-code/)
+ 2. [glibc 曝出潜伏 26 年的漏洞，我的 5 套 Linux 系统竟然都已修复完成｜CVE-2026-136270](https://www.appinn.com/glibc-cve-2026-136270/)
+ 3. [微信聊天截图打码新方式：给每个人换上专属头像｜ Maskable 送码](https://www.appinn.com/maskable/)
+ 4. [12 年以后，锤子手机喊你回去取照片](https://www.appinn.com/smartisanos-cloud-albums/)
+ 5. [破解 RTX 20 和 40 系显卡，不刷 VBIOS 就能开核，提升算力｜nv-uefi-unlocker](https://www.appinn.com/nv-uefi-unlocker/)
+
+**参考消息**
+ 1. [减脂肪肝不用饿肚子？研究发现：一个饮食调整，肝脏脂肪减少，血糖情况也好转](http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%87%8F%E8%84%82%E8%82%AA%E8%82%9D%E4%B8%8D%E7%94%A8%E9%A5%BF%E8%82%9A%E5%AD%90%EF%BC%9F%E7%A0%94%E7%A9%B6%E5%8F%91%E7%8E%B0%EF%BC%9A%E4%B8%80%E4%B8%AA%E9%A5%AE%E9%A3%9F%E8%B0%83%E6%95%B4%EF%BC%8C%E8%82%9D%E8%84%8F%E8%84%82%E8%82%AA%E5%87%8F%E5%B0%91%EF%BC%8C%E8%A1%80%E7%B3%96%E6%83%85%E5%86%B5%E4%B9%9F%E5%A5%BD%E8%BD%AC)
+ 2. [新年戏曲晚会在京举行 习近平等出席观看](http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E6%96%B0%E5%B9%B4%E6%88%8F%E6%9B%B2%E6%99%9A%E4%BC%9A%E5%9C%A8%E4%BA%AC%E4%B8%BE%E8%A1%8C%20%E4%B9%A0%E8%BF%91%E5%B9%B3%E7%AD%89%E5%87%BA%E5%B8%AD%E8%A7%82%E7%9C%8B)
+ 3. [中国向加沙提供紧急援助](http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E4%B8%AD%E5%9B%BD%E5%90%91%E5%8A%A0%E6%B2%99%E6%8F%90%E4%BE%9B%E7%B4%A7%E6%80%A5%E6%8F%B4%E5%8A%A9)
+ 4. [31国发言，英法“罕见唱反调”，仅一国完全支持美国](http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+31%E5%9B%BD%E5%8F%91%E8%A8%80%EF%BC%8C%E8%8B%B1%E6%B3%95%E2%80%9C%E7%BD%95%E8%A7%81%E5%94%B1%E5%8F%8D%E8%B0%83%E2%80%9D%EF%BC%8C%E4%BB%85%E4%B8%80%E5%9B%BD%E5%AE%8C%E5%85%A8%E6%94%AF%E6%8C%81%E7%BE%8E%E5%9B%BD)
+ 5. [土耳其：S-400防空系统已离境](http://weixin.sogou.com/weixin?type=2&query=%E5%8F%82%E8%80%83%E6%B6%88%E6%81%AF+%E5%9C%9F%E8%80%B3%E5%85%B6%EF%BC%9AS-400%E9%98%B2%E7%A9%BA%E7%B3%BB%E7%BB%9F%E5%B7%B2%E7%A6%BB%E5%A2%83)
+
+**IT之家**
+ 1. [微软资深程序员自曝“失业感”：写代码技能如今基本无用，全靠 AI 一句话生成](https://www.ithome.com/1/050/078.htm)
+ 2. [隔 12 天就“变笨”了：OpenAI GPT-6.3 Astra AI 被曝暗中“降智”](https://www.ithome.com/1/050/077.htm)
+ 3. [Meta 首席 AI 官汪滔贬低人类言论引发争议，《纽约时报》否认“断章取义”](https://www.ithome.com/1/050/076.htm)
+ 4. [Epic CEO 斯威尼：AI 制作的“低质”游戏无法撼动优质游戏的玩家地位](https://www.ithome.com/1/050/075.htm)
+ 5. [砍掉滑动留按压：iOS 27.4 暗示苹果要给 iPhone 相机控制键“做减法”](https://www.ithome.com/1/050/074.htm)
+ 6. [《纽约时报》曝 Grok 秘密蒸馏 Claude 模型超一年，马斯克怒斥“地球最垃圾报纸”](https://www.ithome.com/1/050/073.htm)
+ 7. [理想汽车旗下马赫心科技获 2 亿元追加投资，将不再为全资附属公司](https://www.ithome.com/1/050/072.htm)
+ 8. [IT早报 1231：2027 首批国补资金下达；曝微信 iOS 灰测云备份聊天记录功能；谷歌承认两款最强 Gemini 4 模型被盗；格力推出家用冰箱十年免费包修服务...](https://www.ithome.com/1/050/071.htm)
+ 9. [前微软高管：C# 扼杀 Win11 客户端开发，AI 时代应回归 Win32](https://www.ithome.com/1/050/070.htm)
+ 10. [黑客盯上的不只谷歌最强 AI 模型？曝 Anthropic 也发现并挫败类似入侵企图](https://www.ithome.com/1/050/069.htm)
+ 11. [正版 Win11 激活失败，微软客服竟用破解脚本救场](https://www.ithome.com/1/050/068.htm)
+ 12. [上市 7 年，腾讯国行任天堂 Switch 今日起停止维修服务](https://www.ithome.com/1/050/067.htm)
+ 13. [想用磁吸得靠手机壳：摩托罗拉首款宽折叠手机 Razr Flex 27 再曝](https://www.ithome.com/1/050/066.htm)
+ 14. [微软发布“重大变更”预警，Mac 版 Office 不升级 MAU 明年 2 月将无法更新](https://www.ithome.com/1/050/065.htm)
+ 15. [4187 亿 GB！工信部披露我国今年前 11 个月移动互联网流量同比增长 16.7%](https://www.ithome.com/1/050/063.htm)
+ 16. [Epic 喜加一：类魂冒险游戏《蟹蟹寻宝奇遇》免费领，限时 24 小时](https://www.ithome.com/1/050/062.htm)
+ 17. [马斯克被曝利用 Anthropic 模型训练 Grok 遭封禁，SpaceX 相关员工被永久切断访问权限](https://www.ithome.com/1/050/061.htm)
+ 18. [索尼 PS6 芯片疑遭曝光，AMD RDNA 5 驱动显示“ATLite1”已达 B0 修订](https://www.ithome.com/1/050/060.htm)
+ 19. [AI 用 4 分钟破解马航 MH370 坠毁之谜？真相令人失望，模拟扫描被包装成真实发现](https://www.ithome.com/1/050/058.htm)
+ 20. [华为 Mate XT 非凡大师三折叠手机获 HarmonyOS 7.0.0.130 升级，新增三分屏窗口等功能](https://www.ithome.com/1/050/057.htm)
+ 21. [腾讯宣布游戏《矩阵：零日危机》2027 年 3 月 2 日在中国大陆停运](https://www.ithome.com/1/050/056.htm)
+ 22. [Steam 公布 2026 年度最佳游戏榜单：仅一款今年新作跻身玩家人数前 12 名](https://www.ithome.com/1/050/055.htm)
+ 23. [三星电子 2026 年第四季度股价累计下跌 34%，创 26 年来最大单季跌幅](https://www.ithome.com/1/050/054.htm)
+ 24. [玉渊潭天：智谱等国产大模型企业正推进国产芯片适配工作，近期会有好消息发布](https://www.ithome.com/1/050/053.htm)
+ 25. [派拉蒙《变形金刚 8》电影被曝 2027 年 5 月开拍，迈克尔 · 贝、史蒂文 · 斯皮尔伯格有望重聚](https://www.ithome.com/1/050/052.htm)
+ 26. [中国互联网金融协会通报 11 款应用违反订单和收银页面管理相关规定，网易严选、转转、荣耀商城等在列](https://www.ithome.com/1/050/051.htm)
+ 27. [字节 TRAE Agent Team 官宣支持本地运行：直接访问本地文件、工具，可连接多台电脑](https://www.ithome.com/1/050/050.htm)
+ 28. [壹号掌机 OneXPlayer 3 EVA 初号机联名版预售：英特尔 G3 Extreme 处理器、32GB+2TB 存储，首发 12999 元](https://www.ithome.com/1/050/049.htm)
+ 29. [华为 nova 17 标准版手机现身官网：四色高清外观图公开，1 月 5 日发布](https://www.ithome.com/1/050/048.htm)
+ 30. [欧洲市场复苏抵消中美下滑，特斯拉有望三年来首次实现年度交付量增长](https://www.ithome.com/1/050/046.htm)
+ 31. [玛莎拉蒂两款新车被曝在中国、欧洲市场与尊界 S800 共享电池、电机及电子架构](https://www.ithome.com/1/050/045.htm)
+
+**纽约时报双语版**
+ 1. [打击古巴为抗衡俄中影响力？特朗普外交政策混乱矛盾](https://cn.nytimes.com/usa/20261230/cuba-russia-china-trump/dual)
+ 2. [梁杰财悲剧发生后，被放大的网络对立与重现的社区裂痕](https://cn.nytimes.com/usa/20261230/subway-killing-response-online-in-person/dual)
+ 3. [习近平党内清洗给中国带来日益严重的风险](https://cn.nytimes.com/opinion/20261230/china-purges-xi-jinping/dual)
+ 4. [特朗普打击古巴或助推北京对台湾武力威慑](https://cn.nytimes.com/world/20261230/trump-cuba-taiwan-china/dual)
+
+**GitHubStore**
+ 1. [上周涨星最快的10个开源项目](https://mp.weixin.qq.com/s?__biz=MzkxNjQ4MzMyOA==&mid=2247496674&idx=1&sn=fd05c74b93b70909b7c64fdcbe631d77)
+
+**原理**
+ 1. [脑如何记住一段声音的节奏？](https://mp.weixin.qq.com/s?__biz=MzA4NDU1MDY5OA==&mid=2653247596&idx=1&sn=1bb9dd21f6d061dc429b5cdeac107f35)
+
+**中国金融四十人论坛**
+ 1. [银企直联风险警示：安全防线不能仅靠“验章”](https://mp.weixin.qq.com/s?__biz=MjM5NjgyNDk4NA==&mid=2686359726&idx=1&sn=e808785a2337f3bcacbc557867edaa78)
+
+**每晚一卷书**
+ 1. [针织衫过时了！今年流行“赫本风帽衫”，优雅减龄，太时髦了](https://mp.weixin.qq.com/s?__biz=MzUzMjM5MjYwMQ==&mid=2248000428&idx=3&sn=6bfcabdf0f8db6fa2925f223eac14826)
+ 2. [2026年最后一天：感谢自己，放过自己，祝福自己](https://mp.weixin.qq.com/s?__biz=MzUzMjM5MjYwMQ==&mid=2248000428&idx=2&sn=9d374f918b7ca4082e21911afb2e568d)
+ 3. [2026最后推一本书，我会劝你去读《一个女人的故事》](https://mp.weixin.qq.com/s?__biz=MzUzMjM5MjYwMQ==&mid=2248000428&idx=1&sn=0e5ca4b1a77f1bdb4f29bff6a964edd9)
+
+**Barrons巴伦**
+ 1. [半年两次剧烈行情，如何看待深演智能的股价？| 巴伦港股](https://mp.weixin.qq.com/s?__biz=MzkzMjY0NTI0NA==&mid=2247556575&idx=2&sn=90b47c1e9b2aa4ff42e163743a94970b)
+ 2. [2027年美国经济与市场展望 | 巴伦投资](https://mp.weixin.qq.com/s?__biz=MzkzMjY0NTI0NA==&mid=2247556575&idx=1&sn=6cc9e4590451fa598bc09caf16f03af1)
+
+**物种日历**
+ 1. [吊牌写着“100%纯羊毛”，一查羊毛含量竟为0？](http://weixin.sogou.com/weixin?type=2&query=%E7%89%A9%E7%A7%8D%E6%97%A5%E5%8E%86+%E5%90%8A%E7%89%8C%E5%86%99%E7%9D%80%E2%80%9C100%25%E7%BA%AF%E7%BE%8A%E6%AF%9B%E2%80%9D%EF%BC%8C%E4%B8%80%E6%9F%A5%E7%BE%8A%E6%AF%9B%E5%90%AB%E9%87%8F%E7%AB%9F%E4%B8%BA0%EF%BC%9F)
+
+**热门文章 - 日榜 - 人人都是产品经理**
+ 1. [阿莫迪开出200万年薪，急聘“社区网格员”](https://www.woshipm.com/it/6519959.html)
+ 2. [2026年过去了，智能体在企业端落地了多少？](https://www.woshipm.com/ai/6519975.html)
+ 3. [24小时在线、不限次点评，粉笔用AI重做公考面试培训](https://www.woshipm.com/ai/6519973.html)
+ 4. [盘点今年 AI 圈的安全事故，怎么全让《复联 5》给演了](https://www.woshipm.com/ai/6519971.html)
+ 5. [这周 GitHub 上贼火的 7 个开源项目，英伟达那个有点东西。](https://www.woshipm.com/ai/6519969.html)
+ 6. [微软 AI CEO 2027 年预言刷屏：算力涨 100 倍，谁来管？](https://www.woshipm.com/ai/6519967.html)
+ 7. [重新认识豆包工作，字节这次把AI办公做得有点不一样](https://www.woshipm.com/ai/6519965.html)
+ 8. [谁懂啊！办年会不用来回切七八个APP了](https://www.woshipm.com/ai/6519961.html)
+ 9. [全网官方号都在整活的复古电视广告，完整制作教程来了。](https://www.woshipm.com/ai/6519963.html)
+ 10. [邀您参与：2026 WorkBuddy企业版年度评选！](https://www.woshipm.com/ai/6519995.html)
+ 11. [对Anthropic安全员Tao Lin的末日预言，先别太当真！](https://www.woshipm.com/ai/6519643.html)
+ 12. [把 AI Coding 用在淘宝交易研发里：我们踩过的 4 个坑](https://www.woshipm.com/ai/6519874.html)
+ 13. [原来产品经理用AI，已经能把原型做到这种程度了](https://www.woshipm.com/ai/6519681.html)
+ 14. [羊年还没来，“喜羊羊”已经被品牌抢疯了](https://www.woshipm.com/operate/6519709.html)
+ 15. [把10亿级 AI 算力装进背包：日常 Agent 正在从云端回流笔记本](https://www.woshipm.com/ai/6519700.html)
+ 16. [做到全球第一梯队还要反手开源：DeepSeek之后，AI视频赛道终于杀出搅局者](https://www.woshipm.com/ai/6519698.html)
+ 17. [人人都在造软件却没人用了，2026 年底硅谷为什么集体疲惫？](https://www.woshipm.com/it/6519692.html)
+ 18. [为了给外公写一本回忆录，一个中国女生做了款让老人接受 AI 采访的小程序](https://www.woshipm.com/chuangye/6519690.html)
+ 19. [融资 7300 万美金，韩国第一 AI Agent 两个月可能烧掉 5000 万](https://www.woshipm.com/chuangye/6519684.html)
+ 20. [测那！盘点年终国内 Flash 模型表现](https://www.woshipm.com/evaluating/6519682.html)
+ 21. [腾讯的2026是“海军”，2027是“陆军”](https://www.woshipm.com/it/6519661.html)
+ 22. [谷歌急了，Gemini 4被黑客端走了](https://www.woshipm.com/ai/6519394.html)
+ 23. [腾讯小元应用上架，一手实测！](https://www.woshipm.com/ai/6519212.html)
+ 24. [TikTok Shop兴趣电商的下一步：沉淀信任，点亮品牌](https://www.woshipm.com/ai/6519286.html)
 
